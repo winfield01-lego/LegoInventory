@@ -463088,7 +463088,7 @@
       "label": "N9",
       "notes": "6 x 6 and 8 x 8 Round Plate",
       "group": "N",
-      "lastEdited": "2026-12-07T06:23:58.777Z"
+      "lastEdited": "2026-12-07T06:24:43.018Z"
     },
     {
       "id": "N10",
@@ -501015,6 +501015,31 @@
       "drawerId": "N9",
       "partNum": "74611",
       "color": "Light Bluish Gray",
+      "qty": 2
+    },
+    {
+      "drawerId": "N9",
+      "partNum": "11213",
+      "color": "Black",
+      "qty": 1
+    },
+    {
+      "drawerId": "N9",
+      "partNum": "11213",
+      "color": "Dark Red",
+      "qty": 1
+    },
+    {
+      "drawerId": "N9",
+      "partNum": "11213",
+      "color": "Light Bluish Gray",
+      "qty": 5
+    },
+    {
+      "drawerId": "N9",
+      "partNum": "11213",
+      "color": "White",
+      "elementId": "6109817",
       "qty": 2
     }
   ],
@@ -614077,9 +614102,12 @@
       "c": "White",
       "d": "Plate Round 6 x 6 with Hole",
       "e": "6601923",
-      "u": 1791916924851,
+      "u": 1796624684219,
       "at": 1791654523244,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/6109817.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/6109817.jpg",
+      "ea": [
+        "6109817"
+      ]
     },
     "6239|white": {
       "p": "6239",
@@ -668843,6 +668871,13 @@
       "d": "",
       "e": "",
       "u": 1795141535300
+    },
+    "11213|dark red": {
+      "p": "11213",
+      "c": "Dark Red",
+      "d": "Plate Round 6 x 6 with Hole",
+      "e": "6208726",
+      "u": 1796624684219
     }
   },
   "partKinds": {
@@ -673917,7 +673952,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-07T06:24:02.804Z"
+      "at": "2026-12-07T06:24:48.309Z"
     }
   },
   "syncMeta": {
@@ -673940,7 +673975,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-07T06:24:02.804Z",
+    "savedAt": "2026-12-07T06:24:48.309Z",
     "appVersion": "2026.11.24.1"
   }
 }
