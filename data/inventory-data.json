@@ -463172,7 +463172,7 @@
       "label": "N21",
       "notes": "",
       "group": "N",
-      "lastEdited": "2026-10-13T17:13:35.790Z"
+      "lastEdited": "2026-12-08T15:40:38.824Z"
     },
     {
       "id": "N22",
@@ -501490,6 +501490,12 @@
       "partNum": "3613",
       "color": "Blue",
       "elementId": "",
+      "qty": 1
+    },
+    {
+      "drawerId": "N21",
+      "partNum": "4045",
+      "color": "Bright Green",
       "qty": 1
     }
   ],
@@ -667888,6 +667894,13 @@
       "d": "Arm Piece with Towball Socket, 3 Fingers",
       "e": "",
       "u": 1796716423391
+    },
+    "4045|bright green": {
+      "p": "4045",
+      "c": "Bright Green",
+      "d": "Brick Round, Curved Triple 1 x 4 x 1",
+      "e": "6458988",
+      "u": 1796744440036
     }
   },
   "partKinds": {
@@ -672962,7 +672975,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-08T07:54:12.065Z"
+      "at": "2026-12-08T15:40:42.875Z"
     }
   },
   "syncMeta": {
@@ -672985,7 +672998,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-08T07:54:12.065Z",
+    "savedAt": "2026-12-08T15:40:42.874Z",
     "appVersion": "2026.11.24.1"
   }
 }
