@@ -460770,7 +460770,7 @@
       "label": "G3",
       "notes": "Ladder with Clips and Curved Ladder",
       "group": "G",
-      "lastEdited": "2026-11-10T04:28:19.722Z"
+      "lastEdited": "2026-12-08T05:14:11.907Z"
     },
     {
       "id": "G4",
@@ -501471,6 +501471,13 @@
       "color": "Medium Azure",
       "elementId": "4625036",
       "qty": 1
+    },
+    {
+      "drawerId": "G3",
+      "partNum": "6020",
+      "color": "Yellow",
+      "elementId": "4106809",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -501888,6 +501895,25 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxe8vbo1_b26vb",
+      "label": "Vancouver BAM - 11/15/26 (batch 2)",
+      "bagId": "bagprog_mwle1zvo_uiai",
+      "bagLabel": "Vancouver BAM - 11/15/26",
+      "batch": 2,
+      "timestamp": "2026-12-08T05:14:12.049Z",
+      "items": [
+        {
+          "partNum": "6020",
+          "color": "Yellow",
+          "desc": "Bar 7 x 3 with Double Clips (Ladder) [Straight Clips]",
+          "elementId": "4106809",
+          "qty": 1,
+          "drawerId": "G3",
+          "drawerLabel": "G3"
+        }
+      ]
+    },
     {
       "id": "bag_mxe8uvag_ypocc",
       "label": "Vancouver BAM - 11/15/26 (batch 1)",
@@ -562796,17 +562822,6 @@
           "sel": false
         },
         {
-          "partNum": "6020",
-          "color": "Yellow",
-          "desc": "Bar 7 x 3 with Double Clips (Ladder) [Straight Clips]",
-          "elementId": "4106809",
-          "qty": 1,
-          "drawerId": "",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
-        },
-        {
           "partNum": "4515",
           "color": "Dark Red",
           "desc": "Brick Sloped 10° 6 x 8",
@@ -562819,11 +562834,11 @@
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-08T05:13:50.823Z",
+      "savedAt": "2026-12-08T05:14:12.048Z",
       "moved": {
-        "batches": 1,
-        "pieces": 1387,
-        "last": "2026-12-08T05:13:50.824Z"
+        "batches": 2,
+        "pieces": 1388,
+        "last": "2026-12-08T05:14:12.049Z"
       }
     },
     {
@@ -614690,9 +614705,12 @@
       "c": "Yellow",
       "d": "Bar 7 x 3 with Double Clips (Ladder) [Straight Clips]",
       "e": "6070784",
-      "u": 1791916924851,
+      "u": 1796706853249,
       "at": 1791654551541,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4106809.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4106809.jpg",
+      "ea": [
+        "4106809"
+      ]
     },
     "4529|black": {
       "p": "4529",
@@ -673076,7 +673094,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-08T05:13:56.109Z"
+      "at": "2026-12-08T05:14:17.331Z"
     }
   },
   "syncMeta": {
@@ -673095,11 +673113,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-08T05:13:50.824Z",
+      "bags": "2026-12-08T05:14:12.049Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-08T05:13:56.109Z",
+    "savedAt": "2026-12-08T05:14:17.331Z",
     "appVersion": "2026.11.24.1"
   }
 }
