@@ -463172,7 +463172,7 @@
       "label": "N21",
       "notes": "",
       "group": "N",
-      "lastEdited": "2026-12-08T15:40:38.824Z"
+      "lastEdited": "2026-12-08T15:41:28.169Z"
     },
     {
       "id": "N22",
@@ -501496,6 +501496,24 @@
       "drawerId": "N21",
       "partNum": "4045",
       "color": "Bright Green",
+      "qty": 1
+    },
+    {
+      "drawerId": "N21",
+      "partNum": "1871",
+      "color": "Black",
+      "qty": 58
+    },
+    {
+      "drawerId": "N21",
+      "partNum": "1871",
+      "color": "Sand Blue",
+      "qty": 4
+    },
+    {
+      "drawerId": "N21",
+      "partNum": "1871",
+      "color": "White",
       "qty": 1
     }
   ],
@@ -667901,6 +667919,20 @@
       "d": "Brick Round, Curved Triple 1 x 4 x 1",
       "e": "6458988",
       "u": 1796744440036
+    },
+    "1871|sand blue": {
+      "p": "1871",
+      "c": "Sand Blue",
+      "d": "Brick Round Curved 1 x 1 x 1 1/3 Quarter Dome",
+      "e": "6472100",
+      "u": 1796744489371
+    },
+    "1871|white": {
+      "p": "1871",
+      "c": "White",
+      "d": "Brick Round Curved 1 x 1 x 1 1/3 Quarter Dome",
+      "e": "6442360",
+      "u": 1796744489371
     }
   },
   "partKinds": {
@@ -672975,7 +673007,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-08T15:40:42.875Z"
+      "at": "2026-12-08T15:41:32.209Z"
     }
   },
   "syncMeta": {
@@ -672998,7 +673030,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-08T15:40:42.874Z",
+    "savedAt": "2026-12-08T15:41:32.209Z",
     "appVersion": "2026.11.24.1"
   }
 }
