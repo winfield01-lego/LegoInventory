@@ -462668,7 +462668,7 @@
       "label": "L37",
       "notes": "1 x 8 with Door Rail",
       "group": "L",
-      "lastEdited": "2026-12-08T15:43:19.801Z"
+      "lastEdited": "2026-12-08T15:45:57.220Z"
     },
     {
       "id": "L38",
@@ -501515,6 +501515,56 @@
       "partNum": "1871",
       "color": "White",
       "qty": 2
+    },
+    {
+      "drawerId": "L37",
+      "partNum": "4510",
+      "color": "Black",
+      "elementId": "4286009",
+      "qty": 22
+    },
+    {
+      "drawerId": "L37",
+      "partNum": "4510",
+      "color": "Blue",
+      "qty": 1
+    },
+    {
+      "drawerId": "L37",
+      "partNum": "4510",
+      "color": "Dark Bluish Gray",
+      "qty": 27
+    },
+    {
+      "drawerId": "L37",
+      "partNum": "4510",
+      "color": "Light Bluish Gray",
+      "qty": 10
+    },
+    {
+      "drawerId": "L37",
+      "partNum": "4510",
+      "color": "Medium Nougat",
+      "qty": 1
+    },
+    {
+      "drawerId": "L37",
+      "partNum": "4510",
+      "color": "Pearl Gold",
+      "qty": 1
+    },
+    {
+      "drawerId": "L37",
+      "partNum": "4510",
+      "color": "Red",
+      "elementId": "4170558",
+      "qty": 3
+    },
+    {
+      "drawerId": "L37",
+      "partNum": "4510",
+      "color": "White",
+      "qty": 4
     }
   ],
   "mocLocations": {
@@ -574846,9 +574896,12 @@
       "c": "Black",
       "d": "Plate Special 1 x 8 with Door Rail",
       "e": "451026",
-      "u": 1791916924851,
+      "u": 1796744758422,
       "at": 1791656721266,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4286009.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4286009.jpg",
+      "ea": [
+        "4286009"
+      ]
     },
     "10247|black": {
       "p": "10247",
@@ -607042,9 +607095,12 @@
       "c": "Red",
       "d": "Plate Special 1 x 8 with Door Rail",
       "e": "6078594",
-      "u": 1791916924851,
+      "u": 1796744758422,
       "at": 1791654404794,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4170558.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4170558.jpg",
+      "ea": [
+        "4170558"
+      ]
     },
     "65429|red": {
       "p": "65429",
@@ -667941,6 +667997,27 @@
       "d": "Brick Round Curved 1 x 1 x 1 1/3 Quarter Dome",
       "e": "6442360",
       "u": 1796744489371
+    },
+    "4510|blue": {
+      "p": "4510",
+      "c": "Blue",
+      "d": "Plate Special 1 x 8 with Door Rail",
+      "e": "4200501",
+      "u": 1796744758422
+    },
+    "4510|medium nougat": {
+      "p": "4510",
+      "c": "Medium Nougat",
+      "d": "Plate Special 1 x 8 with Door Rail",
+      "e": "6228396",
+      "u": 1796744758422
+    },
+    "4510|pearl gold": {
+      "p": "4510",
+      "c": "Pearl Gold",
+      "d": "Plate Special 1 x 8 with Door Rail",
+      "e": "6417695",
+      "u": 1796744758422
     }
   },
   "partKinds": {
@@ -673015,7 +673092,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-08T15:43:23.846Z"
+      "at": "2026-12-08T15:46:02.510Z"
     }
   },
   "syncMeta": {
@@ -673038,7 +673115,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-08T15:43:23.846Z",
+    "savedAt": "2026-12-08T15:46:02.510Z",
     "appVersion": "2026.11.24.1"
   }
 }
