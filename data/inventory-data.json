@@ -462668,7 +462668,7 @@
       "label": "L37",
       "notes": "1 x 8 with Door Rail",
       "group": "L",
-      "lastEdited": "2026-12-08T15:45:57.220Z"
+      "lastEdited": "2026-12-08T15:46:08.721Z"
     },
     {
       "id": "L38",
@@ -501533,7 +501533,7 @@
       "drawerId": "L37",
       "partNum": "4510",
       "color": "Dark Bluish Gray",
-      "qty": 27
+      "qty": 29
     },
     {
       "drawerId": "L37",
@@ -501982,6 +501982,25 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxevg0fv_3s2xi",
+      "label": "Vancouver BAM - 11/15/26 (batch 5)",
+      "bagId": "bagprog_mwle1zvo_uiai",
+      "bagLabel": "Vancouver BAM - 11/15/26",
+      "batch": 5,
+      "timestamp": "2026-12-08T15:46:08.827Z",
+      "items": [
+        {
+          "partNum": "4510",
+          "color": "Dark Bluish Gray",
+          "desc": "Plate Special 1 x 8 with Door Rail",
+          "elementId": "4210967",
+          "qty": 2,
+          "drawerId": "L37",
+          "drawerLabel": "L37"
+        }
+      ]
+    },
     {
       "id": "bag_mxevbozu_34kbo",
       "label": "Vancouver BAM - 11/15/26 (batch 4)",
@@ -562747,17 +562766,6 @@
       "label": "Vancouver BAM - 11/15/26",
       "items": [
         {
-          "partNum": "4510",
-          "color": "Dark Bluish Gray",
-          "desc": "Plate Special 1 x 8 with Door Rail",
-          "elementId": "4210967",
-          "qty": 2,
-          "drawerId": "",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
-        },
-        {
           "partNum": "27928",
           "color": "Reddish Brown",
           "desc": "Plate Special 2 x 2 Wedge, Center Stud, 1 x 1/2 Raised Tab",
@@ -562770,11 +562778,11 @@
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-08T15:42:47.369Z",
+      "savedAt": "2026-12-08T15:46:08.827Z",
       "moved": {
-        "batches": 4,
-        "pieces": 1391,
-        "last": "2026-12-08T15:42:47.369Z"
+        "batches": 5,
+        "pieces": 1393,
+        "last": "2026-12-08T15:46:08.827Z"
       }
     },
     {
@@ -673092,7 +673100,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-08T15:46:02.510Z"
+      "at": "2026-12-08T15:46:09.101Z"
     }
   },
   "syncMeta": {
@@ -673111,11 +673119,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-08T15:42:47.370Z",
+      "bags": "2026-12-08T15:46:08.827Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-08T15:46:02.510Z",
+    "savedAt": "2026-12-08T15:46:09.101Z",
     "appVersion": "2026.11.24.1"
   }
 }
