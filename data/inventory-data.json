@@ -463172,7 +463172,7 @@
       "label": "N21",
       "notes": "",
       "group": "N",
-      "lastEdited": "2026-12-08T15:41:28.169Z"
+      "lastEdited": "2026-12-08T15:42:47.235Z"
     },
     {
       "id": "N22",
@@ -501514,7 +501514,7 @@
       "drawerId": "N21",
       "partNum": "1871",
       "color": "White",
-      "qty": 1
+      "qty": 2
     }
   ],
   "mocLocations": {
@@ -501932,6 +501932,25 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxevbozu_34kbo",
+      "label": "Vancouver BAM - 11/15/26 (batch 4)",
+      "bagId": "bagprog_mwle1zvo_uiai",
+      "bagLabel": "Vancouver BAM - 11/15/26",
+      "batch": 4,
+      "timestamp": "2026-12-08T15:42:47.370Z",
+      "items": [
+        {
+          "partNum": "1871",
+          "color": "White",
+          "desc": "Brick Round Curved 1 x 1 x 1 1/3 Quarter Dome",
+          "elementId": "6442360",
+          "qty": 1,
+          "drawerId": "N21",
+          "drawerLabel": "N21"
+        }
+      ]
+    },
     {
       "id": "bag_mxeekg1a_2ztqm",
       "label": "Vancouver BAM - 11/15/26 (batch 3)",
@@ -562698,25 +562717,14 @@
           "matchCount": 0,
           "suggested": false,
           "sel": false
-        },
-        {
-          "partNum": "1871",
-          "color": "White",
-          "desc": "Brick Round Curved 1 x 1 x 1 1/3 Quarter Dome",
-          "elementId": "6442360",
-          "qty": 1,
-          "drawerId": "N21",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-08T07:54:06.929Z",
+      "savedAt": "2026-12-08T15:42:47.369Z",
       "moved": {
-        "batches": 3,
-        "pieces": 1390,
-        "last": "2026-12-08T07:53:42.190Z"
+        "batches": 4,
+        "pieces": 1391,
+        "last": "2026-12-08T15:42:47.369Z"
       }
     },
     {
@@ -673007,7 +673015,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-08T15:42:45.224Z"
+      "at": "2026-12-08T15:42:52.532Z"
     }
   },
   "syncMeta": {
@@ -673026,11 +673034,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-08T15:42:41.193Z",
+      "bags": "2026-12-08T15:42:47.370Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-08T15:42:45.224Z",
+    "savedAt": "2026-12-08T15:42:52.532Z",
     "appVersion": "2026.11.24.1"
   }
 }
