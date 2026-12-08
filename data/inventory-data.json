@@ -463144,7 +463144,7 @@
       "label": "N17",
       "notes": "",
       "group": "N",
-      "lastEdited": "2026-10-13T17:13:35.790Z"
+      "lastEdited": "2026-12-08T07:53:42.067Z"
     },
     {
       "id": "N18",
@@ -501478,6 +501478,19 @@
       "color": "Yellow",
       "elementId": "4106809",
       "qty": 1
+    },
+    {
+      "drawerId": "N17",
+      "partNum": "3612",
+      "color": "Red",
+      "qty": 1
+    },
+    {
+      "drawerId": "N17",
+      "partNum": "3613",
+      "color": "Blue",
+      "elementId": "",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -501895,6 +501908,34 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxeekg1a_2ztqm",
+      "label": "Vancouver BAM - 11/15/26 (batch 3)",
+      "bagId": "bagprog_mwle1zvo_uiai",
+      "bagLabel": "Vancouver BAM - 11/15/26",
+      "batch": 3,
+      "timestamp": "2026-12-08T07:53:42.190Z",
+      "items": [
+        {
+          "partNum": "3612",
+          "color": "Red",
+          "desc": "Arm Piece Straight with 2 and 3 Fingers",
+          "elementId": "4174740",
+          "qty": 1,
+          "drawerId": "N17",
+          "drawerLabel": "N17"
+        },
+        {
+          "partNum": "3613",
+          "color": "Blue",
+          "desc": "Arm Piece with Towball Socket, 3 Fingers",
+          "elementId": "",
+          "qty": 1,
+          "drawerId": "N17",
+          "drawerLabel": "N17"
+        }
+      ]
+    },
     {
       "id": "bag_mxe8vbo1_b26vb",
       "label": "Vancouver BAM - 11/15/26 (batch 2)",
@@ -562668,39 +562709,6 @@
           "sel": false
         },
         {
-          "partNum": "3612",
-          "color": "Red",
-          "desc": "Arm Piece Straight with 2 and 3 Fingers",
-          "elementId": "4174740",
-          "qty": 1,
-          "drawerId": "N17",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
-        },
-        {
-          "partNum": "3613",
-          "color": "Blue",
-          "desc": "Arm Piece with Towball Socket, 3 Fingers",
-          "elementId": "",
-          "qty": 1,
-          "drawerId": "",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
-        },
-        {
-          "partNum": "30374",
-          "color": "Light Bluish Gray",
-          "desc": "Bar 4L (Lightsaber Blade / Wand)",
-          "elementId": "4211628",
-          "qty": 1,
-          "drawerId": "",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
-        },
-        {
           "partNum": "87994",
           "color": "Light Bluish Gray",
           "desc": "Bar 3L",
@@ -562774,15 +562782,16 @@
           "qty": 1,
           "drawerId": "",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-08T07:53:28.633Z",
+      "savedAt": "2026-12-08T07:53:42.190Z",
       "moved": {
-        "batches": 2,
-        "pieces": 1388,
-        "last": "2026-12-08T05:14:12.049Z"
+        "batches": 3,
+        "pieces": 1390,
+        "last": "2026-12-08T07:53:42.190Z"
       }
     },
     {
@@ -667964,6 +667973,20 @@
       "d": "Brick Round 3 x 3 x 2 Recessed Center with 2 x 2 Studs and Axle Hole",
       "e": "6357913",
       "u": 1796706832025
+    },
+    "3612|red": {
+      "p": "3612",
+      "c": "Red",
+      "d": "Arm Piece Straight with 2 and 3 Fingers",
+      "e": "4174740",
+      "u": 1796716423391
+    },
+    "3613|blue": {
+      "p": "3613",
+      "c": "Blue",
+      "d": "Arm Piece with Towball Socket, 3 Fingers",
+      "e": "",
+      "u": 1796716423391
     }
   },
   "partKinds": {
@@ -673038,7 +673061,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-08T07:53:32.663Z"
+      "at": "2026-12-08T07:53:46.218Z"
     }
   },
   "syncMeta": {
@@ -673057,11 +673080,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-08T07:53:28.633Z",
+      "bags": "2026-12-08T07:53:42.190Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-08T07:53:32.663Z",
+    "savedAt": "2026-12-08T07:53:46.218Z",
     "appVersion": "2026.11.24.1"
   }
 }
