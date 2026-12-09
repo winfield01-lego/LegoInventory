@@ -462453,7 +462453,7 @@
       "label": "L6",
       "notes": "Small Lever and Sword / Rapier",
       "group": "L",
-      "lastEdited": "2026-12-09T06:17:06.865Z"
+      "lastEdited": "2026-12-09T06:18:41.651Z"
     },
     {
       "id": "L7",
@@ -501824,6 +501824,13 @@
       "color": "Orange",
       "elementId": "4140428",
       "qty": 1
+    },
+    {
+      "drawerId": "L6",
+      "partNum": "298c05",
+      "color": "Light Bluish Gray",
+      "elementId": "4226285",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -502241,6 +502248,25 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxfqm48s_kc1xx",
+      "label": "Olympia BAM - 12/6/2026 (batch 3)",
+      "bagId": "bagprog_mxflc3zy_psi6",
+      "bagLabel": "Olympia BAM - 12/6/2026",
+      "batch": 3,
+      "timestamp": "2026-12-09T06:18:41.788Z",
+      "items": [
+        {
+          "partNum": "298c05",
+          "color": "Light Bluish Gray",
+          "desc": "Lever Small Base with Light Bluish Gray Lever",
+          "elementId": "4226285",
+          "qty": 1,
+          "drawerId": "L6",
+          "drawerLabel": "L6"
+        }
+      ]
+    },
     {
       "id": "bag_mxfqk33d_4b54p",
       "label": "Olympia BAM - 12/6/2026 (batch 2)",
@@ -560914,25 +560940,14 @@
           "matchCount": 0,
           "suggested": false,
           "sel": false
-        },
-        {
-          "partNum": "298c05",
-          "color": "Light Bluish Gray",
-          "desc": "Lever Small Base with Light Bluish Gray Lever",
-          "elementId": "4226285",
-          "qty": 1,
-          "drawerId": "",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-09T06:17:06.985Z",
+      "savedAt": "2026-12-09T06:18:41.788Z",
       "moved": {
-        "batches": 2,
-        "pieces": 351,
-        "last": "2026-12-09T06:17:06.985Z"
+        "batches": 3,
+        "pieces": 352,
+        "last": "2026-12-09T06:18:41.788Z"
       }
     },
     {
@@ -576527,9 +576542,12 @@
       "c": "Light Bluish Gray",
       "d": "Lever Small Base with Light Bluish Gray Lever",
       "e": "6267587",
-      "u": 1791916924851,
+      "u": 1796797122989,
       "at": 1792904691991,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4226285.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4226285.jpg",
+      "ea": [
+        "4226285"
+      ]
     },
     "91405|light bluish gray": {
       "p": "91405",
@@ -676035,7 +676053,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-09T06:18:18.638Z"
+      "at": "2026-12-09T06:18:47.055Z"
     }
   },
   "syncMeta": {
@@ -676054,11 +676072,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-09T06:17:06.986Z",
+      "bags": "2026-12-09T06:18:41.788Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-09T06:18:18.638Z",
+    "savedAt": "2026-12-09T06:18:47.055Z",
     "appVersion": "2026.11.24.1"
   }
 }
