@@ -463918,7 +463918,7 @@
       "label": "R5",
       "notes": "Slope Plates",
       "group": "R",
-      "lastEdited": "2026-12-11T03:34:07.482Z"
+      "lastEdited": "2026-12-11T03:35:10.598Z"
     },
     {
       "id": "R6",
@@ -501965,6 +501965,25 @@
       "partNum": "15625",
       "color": "Black",
       "qty": 1
+    },
+    {
+      "drawerId": "R5",
+      "partNum": "4515",
+      "color": "Dark Bluish Gray",
+      "qty": 2
+    },
+    {
+      "drawerId": "R5",
+      "partNum": "4515",
+      "color": "Light Bluish Gray",
+      "elementId": "4211819",
+      "qty": 3
+    },
+    {
+      "drawerId": "R5",
+      "partNum": "4515",
+      "color": "White",
+      "qty": 5
     }
   ],
   "mocLocations": {
@@ -607541,9 +607560,12 @@
       "c": "Light Bluish Gray",
       "d": "Brick Sloped 10° 6 x 8",
       "e": "6440325",
-      "u": 1791916924851,
+      "u": 1796960111800,
       "at": 1791654806816,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4211819.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4211819.jpg",
+      "ea": [
+        "4211819"
+      ]
     },
     "4569|light bluish gray": {
       "p": "4569",
@@ -672130,6 +672152,20 @@
       "d": "Brick Curved 5 x 8 x 2/3, 4 Studs on Top",
       "e": "6186061",
       "u": 1796960048683
+    },
+    "4515|dark bluish gray": {
+      "p": "4515",
+      "c": "Dark Bluish Gray",
+      "d": "Brick Sloped 10° 6 x 8",
+      "e": "4211027",
+      "u": 1796960111800
+    },
+    "4515|white": {
+      "p": "4515",
+      "c": "White",
+      "d": "Brick Sloped 10° 6 x 8",
+      "e": "451501",
+      "u": 1796960111800
     }
   },
   "partKinds": {
@@ -677204,7 +677240,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-11T03:34:11.510Z"
+      "at": "2026-12-11T03:35:15.872Z"
     }
   },
   "syncMeta": {
@@ -677227,7 +677263,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-11T03:34:11.510Z",
+    "savedAt": "2026-12-11T03:35:15.872Z",
     "appVersion": "2026.11.24.1"
   }
 }
