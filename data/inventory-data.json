@@ -461185,7 +461185,7 @@
       "label": "H18",
       "notes": "",
       "group": "H",
-      "lastEdited": "2026-12-09T07:01:42.515Z"
+      "lastEdited": "2026-12-11T05:37:50.653Z"
     },
     {
       "id": "H19",
@@ -502597,6 +502597,12 @@
       "color": "Light Bluish Gray",
       "elementId": "4211661",
       "qty": 1
+    },
+    {
+      "drawerId": "H18",
+      "partNum": "4585",
+      "color": "Black",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -503014,6 +503020,25 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxik1adj_now3h",
+      "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 6)",
+      "bagId": "bagprog_mwsprig4_87gh",
+      "bagLabel": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26",
+      "batch": 6,
+      "timestamp": "2026-12-11T05:37:50.791Z",
+      "items": [
+        {
+          "partNum": "4585",
+          "color": "Black",
+          "desc": "Bracket 1 x 2 with 1 x 2 Vertical Studs",
+          "elementId": "6530055",
+          "qty": 1,
+          "drawerId": "H18",
+          "drawerLabel": "H18"
+        }
+      ]
+    },
     {
       "id": "bag_mxihpf4y_a6lbp",
       "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 5)",
@@ -566497,17 +566522,6 @@
           "sel": false
         },
         {
-          "partNum": "4585",
-          "color": "Black",
-          "desc": "Bracket 1 x 2 with 1 x 2 Vertical Studs",
-          "elementId": "6530055",
-          "qty": 1,
-          "drawerId": "",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
-        },
-        {
           "partNum": "66790",
           "color": "Dark Orange",
           "desc": "Plate Round Corners 8 x 8 x 2/3 Circle with Reduced Knobs",
@@ -566630,11 +566644,11 @@
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-11T04:32:37.858Z",
+      "savedAt": "2026-12-11T05:37:50.791Z",
       "moved": {
-        "batches": 5,
-        "pieces": 1106,
-        "last": "2026-12-11T04:32:37.858Z"
+        "batches": 6,
+        "pieces": 1107,
+        "last": "2026-12-11T05:37:50.791Z"
       }
     },
     {
@@ -677453,7 +677467,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-11T05:35:22.838Z"
+      "at": "2026-12-11T05:37:54.823Z"
     }
   },
   "syncMeta": {
@@ -677472,11 +677486,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-11T04:32:37.858Z",
+      "bags": "2026-12-11T05:37:50.791Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-11T05:35:22.838Z",
+    "savedAt": "2026-12-11T05:37:54.823Z",
     "appVersion": "2026.11.24.1"
   }
 }
