@@ -463864,7 +463864,7 @@
       "label": "Q7",
       "notes": "1 x 4 tall frames",
       "group": "Q",
-      "lastEdited": "2026-12-11T03:44:35.292Z"
+      "lastEdited": "2026-12-11T04:15:29.346Z"
     },
     {
       "id": "Q8",
@@ -502584,6 +502584,12 @@
       "partNum": "13349",
       "color": "Dark Bluish Gray",
       "qty": 1
+    },
+    {
+      "drawerId": "Q7",
+      "partNum": "40527",
+      "color": "Black",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -503001,6 +503007,25 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxih3dmv_13rzz",
+      "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 4)",
+      "bagId": "bagprog_mwsprig4_87gh",
+      "bagLabel": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26",
+      "batch": 4,
+      "timestamp": "2026-12-11T04:15:29.479Z",
+      "items": [
+        {
+          "partNum": "40527",
+          "color": "Black",
+          "desc": "Door Frame 1 x 4 x 4, No Holes",
+          "elementId": "6254519",
+          "qty": 1,
+          "drawerId": "Q7",
+          "drawerLabel": "Q7"
+        }
+      ]
+    },
     {
       "id": "bag_mxigz6tr_e0u4m",
       "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 3)",
@@ -566534,17 +566559,6 @@
           "sel": false
         },
         {
-          "partNum": "40527",
-          "color": "Black",
-          "desc": "Door Frame 1 x 4 x 4, No Holes",
-          "elementId": "6254519",
-          "qty": 1,
-          "drawerId": "",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
-        },
-        {
           "partNum": "42947",
           "color": "Black",
           "desc": "Brick Special 2 x 4 with Wheels Holder, Cross Slit with 2 x 2 Recessed and Hole",
@@ -566601,11 +566615,11 @@
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-11T04:12:14.030Z",
+      "savedAt": "2026-12-11T04:15:29.478Z",
       "moved": {
-        "batches": 3,
-        "pieces": 1104,
-        "last": "2026-12-11T04:12:14.031Z"
+        "batches": 4,
+        "pieces": 1105,
+        "last": "2026-12-11T04:15:29.478Z"
       }
     },
     {
@@ -677421,7 +677435,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-11T04:12:18.060Z"
+      "at": "2026-12-11T04:15:34.765Z"
     }
   },
   "syncMeta": {
@@ -677440,11 +677454,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-11T04:12:14.031Z",
+      "bags": "2026-12-11T04:15:29.479Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-11T04:12:18.060Z",
+    "savedAt": "2026-12-11T04:15:34.765Z",
     "appVersion": "2026.11.24.1"
   }
 }
