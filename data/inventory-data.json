@@ -463925,7 +463925,7 @@
       "label": "R6",
       "notes": "5 x 4 Arch",
       "group": "R",
-      "lastEdited": "2026-12-11T03:14:34.110Z"
+      "lastEdited": "2026-12-11T03:32:39.632Z"
     },
     {
       "id": "R7",
@@ -501953,6 +501953,12 @@
       "partNum": "47406",
       "color": "Black",
       "qty": 1
+    },
+    {
+      "drawerId": "R6",
+      "partNum": "15625",
+      "color": "Tan",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -502370,6 +502376,25 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxifkau6_ljafl",
+      "label": "Olympia BAM - 12/6/2026 (batch 4)",
+      "bagId": "bagprog_mxflc3zy_psi6",
+      "bagLabel": "Olympia BAM - 12/6/2026",
+      "batch": 4,
+      "timestamp": "2026-12-11T03:32:39.774Z",
+      "items": [
+        {
+          "partNum": "15625",
+          "color": "Tan",
+          "desc": "Brick Curved 5 x 8 x 2/3, 4 Studs on Top",
+          "elementId": "6093966",
+          "qty": 1,
+          "drawerId": "R6",
+          "drawerLabel": "R6"
+        }
+      ]
+    },
     {
       "id": "bag_mxifhfrh_slqt7",
       "label": "Bellevue Bricks and Wheels - 12/03/2026 (batch 2)",
@@ -561891,17 +561916,6 @@
           "sel": false
         },
         {
-          "partNum": "15625",
-          "color": "Tan",
-          "desc": "Brick Curved 5 x 8 x 2/3, 4 Studs on Top",
-          "elementId": "6093966",
-          "qty": 1,
-          "drawerId": "R6",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
           "partNum": "60808",
           "color": "Blue",
           "desc": "Panel 1 x 4 x 5 with Arched Window",
@@ -561976,15 +561990,15 @@
           "drawerId": "",
           "matchCount": 0,
           "suggested": false,
-          "sel": true
+          "sel": false
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-11T03:32:23.415Z",
+      "savedAt": "2026-12-11T03:32:39.774Z",
       "moved": {
-        "batches": 3,
-        "pieces": 352,
-        "last": "2026-12-09T06:18:41.788Z"
+        "batches": 4,
+        "pieces": 353,
+        "last": "2026-12-11T03:32:39.774Z"
       }
     },
     {
@@ -672096,6 +672110,13 @@
       "d": "Brick Curved 1 x 2 x 1 1/3 with Curved Top",
       "e": "4649759",
       "u": 1796958875462
+    },
+    "15625|tan": {
+      "p": "15625",
+      "c": "Tan",
+      "d": "Brick Curved 5 x 8 x 2/3, 4 Studs on Top",
+      "e": "6093966",
+      "u": 1796959960976
     }
   },
   "partKinds": {
@@ -677170,7 +677191,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-11T03:32:27.454Z"
+      "at": "2026-12-11T03:32:43.814Z"
     }
   },
   "syncMeta": {
@@ -677189,11 +677210,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-11T03:32:23.416Z",
+      "bags": "2026-12-11T03:32:39.774Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-11T03:32:27.454Z",
+    "savedAt": "2026-12-11T03:32:43.814Z",
     "appVersion": "2026.11.24.1"
   }
 }
