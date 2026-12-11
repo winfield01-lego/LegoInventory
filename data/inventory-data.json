@@ -463813,7 +463813,7 @@
       "label": "P4",
       "notes": "",
       "group": "P",
-      "lastEdited": "2026-11-07T19:49:31.894Z"
+      "lastEdited": "2026-12-11T03:30:26.036Z"
     },
     {
       "id": "P5",
@@ -501947,6 +501947,12 @@
       "partNum": "6091",
       "color": "Bright Light Blue",
       "qty": 1
+    },
+    {
+      "drawerId": "P4",
+      "partNum": "47406",
+      "color": "Black",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -502364,6 +502370,25 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxifhfrh_slqt7",
+      "label": "Bellevue Bricks and Wheels - 12/03/2026 (batch 2)",
+      "bagId": "bagprog_mxfsfrxw_rwvo",
+      "bagLabel": "Bellevue Bricks and Wheels - 12/03/2026",
+      "batch": 2,
+      "timestamp": "2026-12-11T03:30:26.189Z",
+      "items": [
+        {
+          "partNum": "47406",
+          "color": "Black",
+          "desc": "Brick Wedged, Curved Inverted 10 x 6 x 2 Cockpit",
+          "elementId": "4209683",
+          "qty": 1,
+          "drawerId": "P4",
+          "drawerLabel": "P4"
+        }
+      ]
+    },
     {
       "id": "bag_mxiex190_hgu1y",
       "label": "Bellevue Bricks and Wheels - 12/03/2026 (batch 1)",
@@ -561829,26 +561854,15 @@
     {
       "id": "bagprog_mxfsfrxw_rwvo",
       "label": "Bellevue Bricks and Wheels - 12/03/2026",
-      "items": [
-        {
-          "partNum": "47406",
-          "color": "Black",
-          "desc": "Brick Wedged, Curved Inverted 10 x 6 x 2 Cockpit",
-          "elementId": "4209683",
-          "qty": 1,
-          "drawerId": "P4",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
-        }
-      ],
+      "items": [],
       "keepOpen": true,
-      "savedAt": "2026-12-11T03:14:34.260Z",
+      "savedAt": "2026-12-11T03:30:30.562Z",
       "moved": {
-        "batches": 1,
-        "pieces": 148,
-        "last": "2026-12-11T03:14:34.260Z"
-      }
+        "batches": 2,
+        "pieces": 149,
+        "last": "2026-12-11T03:30:26.189Z"
+      },
+      "closedAt": "2026-12-11T03:30:30.562Z"
     },
     {
       "id": "bagprog_mxflc3zy_psi6",
@@ -677156,7 +677170,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-11T03:14:39.547Z"
+      "at": "2026-12-11T03:30:34.595Z"
     }
   },
   "syncMeta": {
@@ -677175,11 +677189,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-11T03:14:34.261Z",
+      "bags": "2026-12-11T03:30:30.562Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-11T03:14:39.547Z",
+    "savedAt": "2026-12-11T03:30:34.594Z",
     "appVersion": "2026.11.24.1"
   }
 }
