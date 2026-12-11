@@ -460190,7 +460190,7 @@
       "label": "B3",
       "notes": "Front Slopes",
       "group": "B",
-      "lastEdited": "2026-12-11T03:44:35.291Z"
+      "lastEdited": "2026-12-11T04:12:13.894Z"
     },
     {
       "id": "B4",
@@ -502578,6 +502578,12 @@
       "color": "Tan",
       "elementId": "6079724",
       "qty": 1
+    },
+    {
+      "drawerId": "B3",
+      "partNum": "13349",
+      "color": "Dark Bluish Gray",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -502995,6 +503001,25 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxigz6tr_e0u4m",
+      "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 3)",
+      "bagId": "bagprog_mwsprig4_87gh",
+      "bagLabel": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26",
+      "batch": 3,
+      "timestamp": "2026-12-11T04:12:14.031Z",
+      "items": [
+        {
+          "partNum": "13349",
+          "color": "Dark Bluish Gray",
+          "desc": "Brick Wedged, Sloped Inverted 4 x 4 Triple [4 Connections between Front Studs]",
+          "elementId": "6079036",
+          "qty": 1,
+          "drawerId": "B3",
+          "drawerLabel": "B3"
+        }
+      ]
+    },
     {
       "id": "bag_mxigydsn_rz376",
       "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 2)",
@@ -566509,17 +566534,6 @@
           "sel": false
         },
         {
-          "partNum": "13349",
-          "color": "Dark Bluish Gray",
-          "desc": "Brick Wedged, Sloped Inverted 4 x 4 Triple [4 Connections between Front Studs]",
-          "elementId": "6079036",
-          "qty": 1,
-          "drawerId": "",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
-        },
-        {
           "partNum": "40527",
           "color": "Black",
           "desc": "Door Frame 1 x 4 x 4, No Holes",
@@ -566587,11 +566601,11 @@
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-11T04:11:36.407Z",
+      "savedAt": "2026-12-11T04:12:14.030Z",
       "moved": {
-        "batches": 2,
-        "pieces": 1103,
-        "last": "2026-12-11T04:11:36.407Z"
+        "batches": 3,
+        "pieces": 1104,
+        "last": "2026-12-11T04:12:14.031Z"
       }
     },
     {
@@ -677407,7 +677421,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-11T04:11:41.680Z"
+      "at": "2026-12-11T04:12:18.060Z"
     }
   },
   "syncMeta": {
@@ -677426,11 +677440,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-11T04:11:36.407Z",
+      "bags": "2026-12-11T04:12:14.031Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-11T04:11:41.680Z",
+    "savedAt": "2026-12-11T04:12:18.060Z",
     "appVersion": "2026.11.24.1"
   }
 }
