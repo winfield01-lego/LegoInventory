@@ -460898,7 +460898,7 @@
       "label": "G21",
       "notes": "2 x 2 Dome",
       "group": "G",
-      "lastEdited": "2026-12-09T06:17:06.864Z"
+      "lastEdited": "2026-12-11T03:35:48.798Z"
     },
     {
       "id": "G22",
@@ -501984,6 +501984,12 @@
       "partNum": "4515",
       "color": "White",
       "qty": 5
+    },
+    {
+      "drawerId": "G21",
+      "partNum": "30367c",
+      "color": "Reddish Brown",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -672166,6 +672172,13 @@
       "d": "Brick Sloped 10° 6 x 8",
       "e": "451501",
       "u": 1796960111800
+    },
+    "30367c|reddish brown": {
+      "p": "30367c",
+      "c": "Reddish Brown",
+      "d": "Brick Round 2 x 2 Dome Top, Hollow Stud",
+      "e": "6096945",
+      "u": 1796960149999
     }
   },
   "partKinds": {
@@ -677240,7 +677253,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-11T03:35:15.872Z"
+      "at": "2026-12-11T03:35:52.839Z"
     }
   },
   "syncMeta": {
@@ -677263,7 +677276,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-11T03:35:15.872Z",
+    "savedAt": "2026-12-11T03:35:52.839Z",
     "appVersion": "2026.11.24.1"
   }
 }
