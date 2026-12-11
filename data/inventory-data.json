@@ -460400,7 +460400,7 @@
       "label": "E3",
       "notes": "Large Arches",
       "group": "E",
-      "lastEdited": "2026-11-04T05:38:27.363Z"
+      "lastEdited": "2026-12-11T04:11:36.281Z"
     },
     {
       "id": "E4",
@@ -502571,6 +502571,13 @@
       "partNum": "28192",
       "color": "Orange",
       "qty": 1
+    },
+    {
+      "drawerId": "E3",
+      "partNum": "16577",
+      "color": "Tan",
+      "elementId": "6079724",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -502988,6 +502995,25 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxigydsn_rz376",
+      "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 2)",
+      "bagId": "bagprog_mwsprig4_87gh",
+      "bagLabel": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26",
+      "batch": 2,
+      "timestamp": "2026-12-11T04:11:36.407Z",
+      "items": [
+        {
+          "partNum": "16577",
+          "color": "Tan",
+          "desc": "Brick Arch 1 x 8 x 2 Raised",
+          "elementId": "6079724",
+          "qty": 1,
+          "drawerId": "E3",
+          "drawerLabel": "E3"
+        }
+      ]
+    },
     {
       "id": "bag_mxifzn1c_ncthh",
       "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 1)",
@@ -566538,17 +566564,6 @@
           "sel": false
         },
         {
-          "partNum": "16577",
-          "color": "Tan",
-          "desc": "Brick Arch 1 x 8 x 2 Raised",
-          "elementId": "6079724",
-          "qty": 1,
-          "drawerId": "",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
           "partNum": "3942c",
           "color": "Light Bluish Gray",
           "desc": "Cone 2 x 2 x 2, Open Stud",
@@ -566572,11 +566587,11 @@
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-11T04:11:27.716Z",
+      "savedAt": "2026-12-11T04:11:36.407Z",
       "moved": {
-        "batches": 1,
-        "pieces": 1102,
-        "last": "2026-12-11T03:44:35.423Z"
+        "batches": 2,
+        "pieces": 1103,
+        "last": "2026-12-11T04:11:36.407Z"
       }
     },
     {
@@ -619031,9 +619046,12 @@
       "c": "Tan",
       "d": "Brick Arch 1 x 8 x 2 Raised",
       "e": "6313660",
-      "u": 1791916924851,
+      "u": 1796962297608,
       "at": 1791654586559,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/6079724.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/6079724.jpg",
+      "ea": [
+        "6079724"
+      ]
     },
     "93273|tan": {
       "p": "93273",
@@ -677389,7 +677407,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-11T04:11:31.743Z"
+      "at": "2026-12-11T04:11:41.680Z"
     }
   },
   "syncMeta": {
@@ -677408,11 +677426,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-11T04:11:27.716Z",
+      "bags": "2026-12-11T04:11:36.407Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-11T04:11:31.743Z",
+    "savedAt": "2026-12-11T04:11:41.680Z",
     "appVersion": "2026.11.24.1"
   }
 }
