@@ -460211,7 +460211,7 @@
       "label": "B6",
       "notes": "Plate with Grille, Wedge With Grille, Dish with Grille",
       "group": "B",
-      "lastEdited": "2026-10-30T20:33:54.238Z"
+      "lastEdited": "2026-12-11T04:32:37.726Z"
     },
     {
       "id": "B7",
@@ -502590,6 +502590,13 @@
       "partNum": "40527",
       "color": "Black",
       "qty": 1
+    },
+    {
+      "drawerId": "B6",
+      "partNum": "6177b",
+      "color": "Light Bluish Gray",
+      "elementId": "4211661",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -503007,6 +503014,25 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxihpf4y_a6lbp",
+      "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 5)",
+      "bagId": "bagprog_mwsprig4_87gh",
+      "bagLabel": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26",
+      "batch": 5,
+      "timestamp": "2026-12-11T04:32:37.858Z",
+      "items": [
+        {
+          "partNum": "6177b",
+          "color": "Light Bluish Gray",
+          "desc": "Plate Special Round 8 x 8 with 2 x 2 Center Studs with Groove",
+          "elementId": "4211661",
+          "qty": 1,
+          "drawerId": "B6",
+          "drawerLabel": "B6"
+        }
+      ]
+    },
     {
       "id": "bag_mxih3dmv_13rzz",
       "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 4)",
@@ -566471,17 +566497,6 @@
           "sel": false
         },
         {
-          "partNum": "6177b",
-          "color": "Light Bluish Gray",
-          "desc": "Plate Special Round 8 x 8 with 2 x 2 Center Studs with Groove",
-          "elementId": "4211661",
-          "qty": 1,
-          "drawerId": "",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
           "partNum": "4585",
           "color": "Black",
           "desc": "Bracket 1 x 2 with 1 x 2 Vertical Studs",
@@ -566615,11 +566630,11 @@
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-11T04:32:28.367Z",
+      "savedAt": "2026-12-11T04:32:37.858Z",
       "moved": {
-        "batches": 4,
-        "pieces": 1105,
-        "last": "2026-12-11T04:15:29.478Z"
+        "batches": 5,
+        "pieces": 1106,
+        "last": "2026-12-11T04:32:37.858Z"
       }
     },
     {
@@ -618139,9 +618154,12 @@
       "c": "Light Bluish Gray",
       "d": "Plate Special Round 8 x 8 with 2 x 2 Center Studs with Groove",
       "e": "4625582",
-      "u": 1791916924851,
+      "u": 1796963559059,
       "at": 1791654691519,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4211661.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4211661.jpg",
+      "ea": [
+        "4211661"
+      ]
     },
     "64121|[no color/any color]": {
       "p": "64121",
@@ -677435,7 +677453,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-11T04:32:32.405Z"
+      "at": "2026-12-11T04:32:43.135Z"
     }
   },
   "syncMeta": {
@@ -677454,11 +677472,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-11T04:32:28.369Z",
+      "bags": "2026-12-11T04:32:37.858Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-11T04:32:32.404Z",
+    "savedAt": "2026-12-11T04:32:43.135Z",
     "appVersion": "2026.11.24.1"
   }
 }
