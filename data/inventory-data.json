@@ -463918,7 +463918,7 @@
       "label": "R5",
       "notes": "Slope Plates",
       "group": "R",
-      "lastEdited": "2026-12-11T03:33:48.760Z"
+      "lastEdited": "2026-12-11T03:34:07.482Z"
     },
     {
       "id": "R6",
@@ -501958,6 +501958,12 @@
       "drawerId": "R6",
       "partNum": "15625",
       "color": "Tan",
+      "qty": 1
+    },
+    {
+      "drawerId": "R5",
+      "partNum": "15625",
+      "color": "Black",
       "qty": 1
     }
   ],
@@ -672117,6 +672123,13 @@
       "d": "Brick Curved 5 x 8 x 2/3, 4 Studs on Top",
       "e": "6093966",
       "u": 1796959960976
+    },
+    "15625|black": {
+      "p": "15625",
+      "c": "Black",
+      "d": "Brick Curved 5 x 8 x 2/3, 4 Studs on Top",
+      "e": "6186061",
+      "u": 1796960048683
     }
   },
   "partKinds": {
@@ -677191,7 +677204,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.11.24.1",
-      "at": "2026-12-11T03:33:52.795Z"
+      "at": "2026-12-11T03:34:11.510Z"
     }
   },
   "syncMeta": {
@@ -677214,7 +677227,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-11T03:33:52.795Z",
+    "savedAt": "2026-12-11T03:34:11.510Z",
     "appVersion": "2026.11.24.1"
   }
 }
