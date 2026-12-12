@@ -462099,7 +462099,7 @@
       "label": "Y3",
       "notes": "1x plates 2-12",
       "group": "Y Rolling Drawer",
-      "lastEdited": "2026-12-12T07:56:38.989Z"
+      "lastEdited": "2026-12-12T08:17:29.824Z"
     },
     {
       "id": "Y4",
@@ -483117,7 +483117,7 @@
       "partNum": "3623",
       "color": "Tan",
       "elementId": "362305",
-      "qty": 47
+      "qty": 52
     },
     {
       "drawerId": "Y3",
@@ -483176,13 +483176,13 @@
       "partNum": "3623",
       "color": "Light Bluish Gray",
       "elementId": "3623194",
-      "qty": 269
+      "qty": 279
     },
     {
       "drawerId": "Y3",
       "partNum": "3623",
       "color": "Dark Bluish Gray",
-      "qty": 62
+      "qty": 64
     },
     {
       "drawerId": "Y3",
@@ -483226,13 +483226,13 @@
       "drawerId": "Y3",
       "partNum": "78329",
       "color": "Dark Bluish Gray",
-      "qty": 57
+      "qty": 58
     },
     {
       "drawerId": "Y3",
       "partNum": "78329",
       "color": "Light Bluish Gray",
-      "qty": 127
+      "qty": 129
     },
     {
       "drawerId": "Y3",
@@ -483274,7 +483274,7 @@
       "drawerId": "Y3",
       "partNum": "3460",
       "color": "Dark Bluish Gray",
-      "qty": 23
+      "qty": 24
     },
     {
       "drawerId": "Y3",
@@ -483300,7 +483300,7 @@
       "drawerId": "Y3",
       "partNum": "3460",
       "color": "Light Bluish Gray",
-      "qty": 85
+      "qty": 86
     },
     {
       "drawerId": "Y3",
@@ -483332,7 +483332,7 @@
       "partNum": "3460",
       "color": "Tan",
       "elementId": "346005",
-      "qty": 10
+      "qty": 11
     },
     {
       "drawerId": "Y3",
@@ -483405,7 +483405,7 @@
       "drawerId": "Y3",
       "partNum": "4477",
       "color": "Black",
-      "qty": 60
+      "qty": 61
     },
     {
       "drawerId": "Y3",
@@ -483437,7 +483437,7 @@
       "partNum": "4477",
       "color": "Light Bluish Gray",
       "elementId": "4211495",
-      "qty": 25
+      "qty": 26
     },
     {
       "drawerId": "Y3",
@@ -483662,7 +483662,7 @@
       "partNum": "3710",
       "color": "Tan",
       "elementId": "371005",
-      "qty": 99
+      "qty": 102
     },
     {
       "drawerId": "Y3",
@@ -483693,7 +483693,7 @@
       "drawerId": "Y3",
       "partNum": "3710",
       "color": "Blue",
-      "qty": 172
+      "qty": 173
     },
     {
       "drawerId": "Y3",
@@ -483712,7 +483712,7 @@
       "drawerId": "Y3",
       "partNum": "3710",
       "color": "Light Bluish Gray",
-      "qty": 336
+      "qty": 344
     },
     {
       "drawerId": "Y3",
@@ -483829,7 +483829,7 @@
       "drawerId": "Y3",
       "partNum": "3666",
       "color": "Dark Bluish Gray",
-      "qty": 42
+      "qty": 58
     },
     {
       "drawerId": "Y3",
@@ -483861,7 +483861,7 @@
       "drawerId": "Y3",
       "partNum": "3666",
       "color": "Light Bluish Gray",
-      "qty": 142
+      "qty": 153
     },
     {
       "drawerId": "Y3",
@@ -483894,7 +483894,7 @@
       "partNum": "3666",
       "color": "Tan",
       "elementId": "366605",
-      "qty": 26
+      "qty": 28
     },
     {
       "drawerId": "Y3",
@@ -503069,6 +503069,160 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxk56ge8_ntp98",
+      "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 12)",
+      "bagId": "bagprog_mwsprig4_87gh",
+      "bagLabel": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26",
+      "batch": 12,
+      "timestamp": "2026-12-12T08:17:29.984Z",
+      "items": [
+        {
+          "partNum": "3623",
+          "color": "Dark Bluish Gray",
+          "desc": "Plate 1 x 3",
+          "elementId": "4211133",
+          "qty": 2,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3623",
+          "color": "Light Bluish Gray",
+          "desc": "Plate 1 x 3",
+          "elementId": "3623194",
+          "qty": 10,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3623",
+          "color": "Tan",
+          "desc": "Plate 1 x 3",
+          "elementId": "362305",
+          "qty": 5,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3710",
+          "color": "Blue",
+          "desc": "Plate 1 x 4",
+          "elementId": "371023",
+          "qty": 1,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3710",
+          "color": "Light Bluish Gray",
+          "desc": "Plate 1 x 4",
+          "elementId": "4211445",
+          "qty": 8,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3710",
+          "color": "Tan",
+          "desc": "Plate 1 x 4",
+          "elementId": "371005",
+          "qty": 3,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "78329",
+          "color": "Dark Bluish Gray",
+          "desc": "Plate 1 x 5",
+          "elementId": "6413109",
+          "qty": 1,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "78329",
+          "color": "Light Bluish Gray",
+          "desc": "Plate 1 x 5",
+          "elementId": "6372029",
+          "qty": 2,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3666",
+          "color": "Dark Bluish Gray",
+          "desc": "Plate 1 x 6",
+          "elementId": "4211056",
+          "qty": 16,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3666",
+          "color": "Light Bluish Gray",
+          "desc": "Plate 1 x 6",
+          "elementId": "4211438",
+          "qty": 11,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3666",
+          "color": "Tan",
+          "desc": "Plate 1 x 6",
+          "elementId": "366605",
+          "qty": 2,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3460",
+          "color": "Dark Bluish Gray",
+          "desc": "Plate 1 x 8",
+          "elementId": "4210998",
+          "qty": 1,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3460",
+          "color": "Light Bluish Gray",
+          "desc": "Plate 1 x 8",
+          "elementId": "4211425",
+          "qty": 1,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3460",
+          "color": "Tan",
+          "desc": "Plate 1 x 8",
+          "elementId": "346005",
+          "qty": 1,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "4477",
+          "color": "Black",
+          "desc": "Plate 1 x 10",
+          "elementId": "447726",
+          "qty": 1,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "4477",
+          "color": "Light Bluish Gray",
+          "desc": "Plate 1 x 10",
+          "elementId": "4211495",
+          "qty": 1,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        }
+      ]
+    },
     {
       "id": "bag_mxk4fn8s_wzzeu",
       "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 11)",
@@ -570286,190 +570440,14 @@
           "matchCount": 0,
           "suggested": false,
           "sel": false
-        },
-        {
-          "partNum": "3623",
-          "color": "Dark Bluish Gray",
-          "desc": "Plate 1 x 3",
-          "elementId": "4211133",
-          "qty": 2,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "3623",
-          "color": "Light Bluish Gray",
-          "desc": "Plate 1 x 3",
-          "elementId": "3623194",
-          "qty": 10,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "3623",
-          "color": "Tan",
-          "desc": "Plate 1 x 3",
-          "elementId": "362305",
-          "qty": 5,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "3710",
-          "color": "Blue",
-          "desc": "Plate 1 x 4",
-          "elementId": "371023",
-          "qty": 1,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "3710",
-          "color": "Light Bluish Gray",
-          "desc": "Plate 1 x 4",
-          "elementId": "4211445",
-          "qty": 8,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "3710",
-          "color": "Tan",
-          "desc": "Plate 1 x 4",
-          "elementId": "371005",
-          "qty": 3,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "78329",
-          "color": "Dark Bluish Gray",
-          "desc": "Plate 1 x 5",
-          "elementId": "6413109",
-          "qty": 1,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "78329",
-          "color": "Light Bluish Gray",
-          "desc": "Plate 1 x 5",
-          "elementId": "6372029",
-          "qty": 2,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "3666",
-          "color": "Dark Bluish Gray",
-          "desc": "Plate 1 x 6",
-          "elementId": "4211056",
-          "qty": 16,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "3666",
-          "color": "Light Bluish Gray",
-          "desc": "Plate 1 x 6",
-          "elementId": "4211438",
-          "qty": 11,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "3666",
-          "color": "Tan",
-          "desc": "Plate 1 x 6",
-          "elementId": "366605",
-          "qty": 2,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "3460",
-          "color": "Dark Bluish Gray",
-          "desc": "Plate 1 x 8",
-          "elementId": "4210998",
-          "qty": 1,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "3460",
-          "color": "Light Bluish Gray",
-          "desc": "Plate 1 x 8",
-          "elementId": "4211425",
-          "qty": 1,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "3460",
-          "color": "Tan",
-          "desc": "Plate 1 x 8",
-          "elementId": "346005",
-          "qty": 1,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "4477",
-          "color": "Black",
-          "desc": "Plate 1 x 10",
-          "elementId": "447726",
-          "qty": 1,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "4477",
-          "color": "Light Bluish Gray",
-          "desc": "Plate 1 x 10",
-          "elementId": "4211495",
-          "qty": 1,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-12T08:17:23.964Z",
+      "savedAt": "2026-12-12T08:17:29.984Z",
       "moved": {
-        "batches": 11,
-        "pieces": 2025,
-        "last": "2026-12-12T07:56:39.147Z"
+        "batches": 12,
+        "pieces": 2091,
+        "last": "2026-12-12T08:17:29.984Z"
       }
     },
     {
@@ -681483,7 +681461,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.11.1",
-      "at": "2026-12-12T08:17:27.992Z"
+      "at": "2026-12-12T08:17:34.040Z"
     }
   },
   "syncMeta": {
@@ -681502,11 +681480,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-12T08:17:23.964Z",
+      "bags": "2026-12-12T08:17:29.985Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-12T08:17:27.992Z",
+    "savedAt": "2026-12-12T08:17:34.040Z",
     "appVersion": "2026.12.11.1"
   }
 }
