@@ -461651,7 +461651,7 @@
       "label": "I41",
       "notes": "1 x 2 Jumper",
       "group": "I",
-      "lastEdited": "2026-12-11T03:44:35.283Z"
+      "lastEdited": "2026-12-12T06:28:33.581Z"
     },
     {
       "id": "I42",
@@ -461665,7 +461665,7 @@
       "label": "I43",
       "notes": "",
       "group": "I",
-      "lastEdited": "2026-12-11T03:44:35.286Z"
+      "lastEdited": "2026-12-12T06:28:33.581Z"
     },
     {
       "id": "I44",
@@ -462085,7 +462085,7 @@
       "label": "Y1",
       "notes": "2x plates 2-16",
       "group": "Y Rolling Drawer",
-      "lastEdited": "2026-12-12T06:20:43.638Z"
+      "lastEdited": "2026-12-12T06:28:33.581Z"
     },
     {
       "id": "Y2",
@@ -462099,7 +462099,7 @@
       "label": "Y3",
       "notes": "1x plates 2-12",
       "group": "Y Rolling Drawer",
-      "lastEdited": "2026-12-12T06:20:43.638Z"
+      "lastEdited": "2026-12-12T06:28:33.580Z"
     },
     {
       "id": "Y4",
@@ -462393,7 +462393,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-11T03:44:35.283Z"
+      "lastEdited": "2026-12-12T06:28:33.581Z"
     },
     {
       "id": "Z4",
@@ -478649,7 +478649,7 @@
       "partNum": "15573",
       "color": "White",
       "elementId": "379401",
-      "qty": 119
+      "qty": 121
     },
     {
       "drawerId": "I41",
@@ -478928,7 +478928,7 @@
       "drawerId": "I43",
       "partNum": "34103",
       "color": "Light Bluish Gray",
-      "qty": 93
+      "qty": 94
     },
     {
       "drawerId": "I43",
@@ -483481,7 +483481,7 @@
       "partNum": "3023",
       "color": "Tan",
       "elementId": "302305",
-      "qty": 184
+      "qty": 213
     },
     {
       "drawerId": "Y3",
@@ -483501,7 +483501,7 @@
       "drawerId": "Y3",
       "partNum": "3023",
       "color": "Reddish Brown",
-      "qty": 48
+      "qty": 51
     },
     {
       "drawerId": "Y3",
@@ -483547,7 +483547,7 @@
       "partNum": "3023",
       "color": "Light Bluish Gray",
       "elementId": "3023194",
-      "qty": 629
+      "qty": 662
     },
     {
       "drawerId": "Y3",
@@ -483599,7 +483599,7 @@
       "drawerId": "Y3",
       "partNum": "3023",
       "color": "Black",
-      "qty": 213
+      "qty": 216
     },
     {
       "drawerId": "Y3",
@@ -487353,7 +487353,7 @@
       "partNum": "3023",
       "color": "Trans-Clear",
       "elementId": "302310",
-      "qty": 59
+      "qty": 61
     },
     {
       "drawerId": "Z3",
@@ -487394,7 +487394,7 @@
       "partNum": "3023",
       "color": "Trans-Red",
       "elementId": "4101688",
-      "qty": 154
+      "qty": 155
     },
     {
       "drawerId": "Z3",
@@ -501337,7 +501337,7 @@
       "partNum": "3069b",
       "color": "Trans-Red",
       "elementId": "4189801",
-      "qty": 3
+      "qty": 4
     },
     {
       "drawerId": "H32",
@@ -502552,6 +502552,19 @@
       "partNum": "92593",
       "color": "White",
       "qty": 1
+    },
+    {
+      "drawerId": "Y1",
+      "partNum": "3069b",
+      "color": "Trans-Dark Blue",
+      "elementId": "4113854",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "2412b",
+      "color": "Trans-Orange",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -502969,6 +502982,115 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxk1aczn_4qi5v",
+      "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 9)",
+      "bagId": "bagprog_mwsprig4_87gh",
+      "bagLabel": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26",
+      "batch": 9,
+      "timestamp": "2026-12-12T06:28:33.731Z",
+      "items": [
+        {
+          "partNum": "3023",
+          "color": "Black",
+          "desc": "Plate 1 x 2",
+          "elementId": "302326",
+          "qty": 3,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3023",
+          "color": "Light Bluish Gray",
+          "desc": "Plate 1 x 2",
+          "elementId": "3023194",
+          "qty": 33,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3023",
+          "color": "Reddish Brown",
+          "desc": "Plate 1 x 2",
+          "elementId": "4211150",
+          "qty": 3,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3023",
+          "color": "Tan",
+          "desc": "Plate 1 x 2",
+          "elementId": "302305",
+          "qty": 29,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3023",
+          "color": "Trans-Clear",
+          "desc": "Plate 1 x 2",
+          "elementId": "302310",
+          "qty": 2,
+          "drawerId": "Z3",
+          "drawerLabel": "Z3"
+        },
+        {
+          "partNum": "3023",
+          "color": "Trans-Red",
+          "desc": "Plate 1 x 2",
+          "elementId": "4101688",
+          "qty": 1,
+          "drawerId": "Z3",
+          "drawerLabel": "Z3"
+        },
+        {
+          "partNum": "15573",
+          "color": "White",
+          "desc": "Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)",
+          "elementId": "379401",
+          "qty": 2,
+          "drawerId": "I41",
+          "drawerLabel": "I41"
+        },
+        {
+          "partNum": "34103",
+          "color": "Light Bluish Gray",
+          "desc": "Plate Special 1 x 3 with 2 Studs with Groove and Inside Stud Holder (Jumper)",
+          "elementId": "6211969",
+          "qty": 1,
+          "drawerId": "I43",
+          "drawerLabel": "I43"
+        },
+        {
+          "partNum": "3069b",
+          "color": "Trans-Red",
+          "desc": "Tile 1 x 2 with Groove",
+          "elementId": "4189801",
+          "qty": 1,
+          "drawerId": "Y1",
+          "drawerLabel": "Y1"
+        },
+        {
+          "partNum": "3069b",
+          "color": "Trans-Dark Blue",
+          "desc": "Tile 1 x 2 with Groove",
+          "elementId": "4113854",
+          "qty": 1,
+          "drawerId": "Y1",
+          "drawerLabel": "Y1"
+        },
+        {
+          "partNum": "2412b",
+          "color": "Trans-Orange",
+          "desc": "Tile Special 1 x 2 Grille with Bottom Groove",
+          "elementId": "30244182",
+          "qty": 1,
+          "drawerId": "Z3",
+          "drawerLabel": "Z3"
+        }
+      ]
+    },
     {
       "id": "bag_mxk10adg_uwixw",
       "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 8)",
@@ -569013,124 +569135,14 @@
           "matchCount": 0,
           "suggested": false,
           "sel": false
-        },
-        {
-          "partNum": "3023",
-          "color": "Black",
-          "desc": "Plate 1 x 2",
-          "elementId": "302326",
-          "qty": 3,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false
-        },
-        {
-          "partNum": "3023",
-          "color": "Light Bluish Gray",
-          "desc": "Plate 1 x 2",
-          "elementId": "3023194",
-          "qty": 33,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false
-        },
-        {
-          "partNum": "3023",
-          "color": "Reddish Brown",
-          "desc": "Plate 1 x 2",
-          "elementId": "4211150",
-          "qty": 3,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false
-        },
-        {
-          "partNum": "3023",
-          "color": "Tan",
-          "desc": "Plate 1 x 2",
-          "elementId": "302305",
-          "qty": 29,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false
-        },
-        {
-          "partNum": "3023",
-          "color": "Trans-Clear",
-          "desc": "Plate 1 x 2",
-          "elementId": "302310",
-          "qty": 2,
-          "drawerId": "Z3",
-          "matchCount": 0,
-          "suggested": false
-        },
-        {
-          "partNum": "3023",
-          "color": "Trans-Red",
-          "desc": "Plate 1 x 2",
-          "elementId": "4101688",
-          "qty": 1,
-          "drawerId": "Z3",
-          "matchCount": 0,
-          "suggested": false
-        },
-        {
-          "partNum": "15573",
-          "color": "White",
-          "desc": "Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)",
-          "elementId": "379401",
-          "qty": 2,
-          "drawerId": "I41",
-          "matchCount": 0,
-          "suggested": false
-        },
-        {
-          "partNum": "34103",
-          "color": "Light Bluish Gray",
-          "desc": "Plate Special 1 x 3 with 2 Studs with Groove and Inside Stud Holder (Jumper)",
-          "elementId": "6211969",
-          "qty": 1,
-          "drawerId": "I43",
-          "matchCount": 0,
-          "suggested": false
-        },
-        {
-          "partNum": "3069b",
-          "color": "Trans-Red",
-          "desc": "Tile 1 x 2 with Groove",
-          "elementId": "4189801",
-          "qty": 1,
-          "drawerId": "Y1",
-          "matchCount": 0,
-          "suggested": false
-        },
-        {
-          "partNum": "3069b",
-          "color": "Trans-Dark Blue",
-          "desc": "Tile 1 x 2 with Groove",
-          "elementId": "4113854",
-          "qty": 1,
-          "drawerId": "Y1",
-          "matchCount": 0,
-          "suggested": "part"
-        },
-        {
-          "partNum": "2412b",
-          "color": "Trans-Orange",
-          "desc": "Tile Special 1 x 2 Grille with Bottom Groove",
-          "elementId": "30244182",
-          "qty": 1,
-          "drawerId": "Z3",
-          "matchCount": 0,
-          "suggested": false
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-12T06:28:02.115Z",
+      "savedAt": "2026-12-12T06:28:33.731Z",
       "moved": {
-        "batches": 8,
-        "pieces": 1730,
-        "last": "2026-12-12T06:20:43.780Z"
+        "batches": 9,
+        "pieces": 1807,
+        "last": "2026-12-12T06:28:33.731Z"
       }
     },
     {
@@ -593356,9 +593368,12 @@
       "c": "Trans-Dark Blue",
       "d": "Tile 1 x 2 with Groove",
       "e": "6514219",
-      "u": 1791916924851,
+      "u": 1797056914931,
       "at": 1793834786148,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4113854.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4113854.jpg",
+      "ea": [
+        "4113854"
+      ]
     },
     "30153|trans green": {
       "p": "30153",
@@ -674974,6 +674989,13 @@
       "d": "Windscreen 5 x 2 x 1 2/3",
       "e": "4287844",
       "u": 1797056444981
+    },
+    "2412b|trans orange": {
+      "p": "2412b",
+      "c": "Trans-Orange",
+      "d": "Tile Special 1 x 2 Grille with Bottom Groove",
+      "e": "30244182",
+      "u": 1797056914931
     }
   },
   "partKinds": {
@@ -680048,7 +680070,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.11.1",
-      "at": "2026-12-12T06:28:06.144Z"
+      "at": "2026-12-12T06:28:39.005Z"
     }
   },
   "syncMeta": {
@@ -680067,11 +680089,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-12T06:28:02.115Z",
+      "bags": "2026-12-12T06:28:33.731Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-12T06:28:06.144Z",
+    "savedAt": "2026-12-12T06:28:39.005Z",
     "appVersion": "2026.12.11.1"
   }
 }
