@@ -463643,7 +463643,7 @@
       "label": "O43",
       "notes": "3 x 4 - 4 studs in center",
       "group": "O",
-      "lastEdited": "2026-12-13T04:37:58.387Z"
+      "lastEdited": "2026-12-13T04:38:31.835Z"
     },
     {
       "id": "O44",
@@ -503046,6 +503046,12 @@
       "color": "White",
       "elementId": "6132741",
       "qty": 3
+    },
+    {
+      "drawerId": "O43",
+      "partNum": "88646pr0004",
+      "color": "Black",
+      "qty": 9
     }
   ],
   "mocLocations": {
@@ -685177,6 +685183,13 @@
       "d": "Plate Special 3 x 4 with 1 x 4 Center Studs [Plain]",
       "e": "6224537",
       "u": 1797136679589
+    },
+    "88646pr0004|black": {
+      "p": "88646pr0004",
+      "c": "Black",
+      "d": "Plate Special 3 x 4 with 1 x 4 Center Studs and Silver Stars Print",
+      "e": "6498189",
+      "u": 1797136713037
     }
   },
   "partKinds": {
@@ -690251,7 +690264,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.11.1",
-      "at": "2026-12-13T04:38:03.681Z"
+      "at": "2026-12-13T04:38:35.877Z"
     }
   },
   "syncMeta": {
@@ -690274,7 +690287,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-13T04:38:03.681Z",
+    "savedAt": "2026-12-13T04:38:35.877Z",
     "appVersion": "2026.12.11.1"
   }
 }
