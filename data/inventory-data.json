@@ -463643,7 +463643,7 @@
       "label": "O43",
       "notes": "3 x 4 - 4 studs in center",
       "group": "O",
-      "lastEdited": "2026-12-13T04:35:12.855Z"
+      "lastEdited": "2026-12-13T04:37:58.387Z"
     },
     {
       "id": "O44",
@@ -503021,6 +503021,31 @@
       "partNum": "13269",
       "color": "Red",
       "qty": 1
+    },
+    {
+      "drawerId": "O43",
+      "partNum": "88646",
+      "color": "Black",
+      "qty": 17
+    },
+    {
+      "drawerId": "O43",
+      "partNum": "88646",
+      "color": "Light Bluish Gray",
+      "qty": 3
+    },
+    {
+      "drawerId": "O43",
+      "partNum": "88646",
+      "color": "Orange",
+      "qty": 1
+    },
+    {
+      "drawerId": "O43",
+      "partNum": "88646",
+      "color": "White",
+      "elementId": "6132741",
+      "qty": 3
     }
   ],
   "mocLocations": {
@@ -626974,9 +626999,12 @@
       "c": "White",
       "d": "Plate Special 3 x 4 with 1 x 4 Center Studs [Plain]",
       "e": "6550154",
-      "u": 1791916924851,
+      "u": 1797136679589,
       "at": 1791654677272,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/6132741.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/6132741.jpg",
+      "ea": [
+        "6132741"
+      ]
     },
     "4185|white": {
       "p": "4185",
@@ -685142,6 +685170,13 @@
       "d": "Brick Wedged, Sloped 45° 6 x 4 Double / 33°, 5 Bottom Tubes [Train Roof]",
       "e": "6174962",
       "u": 1797136468617
+    },
+    "88646|orange": {
+      "p": "88646",
+      "c": "Orange",
+      "d": "Plate Special 3 x 4 with 1 x 4 Center Studs [Plain]",
+      "e": "6224537",
+      "u": 1797136679589
     }
   },
   "partKinds": {
@@ -690216,7 +690251,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.11.1",
-      "at": "2026-12-13T04:35:16.901Z"
+      "at": "2026-12-13T04:38:03.681Z"
     }
   },
   "syncMeta": {
@@ -690239,7 +690274,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-13T04:35:16.901Z",
+    "savedAt": "2026-12-13T04:38:03.681Z",
     "appVersion": "2026.12.11.1"
   }
 }
