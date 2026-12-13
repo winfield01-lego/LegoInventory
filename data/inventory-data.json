@@ -463643,7 +463643,7 @@
       "label": "O43",
       "notes": "3 x 4 - 4 studs in center",
       "group": "O",
-      "lastEdited": "2026-12-13T04:38:31.835Z"
+      "lastEdited": "2026-12-13T04:40:00.953Z"
     },
     {
       "id": "O44",
@@ -503026,13 +503026,13 @@
       "drawerId": "O43",
       "partNum": "88646",
       "color": "Black",
-      "qty": 17
+      "qty": 31
     },
     {
       "drawerId": "O43",
       "partNum": "88646",
       "color": "Light Bluish Gray",
-      "qty": 3
+      "qty": 4
     },
     {
       "drawerId": "O43",
@@ -503469,6 +503469,34 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxlcumhk_f8nez",
+      "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 24)",
+      "bagId": "bagprog_mwsprig4_87gh",
+      "bagLabel": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26",
+      "batch": 24,
+      "timestamp": "2026-12-13T04:40:01.112Z",
+      "items": [
+        {
+          "partNum": "88646",
+          "color": "Black",
+          "desc": "Plate Special 3 x 4 with 1 x 4 Center Studs [Plain]",
+          "elementId": "4571146",
+          "qty": 14,
+          "drawerId": "O43",
+          "drawerLabel": "O43"
+        },
+        {
+          "partNum": "88646",
+          "color": "Light Bluish Gray",
+          "desc": "Plate Special 3 x 4 with 1 x 4 Center Studs [Plain]",
+          "elementId": "6079461",
+          "qty": 1,
+          "drawerId": "O43",
+          "drawerLabel": "O43"
+        }
+      ]
+    },
     {
       "id": "bag_mxlcnh07_xd7ac",
       "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 23)",
@@ -578955,28 +578983,6 @@
           "sel": false
         },
         {
-          "partNum": "88646",
-          "color": "Black",
-          "desc": "Plate Special 3 x 4 with 1 x 4 Center Studs [Plain]",
-          "elementId": "4571146",
-          "qty": 14,
-          "drawerId": "O43",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "88646",
-          "color": "Light Bluish Gray",
-          "desc": "Plate Special 3 x 4 with 1 x 4 Center Studs [Plain]",
-          "elementId": "6079461",
-          "qty": 1,
-          "drawerId": "O43",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
           "partNum": "3942c",
           "color": "Light Bluish Gray",
           "desc": "Cone 2 x 2 x 2, Open Stud",
@@ -578985,15 +578991,15 @@
           "drawerId": "",
           "matchCount": 0,
           "suggested": false,
-          "sel": true
+          "sel": false
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-13T04:39:00.288Z",
+      "savedAt": "2026-12-13T04:40:01.112Z",
       "moved": {
-        "batches": 23,
-        "pieces": 4000,
-        "last": "2026-12-13T04:34:27.415Z"
+        "batches": 24,
+        "pieces": 4015,
+        "last": "2026-12-13T04:40:01.112Z"
       }
     },
     {
@@ -690264,7 +690270,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.11.1",
-      "at": "2026-12-13T04:39:04.319Z"
+      "at": "2026-12-13T04:40:05.141Z"
     }
   },
   "syncMeta": {
@@ -690283,11 +690289,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-13T04:39:00.288Z",
+      "bags": "2026-12-13T04:40:01.112Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-13T04:39:04.319Z",
+    "savedAt": "2026-12-13T04:40:05.141Z",
     "appVersion": "2026.12.11.1"
   }
 }
