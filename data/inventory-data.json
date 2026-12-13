@@ -463760,7 +463760,7 @@
       "label": "O60",
       "notes": "3 x 1 Inverted Slope",
       "group": "O",
-      "lastEdited": "2026-12-12T22:27:33.395Z"
+      "lastEdited": "2026-12-13T04:33:31.705Z"
     },
     {
       "id": "O61",
@@ -502952,6 +502952,24 @@
       "color": "Nougat",
       "elementId": "6074308",
       "qty": 1
+    },
+    {
+      "drawerId": "O60",
+      "partNum": "18759",
+      "color": "Light Bluish Gray",
+      "qty": 4
+    },
+    {
+      "drawerId": "O60",
+      "partNum": "18759",
+      "color": "Tan",
+      "qty": 1
+    },
+    {
+      "drawerId": "O60",
+      "partNum": "18759",
+      "color": "Dark Bluish Gray",
+      "qty": 3
     }
   ],
   "mocLocations": {
@@ -503369,6 +503387,43 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxlcma58_uxv7h",
+      "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 22)",
+      "bagId": "bagprog_mwsprig4_87gh",
+      "bagLabel": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26",
+      "batch": 22,
+      "timestamp": "2026-12-13T04:33:31.869Z",
+      "items": [
+        {
+          "partNum": "18759",
+          "color": "Light Bluish Gray",
+          "desc": "Brick Sloped Inverted 45° 3 x 1 Double with 2 Blocked Open Studs",
+          "elementId": "6088708",
+          "qty": 4,
+          "drawerId": "O60",
+          "drawerLabel": "O60"
+        },
+        {
+          "partNum": "18759",
+          "color": "Tan",
+          "desc": "Brick Sloped Inverted 45° 3 x 1 Double with 2 Blocked Open Studs",
+          "elementId": "234105",
+          "qty": 1,
+          "drawerId": "O60",
+          "drawerLabel": "O60"
+        },
+        {
+          "partNum": "18759",
+          "color": "Dark Bluish Gray",
+          "desc": "Brick Sloped Inverted 45° 3 x 1 Double with 2 Blocked Open Studs",
+          "elementId": "6100124",
+          "qty": 3,
+          "drawerId": "O60",
+          "drawerLabel": "O60"
+        }
+      ]
+    },
     {
       "id": "bag_mxlatlr3_7m99u",
       "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26 (batch 21)",
@@ -578428,28 +578483,6 @@
       "label": "Portland BAM - 11/20/2026 - 11/28/26 and Vancouver BAM 11/24/26",
       "items": [
         {
-          "partNum": "18759",
-          "color": "Light Bluish Gray",
-          "desc": "Brick Sloped Inverted 45° 3 x 1 Double with 2 Blocked Open Studs",
-          "elementId": "6088708",
-          "qty": 4,
-          "drawerId": "O60",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "18759",
-          "color": "Tan",
-          "desc": "Brick Sloped Inverted 45° 3 x 1 Double with 2 Blocked Open Studs",
-          "elementId": "234105",
-          "qty": 1,
-          "drawerId": "O60",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
           "partNum": "42947",
           "color": "Black",
           "desc": "Brick Special 2 x 4 with Wheels Holder, Cross Slit with 2 x 2 Recessed and Hole",
@@ -578501,7 +578534,8 @@
           "qty": 1,
           "drawerId": "P10",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "11212",
@@ -578511,7 +578545,8 @@
           "qty": 1,
           "drawerId": "P10",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "11212",
@@ -578521,7 +578556,8 @@
           "qty": 3,
           "drawerId": "P10",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "11212",
@@ -578531,7 +578567,8 @@
           "qty": 1,
           "drawerId": "P10",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "11212",
@@ -578541,7 +578578,8 @@
           "qty": 4,
           "drawerId": "P10",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "11212",
@@ -578551,7 +578589,8 @@
           "qty": 1,
           "drawerId": "P10",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "11212",
@@ -578561,7 +578600,8 @@
           "qty": 1,
           "drawerId": "P10",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "11212",
@@ -578571,7 +578611,8 @@
           "qty": 1,
           "drawerId": "P10",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "3666",
@@ -578581,7 +578622,8 @@
           "qty": 1,
           "drawerId": "Y3",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "3666",
@@ -578591,7 +578633,8 @@
           "qty": 1,
           "drawerId": "Y3",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "3666",
@@ -578601,7 +578644,8 @@
           "qty": 3,
           "drawerId": "Y3",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "3666",
@@ -578611,7 +578655,8 @@
           "qty": 3,
           "drawerId": "Y3",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "3460",
@@ -578621,7 +578666,8 @@
           "qty": 1,
           "drawerId": "Y3",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "3460",
@@ -578631,7 +578677,8 @@
           "qty": 2,
           "drawerId": "Y3",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "3710",
@@ -578641,7 +578688,8 @@
           "qty": 1,
           "drawerId": "Y3",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "65734",
@@ -578651,7 +578699,8 @@
           "qty": 1,
           "drawerId": "",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "65734",
@@ -578661,7 +578710,8 @@
           "qty": 1,
           "drawerId": "",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "15332",
@@ -578671,7 +578721,8 @@
           "qty": 1,
           "drawerId": "S2",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "87079",
@@ -578681,7 +578732,8 @@
           "qty": 2,
           "drawerId": "Y1",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "3395",
@@ -578691,7 +578743,8 @@
           "qty": 1,
           "drawerId": "",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "43056",
@@ -578701,7 +578754,8 @@
           "qty": 1,
           "drawerId": "O35",
           "matchCount": 0,
-          "suggested": "part"
+          "suggested": "part",
+          "sel": false
         },
         {
           "partNum": "3149bc01",
@@ -578711,7 +578765,8 @@
           "qty": 1,
           "drawerId": "O46",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "5540",
@@ -578721,7 +578776,8 @@
           "qty": 1,
           "drawerId": "H11",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "6187",
@@ -578731,7 +578787,8 @@
           "qty": 2,
           "drawerId": "L15",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "43898",
@@ -578741,7 +578798,8 @@
           "qty": 2,
           "drawerId": "F14",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "65734",
@@ -578751,7 +578809,8 @@
           "qty": 1,
           "drawerId": "",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "11301",
@@ -578761,7 +578820,8 @@
           "qty": 1,
           "drawerId": "E9",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "47753",
@@ -578771,7 +578831,8 @@
           "qty": 1,
           "drawerId": "D3",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "44728",
@@ -578781,7 +578842,8 @@
           "qty": 1,
           "drawerId": "T9",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "3002",
@@ -578791,7 +578853,8 @@
           "qty": 1,
           "drawerId": "U2",
           "matchCount": 0,
-          "suggested": "part"
+          "suggested": "part",
+          "sel": false
         },
         {
           "partNum": "3038",
@@ -578801,7 +578864,8 @@
           "qty": 1,
           "drawerId": "T7",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "4035",
@@ -578811,7 +578875,8 @@
           "qty": 1,
           "drawerId": "O33",
           "matchCount": 0,
-          "suggested": "part"
+          "suggested": "part",
+          "sel": false
         },
         {
           "partNum": "13269",
@@ -578821,7 +578886,8 @@
           "qty": 1,
           "drawerId": "N44",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "13269",
@@ -578831,7 +578897,8 @@
           "qty": 1,
           "drawerId": "N44",
           "matchCount": 0,
-          "suggested": "part"
+          "suggested": "part",
+          "sel": false
         },
         {
           "partNum": "60592",
@@ -578841,7 +578908,8 @@
           "qty": 1,
           "drawerId": "Q3",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "13731",
@@ -578851,7 +578919,8 @@
           "qty": 1,
           "drawerId": "L42",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "48205",
@@ -578861,7 +578930,8 @@
           "qty": 1,
           "drawerId": "M10",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "78443",
@@ -578871,7 +578941,8 @@
           "qty": 1,
           "drawerId": "M43",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "98302",
@@ -578881,7 +578952,8 @@
           "qty": 1,
           "drawerId": "B2",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "30361c",
@@ -578891,7 +578963,8 @@
           "qty": 1,
           "drawerId": "K20",
           "matchCount": 0,
-          "suggested": false
+          "suggested": false,
+          "sel": false
         },
         {
           "partNum": "98585",
@@ -578901,26 +578974,16 @@
           "qty": 1,
           "drawerId": "K24",
           "matchCount": 0,
-          "suggested": false
-        },
-        {
-          "partNum": "18759",
-          "color": "Dark Bluish Gray",
-          "desc": "Brick Sloped Inverted 45° 3 x 1 Double with 2 Blocked Open Studs",
-          "elementId": "6100124",
-          "qty": 3,
-          "drawerId": "O60",
-          "matchCount": 0,
           "suggested": false,
-          "sel": true
+          "sel": false
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-13T04:33:26.646Z",
+      "savedAt": "2026-12-13T04:33:31.868Z",
       "moved": {
-        "batches": 21,
-        "pieces": 3938,
-        "last": "2026-12-13T03:43:14.271Z"
+        "batches": 22,
+        "pieces": 3946,
+        "last": "2026-12-13T04:33:31.868Z"
       }
     },
     {
@@ -685048,6 +685111,13 @@
       "d": "Plant / Animal Body Part, Tree / Branch / Tail / Appendage Bladed with Pin",
       "e": "6186140",
       "u": 1797133395473
+    },
+    "18759|tan": {
+      "p": "18759",
+      "c": "Tan",
+      "d": "Brick Sloped Inverted 45° 3 x 1 Double with 2 Blocked Open Studs",
+      "e": "234105",
+      "u": 1797136413070
     }
   },
   "partKinds": {
@@ -690122,7 +690192,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.11.1",
-      "at": "2026-12-13T04:33:30.676Z"
+      "at": "2026-12-13T04:33:35.899Z"
     }
   },
   "syncMeta": {
@@ -690141,11 +690211,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-13T04:33:26.647Z",
+      "bags": "2026-12-13T04:33:31.869Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-11-15T04:46:30.060Z"
     },
-    "savedAt": "2026-12-13T04:33:30.676Z",
+    "savedAt": "2026-12-13T04:33:35.899Z",
     "appVersion": "2026.12.11.1"
   }
 }
