@@ -705284,6 +705284,31 @@
     }
   },
   "recolorSchemes": {},
+  "buildTiers": {
+    "order": [
+      "short",
+      "long",
+      "l_1",
+      "l_2",
+      "l_alllmoooost-theeereeee",
+      "l_basic-parts",
+      "l_star-trek-2",
+      "l_star-trek-3",
+      "l_y"
+    ],
+    "labels": {
+      "short": "Short-term",
+      "long": "Long-term",
+      "l_1": "1",
+      "l_2": "2",
+      "l_alllmoooost-theeereeee": "Alllmoooost Theeereeee",
+      "l_basic-parts": "Basic Parts",
+      "l_star-trek-2": "Star Trek 2",
+      "l_star-trek-3": "Star Trek 3",
+      "l_y": "y"
+    },
+    "at": 0
+  },
   "dataFormat": {
     "slim": true,
     "at": 1791921894441
@@ -705301,8 +705326,8 @@
     },
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
-      "v": "2026.12.13.2",
-      "at": "2026-12-17T06:22:54.450Z"
+      "v": "2026.12.15.1",
+      "at": "2026-12-17T14:58:44.545Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -705330,7 +705355,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-17T06:21:12.562Z"
     },
-    "savedAt": "2026-12-17T06:22:54.450Z",
-    "appVersion": "2026.12.13.2"
+    "savedAt": "2026-12-17T14:58:44.545Z",
+    "appVersion": "2026.12.15.1"
   }
 }
