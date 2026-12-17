@@ -119999,7 +119999,7 @@
       "",
       "USS Enterprise - TOS 60th Anniversary",
       "",
-      0,
+      1,
       0,
       ""
     ],
@@ -460912,7 +460912,7 @@
       "label": "G21",
       "notes": "2 x 2 Dome",
       "group": "G",
-      "lastEdited": "2026-12-14T03:16:11.761Z"
+      "lastEdited": "2026-12-17T06:21:12.563Z"
     },
     {
       "id": "G22",
@@ -471067,7 +471067,7 @@
       "drawerId": "G21",
       "partNum": "30367c",
       "color": "Orange",
-      "qty": 3
+      "qty": 2
     },
     {
       "drawerId": "G21",
@@ -503405,7 +503405,7 @@
     },
     {
       "name": "USS Enterprise - TOS 60th Anniversary",
-      "lastEdited": "2026-12-17T06:21:01.981Z",
+      "lastEdited": "2026-12-17T06:21:12.568Z",
       "tier": "short"
     },
     {
@@ -581061,6 +581061,98 @@
     }
   ],
   "pullLog": [
+    {
+      "id": "pull_mxr685ww_zp3n",
+      "timestamp": "2026-12-17T06:21:12.561Z",
+      "kind": "moc",
+      "key": "USS Enterprise - TOS 60th Anniversary",
+      "name": "USS Enterprise - TOS 60th Anniversary",
+      "lines": [
+        {
+          "partNum": "30367c",
+          "color": "Orange",
+          "desc": "Brick Round 2 x 2 Dome Top, Hollow Stud",
+          "elementId": "4125257",
+          "qty": 1,
+          "drawerId": "G21",
+          "drawerLabel": "G21",
+          "done": false
+        }
+      ],
+      "stillNeeded": [
+        {
+          "partNum": "1871",
+          "color": "Light Bluish Gray",
+          "desc": "Brick Round Curved 1 x 1 x 1 1/3 Quarter Dome",
+          "elementId": "6395504",
+          "qty": 1
+        },
+        {
+          "partNum": "25269",
+          "color": "Metallic Silver",
+          "desc": "Tile Round 1 x 1 Quarter",
+          "elementId": "6294879",
+          "qty": 1
+        },
+        {
+          "partNum": "3706",
+          "color": "Black",
+          "desc": "Technic Axle 6",
+          "elementId": "370626",
+          "qty": 2
+        },
+        {
+          "partNum": "43857",
+          "color": "Light Bluish Gray",
+          "desc": "Technic Beam 1 x 2 Thick",
+          "elementId": "4211862",
+          "qty": 1
+        },
+        {
+          "partNum": "44294",
+          "color": "Light Bluish Gray",
+          "desc": "Technic Axle 7",
+          "elementId": "4211805",
+          "qty": 2
+        },
+        {
+          "partNum": "4519",
+          "color": "Light Bluish Gray",
+          "desc": "Technic Axle 3",
+          "elementId": "4211815",
+          "qty": 1
+        },
+        {
+          "partNum": "4585",
+          "color": "Black",
+          "desc": "Bracket 1 x 2 with 1 x 2 Vertical Studs",
+          "elementId": "6530055",
+          "qty": 1
+        },
+        {
+          "partNum": "4592",
+          "color": "White",
+          "desc": "Lever Small Base",
+          "elementId": "459201",
+          "qty": 2
+        },
+        {
+          "partNum": "47905",
+          "color": "Light Bluish Gray",
+          "desc": "Brick Special 1 x 1 with Studs on 2 Sides",
+          "elementId": "4213567",
+          "qty": 2
+        },
+        {
+          "partNum": "93168",
+          "color": "Light Bluish Gray",
+          "desc": "Cylinder 3 x 6 x 2 2/3 Horizontal Solid Studs",
+          "elementId": "4645089",
+          "qty": 1
+        }
+      ],
+      "undone": false
+    },
     {
       "id": "pull_mxmpaoh6_9ozp",
       "timestamp": "2026-12-14T03:16:11.754Z",
@@ -705210,7 +705302,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.13.2",
-      "at": "2026-12-17T06:21:06.010Z"
+      "at": "2026-12-17T06:21:16.602Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -705236,9 +705328,9 @@
     "stamps": {
       "bags": "2026-12-14T01:37:59.979Z",
       "shopping": "2026-11-16T03:35:35.640Z",
-      "pull": "2026-12-14T03:16:11.754Z"
+      "pull": "2026-12-17T06:21:12.562Z"
     },
-    "savedAt": "2026-12-17T06:21:06.010Z",
+    "savedAt": "2026-12-17T06:21:16.601Z",
     "appVersion": "2026.12.13.2"
   }
 }
