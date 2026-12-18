@@ -466717,7 +466717,7 @@
       "label": "N36",
       "notes": "",
       "group": "N",
-      "lastEdited": "2026-10-13T17:13:35.790Z"
+      "lastEdited": "2026-12-18T16:58:40.693Z"
     },
     {
       "id": "N37",
@@ -467271,7 +467271,7 @@
       "label": "P7",
       "notes": "",
       "group": "P",
-      "lastEdited": "2026-10-13T17:14:14.307Z"
+      "lastEdited": "2026-12-18T16:58:40.692Z"
     },
     {
       "id": "P8",
@@ -506521,6 +506521,24 @@
       "color": "Tan",
       "elementId": "4209902",
       "qty": 3
+    },
+    {
+      "drawerId": "P7",
+      "partNum": "3456",
+      "color": "Tan",
+      "qty": 2
+    },
+    {
+      "drawerId": "N36",
+      "partNum": "41948",
+      "color": "Bright Green",
+      "qty": 1
+    },
+    {
+      "drawerId": "N36",
+      "partNum": "41948",
+      "color": "Red",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -506938,6 +506956,43 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxt8ft4d_rhowu",
+      "label": "Ebay Bulk Boxes (batch 83)",
+      "bagId": "bagprog_mvoo1wik_nkx0",
+      "bagLabel": "Ebay Bulk Boxes",
+      "batch": 83,
+      "timestamp": "2026-12-18T16:58:40.813Z",
+      "items": [
+        {
+          "partNum": "3456",
+          "color": "Tan",
+          "desc": "Plate 6 x 14",
+          "elementId": "6172372",
+          "qty": 2,
+          "drawerId": "P7",
+          "drawerLabel": "P7"
+        },
+        {
+          "partNum": "41948",
+          "color": "Bright Green",
+          "desc": "Plate 8 x 8 with Rounded End",
+          "elementId": "6378799",
+          "qty": 1,
+          "drawerId": "N36",
+          "drawerLabel": "N36"
+        },
+        {
+          "partNum": "41948",
+          "color": "Red",
+          "desc": "Plate 8 x 8 with Rounded End",
+          "elementId": "6471614",
+          "qty": 1,
+          "drawerId": "N36",
+          "drawerLabel": "N36"
+        }
+      ]
+    },
     {
       "id": "bag_mxt5oelz_ip3wn",
       "label": "Ebay Bulk Boxes (batch 82)",
@@ -598497,47 +598552,13 @@
     {
       "id": "bagprog_mvoo1wik_nkx0",
       "label": "Ebay Bulk Boxes",
-      "items": [
-        {
-          "partNum": "3456",
-          "color": "Tan",
-          "desc": "Plate 6 x 14",
-          "elementId": "6172372",
-          "qty": 2,
-          "drawerId": "P7",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "41948",
-          "color": "Bright Green",
-          "desc": "Plate 8 x 8 with Rounded End",
-          "elementId": "6378799",
-          "qty": 1,
-          "drawerId": "N36",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
-        },
-        {
-          "partNum": "41948",
-          "color": "Red",
-          "desc": "Plate 8 x 8 with Rounded End",
-          "elementId": "6471614",
-          "qty": 1,
-          "drawerId": "N36",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
-        }
-      ],
+      "items": [],
       "keepOpen": true,
-      "savedAt": "2026-12-18T16:58:33.170Z",
+      "savedAt": "2026-12-18T16:58:40.813Z",
       "moved": {
-        "batches": 82,
-        "pieces": 6533,
-        "last": "2026-12-18T15:41:23.063Z"
+        "batches": 83,
+        "pieces": 6537,
+        "last": "2026-12-18T16:58:40.813Z"
       }
     },
     {
@@ -705106,6 +705127,27 @@
       "d": "Wedge Plate 8 x 8 Cut Corner",
       "e": "6039600",
       "u": 1797608484264
+    },
+    "3456|tan": {
+      "p": "3456",
+      "c": "Tan",
+      "d": "Plate 6 x 14",
+      "e": "6172372",
+      "u": 1797613122014
+    },
+    "41948|bright green": {
+      "p": "41948",
+      "c": "Bright Green",
+      "d": "Plate 8 x 8 with Rounded End",
+      "e": "6378799",
+      "u": 1797613122014
+    },
+    "41948|red": {
+      "p": "41948",
+      "c": "Red",
+      "d": "Plate 8 x 8 with Rounded End",
+      "e": "6471614",
+      "u": 1797613122014
     }
   },
   "partKinds": {
@@ -710205,7 +710247,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.15.1",
-      "at": "2026-12-18T16:58:37.221Z"
+      "at": "2026-12-18T16:58:44.854Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -710234,11 +710276,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-18T16:58:33.170Z",
+      "bags": "2026-12-18T16:58:40.814Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-18T16:58:37.221Z",
+    "savedAt": "2026-12-18T16:58:44.854Z",
     "appVersion": "2026.12.15.1"
   }
 }
