@@ -598109,9 +598109,20 @@
     {
       "id": "bagprog_mvoo1wik_nkx0",
       "label": "Ebay Bulk Boxes",
-      "items": [],
+      "items": [
+        {
+          "partNum": "3026",
+          "color": "Red",
+          "desc": "Plate 6 x 24",
+          "elementId": "",
+          "qty": 1,
+          "drawerId": "P9",
+          "matchCount": 0,
+          "suggested": false
+        }
+      ],
       "keepOpen": true,
-      "savedAt": "2026-11-13T06:41:27.372Z",
+      "savedAt": "2026-12-18T15:33:34.252Z",
       "moved": {
         "batches": 81,
         "pieces": 6487,
@@ -709746,7 +709757,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.15.1",
-      "at": "2026-12-18T05:15:50.125Z"
+      "at": "2026-12-18T15:33:38.301Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -709775,11 +709786,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-14T01:37:59.979Z",
+      "bags": "2026-12-18T15:33:34.255Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-18T05:15:50.125Z",
+    "savedAt": "2026-12-18T15:33:38.301Z",
     "appVersion": "2026.12.15.1"
   }
 }
