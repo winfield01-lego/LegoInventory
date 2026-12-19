@@ -466734,7 +466734,7 @@
       "label": "N38",
       "notes": "",
       "group": "N",
-      "lastEdited": "2026-12-19T16:27:57.233Z"
+      "lastEdited": "2026-12-19T16:33:15.980Z"
     },
     {
       "id": "N39",
@@ -467351,7 +467351,7 @@
       "label": "R4",
       "notes": "Panels, 1 x 2 x 3, 1 x 4 x 2, and 1 x 4 x 3",
       "group": "R",
-      "lastEdited": "2026-12-19T16:27:57.233Z"
+      "lastEdited": "2026-12-19T16:33:15.980Z"
     },
     {
       "id": "R5",
@@ -506841,6 +506841,25 @@
       "partNum": "51239",
       "color": "Black",
       "qty": 2
+    },
+    {
+      "drawerId": "R4",
+      "partNum": "4215b",
+      "color": "White",
+      "elementId": "",
+      "qty": 1
+    },
+    {
+      "drawerId": "N38",
+      "partNum": "6259",
+      "color": "Reddish Brown",
+      "qty": 1
+    },
+    {
+      "drawerId": "N38",
+      "partNum": "85941",
+      "color": "Red",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -507258,6 +507277,43 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxumyzbi_tn7zk",
+      "label": "Ebay Bulk Boxes (batch 89)",
+      "bagId": "bagprog_mvoo1wik_nkx0",
+      "bagLabel": "Ebay Bulk Boxes",
+      "batch": 89,
+      "timestamp": "2026-12-19T16:33:16.110Z",
+      "items": [
+        {
+          "partNum": "4215b",
+          "color": "White",
+          "desc": "Panel 1 x 4 x 3 [Hollow Studs]",
+          "elementId": "",
+          "qty": 1,
+          "drawerId": "R4",
+          "drawerLabel": "R4"
+        },
+        {
+          "partNum": "6259",
+          "color": "Reddish Brown",
+          "desc": "Cylinder Half 2 x 4 x 4",
+          "elementId": "4271750",
+          "qty": 1,
+          "drawerId": "N38",
+          "drawerLabel": "N38"
+        },
+        {
+          "partNum": "85941",
+          "color": "Red",
+          "desc": "Cylinder Half 2 x 4 x 5 with 1 x 2 cutout",
+          "elementId": "6442904",
+          "qty": 1,
+          "drawerId": "N38",
+          "drawerLabel": "N38"
+        }
+      ]
+    },
     {
       "id": "bag_mxums5de_zudka",
       "label": "Ebay Bulk Boxes (batch 88)",
@@ -602234,47 +602290,13 @@
     {
       "id": "bagprog_mvoo1wik_nkx0",
       "label": "Ebay Bulk Boxes",
-      "items": [
-        {
-          "partNum": "4215b",
-          "color": "White",
-          "desc": "Panel 1 x 4 x 3 [Hollow Studs]",
-          "elementId": "",
-          "qty": 1,
-          "drawerId": "R4",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "6259",
-          "color": "Reddish Brown",
-          "desc": "Cylinder Half 2 x 4 x 4",
-          "elementId": "4271750",
-          "qty": 1,
-          "drawerId": "N38",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": true
-        },
-        {
-          "partNum": "85941",
-          "color": "Red",
-          "desc": "Cylinder Half 2 x 4 x 5 with 1 x 2 cutout",
-          "elementId": "6442904",
-          "qty": 1,
-          "drawerId": "N38",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
-        }
-      ],
+      "items": [],
       "keepOpen": true,
-      "savedAt": "2026-12-19T16:33:08.392Z",
+      "savedAt": "2026-12-19T16:33:16.110Z",
       "moved": {
-        "batches": 88,
-        "pieces": 7371,
-        "last": "2026-12-19T16:27:57.362Z"
+        "batches": 89,
+        "pieces": 7374,
+        "last": "2026-12-19T16:33:16.110Z"
       }
     },
     {
@@ -709066,6 +709088,20 @@
       "d": "Window Frame 1 x 3 x 3",
       "e": "6311892",
       "u": 1797697678564
+    },
+    "4215b|white": {
+      "p": "4215b",
+      "c": "White",
+      "d": "Panel 1 x 4 x 3 [Hollow Studs]",
+      "e": "",
+      "u": 1797697997311
+    },
+    "6259|reddish brown": {
+      "p": "6259",
+      "c": "Reddish Brown",
+      "d": "Cylinder Half 2 x 4 x 4",
+      "e": "4271750",
+      "u": 1797697997311
     }
   },
   "partKinds": {
@@ -714165,7 +714201,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.15.1",
-      "at": "2026-12-19T16:33:12.433Z"
+      "at": "2026-12-19T16:33:20.138Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -714194,11 +714230,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-19T16:33:08.392Z",
+      "bags": "2026-12-19T16:33:16.110Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-19T16:33:12.433Z",
+    "savedAt": "2026-12-19T16:33:20.138Z",
     "appVersion": "2026.12.15.1"
   }
 }
