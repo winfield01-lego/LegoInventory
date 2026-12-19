@@ -465341,14 +465341,14 @@
       "label": "J35",
       "notes": "2 x 3 x 2 Cupboard, drawers and doors",
       "group": "j",
-      "lastEdited": "2026-12-08T05:13:50.682Z"
+      "lastEdited": "2026-12-19T16:35:57.840Z"
     },
     {
       "id": "J36",
       "label": "J36",
       "notes": "2 x 2 x 2 Box and Doors",
       "group": "j",
-      "lastEdited": "2026-12-09T06:17:06.860Z"
+      "lastEdited": "2026-12-19T16:35:57.839Z"
     },
     {
       "id": "J37",
@@ -465403,7 +465403,7 @@
       "label": "J44",
       "notes": "Crates, Boxes Chests, Trash Cans and Barrels",
       "group": "j",
-      "lastEdited": "2026-12-19T06:14:47.019Z"
+      "lastEdited": "2026-12-19T16:35:57.838Z"
     },
     {
       "id": "T9",
@@ -483462,7 +483462,7 @@
       "drawerId": "J35",
       "partNum": "92410",
       "color": "Red",
-      "qty": 6
+      "qty": 7
     },
     {
       "drawerId": "J35",
@@ -483561,7 +483561,7 @@
       "drawerId": "J36",
       "partNum": "4345b",
       "color": "Light Bluish Gray",
-      "qty": 7
+      "qty": 8
     },
     {
       "drawerId": "J36",
@@ -504645,7 +504645,7 @@
       "drawerId": "J44",
       "partNum": "30150",
       "color": "Medium Nougat",
-      "qty": 4
+      "qty": 5
     },
     {
       "drawerId": "J44",
@@ -504689,7 +504689,7 @@
       "drawerId": "J44",
       "partNum": "61780",
       "color": "Reddish Brown",
-      "qty": 6
+      "qty": 8
     },
     {
       "drawerId": "J44",
@@ -504732,7 +504732,7 @@
       "partNum": "4739a",
       "color": "Medium Nougat",
       "elementId": "6102983",
-      "qty": 3
+      "qty": 4
     },
     {
       "drawerId": "J44",
@@ -504745,7 +504745,7 @@
       "partNum": "4738b",
       "color": "Medium Nougat",
       "elementId": "",
-      "qty": 3,
+      "qty": 5,
       "rbAt": 1793727391911
     },
     {
@@ -506860,6 +506860,12 @@
       "partNum": "85941",
       "color": "Red",
       "qty": 1
+    },
+    {
+      "drawerId": "J44",
+      "partNum": "4738b",
+      "color": "Reddish Brown",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -507277,6 +507283,79 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_mxun2g7y_eamt9",
+      "label": "Ebay Bulk Boxes (batch 90)",
+      "bagId": "bagprog_mvoo1wik_nkx0",
+      "bagLabel": "Ebay Bulk Boxes",
+      "batch": 90,
+      "timestamp": "2026-12-19T16:35:57.982Z",
+      "items": [
+        {
+          "partNum": "30150",
+          "color": "Medium Nougat",
+          "desc": "Box / Crate with Handholds 3 x 4 x 1 2/3",
+          "elementId": "6035734",
+          "qty": 1,
+          "drawerId": "J44",
+          "drawerLabel": "J44"
+        },
+        {
+          "partNum": "4345b",
+          "color": "Light Bluish Gray",
+          "desc": "Box 2 x 2 x 2 [Hollow Studs]",
+          "elementId": "4211491",
+          "qty": 1,
+          "drawerId": "J36",
+          "drawerLabel": "J36"
+        },
+        {
+          "partNum": "61780",
+          "color": "Reddish Brown",
+          "desc": "Container Box 2 x 2 x 2 - Top Opening",
+          "elementId": "4520638",
+          "qty": 2,
+          "drawerId": "J44",
+          "drawerLabel": "J44"
+        },
+        {
+          "partNum": "4739a",
+          "color": "Medium Nougat",
+          "desc": "Treasure Chest Lid [Thick Hinge]",
+          "elementId": "6102983",
+          "qty": 1,
+          "drawerId": "J44",
+          "drawerLabel": "J44"
+        },
+        {
+          "partNum": "4738b",
+          "color": "Medium Nougat",
+          "desc": "Treasure Chest Bottom with Rear Slots, with Groove",
+          "elementId": "",
+          "qty": 2,
+          "drawerId": "J44",
+          "drawerLabel": "J44"
+        },
+        {
+          "partNum": "4738b",
+          "color": "Reddish Brown",
+          "desc": "Treasure Chest Bottom with Rear Slots, with Groove",
+          "elementId": "4211162",
+          "qty": 1,
+          "drawerId": "J44",
+          "drawerLabel": "J44"
+        },
+        {
+          "partNum": "92410",
+          "color": "Red",
+          "desc": "Cupboard 2 x 3 x 2 with Hollow Studs",
+          "elementId": "4619543",
+          "qty": 1,
+          "drawerId": "J35",
+          "drawerLabel": "J35"
+        }
+      ]
+    },
     {
       "id": "bag_mxumyzbi_tn7zk",
       "label": "Ebay Bulk Boxes (batch 89)",
@@ -602290,84 +602369,13 @@
     {
       "id": "bagprog_mvoo1wik_nkx0",
       "label": "Ebay Bulk Boxes",
-      "items": [
-        {
-          "partNum": "30150",
-          "color": "Medium Nougat",
-          "desc": "Box / Crate with Handholds 3 x 4 x 1 2/3",
-          "elementId": "6035734",
-          "qty": 1,
-          "drawerId": "J44",
-          "matchCount": 0,
-          "suggested": false
-        },
-        {
-          "partNum": "4345b",
-          "color": "Light Bluish Gray",
-          "desc": "Box 2 x 2 x 2 [Hollow Studs]",
-          "elementId": "4211491",
-          "qty": 1,
-          "drawerId": "J36",
-          "matchCount": 0,
-          "suggested": false
-        },
-        {
-          "partNum": "61780",
-          "color": "Reddish Brown",
-          "desc": "Container Box 2 x 2 x 2 - Top Opening",
-          "elementId": "4520638",
-          "qty": 2,
-          "drawerId": "J44",
-          "matchCount": 0,
-          "suggested": false
-        },
-        {
-          "partNum": "4739a",
-          "color": "Medium Nougat",
-          "desc": "Treasure Chest Lid [Thick Hinge]",
-          "elementId": "6102983",
-          "qty": 1,
-          "drawerId": "J44",
-          "matchCount": 0,
-          "suggested": false
-        },
-        {
-          "partNum": "4738b",
-          "color": "Medium Nougat",
-          "desc": "Treasure Chest Bottom with Rear Slots, with Groove",
-          "elementId": "",
-          "qty": 2,
-          "drawerId": "J44",
-          "matchCount": 0,
-          "suggested": false
-        },
-        {
-          "partNum": "4738b",
-          "color": "Reddish Brown",
-          "desc": "Treasure Chest Bottom with Rear Slots, with Groove",
-          "elementId": "4211162",
-          "qty": 1,
-          "drawerId": "J44",
-          "matchCount": 0,
-          "suggested": "part"
-        },
-        {
-          "partNum": "92410",
-          "color": "Red",
-          "desc": "Cupboard 2 x 3 x 2 with Hollow Studs",
-          "elementId": "4619543",
-          "qty": 1,
-          "drawerId": "J35",
-          "matchCount": 0,
-          "suggested": false
-        }
-      ],
+      "items": [],
       "keepOpen": true,
-      "savedAt": "2026-12-19T16:35:47.803Z",
+      "savedAt": "2026-12-19T16:35:57.981Z",
       "moved": {
-        "batches": 89,
-        "pieces": 7374,
-        "last": "2026-12-19T16:33:16.110Z"
+        "batches": 90,
+        "pieces": 7383,
+        "last": "2026-12-19T16:35:57.981Z"
       }
     },
     {
@@ -709173,6 +709181,13 @@
       "d": "Cylinder Half 2 x 4 x 4",
       "e": "4271750",
       "u": 1797697997311
+    },
+    "4738b|reddish brown": {
+      "p": "4738b",
+      "c": "Reddish Brown",
+      "d": "Treasure Chest Bottom with Rear Slots, with Groove",
+      "e": "4211162",
+      "u": 1797698159184
     }
   },
   "partKinds": {
@@ -714272,7 +714287,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.15.1",
-      "at": "2026-12-19T16:35:51.843Z"
+      "at": "2026-12-19T16:36:02.011Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -714301,11 +714316,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-19T16:35:47.803Z",
+      "bags": "2026-12-19T16:35:57.982Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-19T16:35:51.843Z",
+    "savedAt": "2026-12-19T16:36:02.011Z",
     "appVersion": "2026.12.15.1"
   }
 }
