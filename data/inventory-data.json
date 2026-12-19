@@ -465306,7 +465306,7 @@
       "label": "J30",
       "notes": "Arch - 1 x 8",
       "group": "j",
-      "lastEdited": "2026-12-19T06:25:58.048Z"
+      "lastEdited": "2026-12-19T06:26:29.232Z"
     },
     {
       "id": "J31",
@@ -506715,6 +506715,30 @@
       "partNum": "6005",
       "color": "Bright Light Blue",
       "qty": 1
+    },
+    {
+      "drawerId": "J30",
+      "partNum": "3308",
+      "color": "Black",
+      "qty": 2
+    },
+    {
+      "drawerId": "J30",
+      "partNum": "3308",
+      "color": "Dark Bluish Gray",
+      "qty": 1
+    },
+    {
+      "drawerId": "J30",
+      "partNum": "3308",
+      "color": "Red",
+      "qty": 1
+    },
+    {
+      "drawerId": "J30",
+      "partNum": "3308",
+      "color": "White",
+      "qty": 2
     }
   ],
   "mocLocations": {
@@ -707361,6 +707385,34 @@
       "d": "Brick Arch 1 x 3 x 2 Curved Top",
       "e": "6366708",
       "u": 1797659958900
+    },
+    "3308|black": {
+      "p": "3308",
+      "c": "Black",
+      "d": "Brick Arch 1 x 8 x 2",
+      "e": "330826",
+      "u": 1797661590434
+    },
+    "3308|dark bluish gray": {
+      "p": "3308",
+      "c": "Dark Bluish Gray",
+      "d": "Brick Arch 1 x 8 x 2",
+      "e": "4220973",
+      "u": 1797661590434
+    },
+    "3308|red": {
+      "p": "3308",
+      "c": "Red",
+      "d": "Brick Arch 1 x 8 x 2",
+      "e": "330821",
+      "u": 1797661590434
+    },
+    "3308|white": {
+      "p": "3308",
+      "c": "White",
+      "d": "Brick Arch 1 x 8 x 2",
+      "e": "330801",
+      "u": 1797661590434
     }
   },
   "partKinds": {
@@ -712460,7 +712512,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.15.1",
-      "at": "2026-12-19T06:26:02.092Z"
+      "at": "2026-12-19T06:26:33.262Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -712493,7 +712545,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-19T06:26:02.092Z",
+    "savedAt": "2026-12-19T06:26:33.262Z",
     "appVersion": "2026.12.15.1"
   }
 }
