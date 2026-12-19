@@ -601957,9 +601957,30 @@
     {
       "id": "bagprog_mvoo1wik_nkx0",
       "label": "Ebay Bulk Boxes",
-      "items": [],
+      "items": [
+        {
+          "partNum": "60581",
+          "color": "Black",
+          "desc": "Panel 1 x 4 x 3 [Side Supports / Hollow Studs]",
+          "elementId": "421526",
+          "qty": 2,
+          "drawerId": "R4",
+          "matchCount": 0,
+          "suggested": false
+        },
+        {
+          "partNum": "60581",
+          "color": "Reddish Brown",
+          "desc": "Panel 1 x 4 x 3 [Side Supports / Hollow Studs]",
+          "elementId": "4558211",
+          "qty": 2,
+          "drawerId": "R4",
+          "matchCount": 0,
+          "suggested": "part"
+        }
+      ],
       "keepOpen": true,
-      "savedAt": "2026-12-19T07:41:16.660Z",
+      "savedAt": "2026-12-19T16:13:15.127Z",
       "moved": {
         "batches": 87,
         "pieces": 7334,
@@ -713809,7 +713830,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.15.1",
-      "at": "2026-12-19T07:41:21.967Z"
+      "at": "2026-12-19T16:13:19.164Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -713838,11 +713859,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-19T07:41:16.661Z",
+      "bags": "2026-12-19T16:13:15.129Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-19T07:41:21.967Z",
+    "savedAt": "2026-12-19T16:13:19.164Z",
     "appVersion": "2026.12.15.1"
   }
 }
