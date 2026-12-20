@@ -602723,9 +602723,20 @@
     {
       "id": "bagprog_mvoo1wik_nkx0",
       "label": "Ebay Bulk Boxes",
-      "items": [],
+      "items": [
+        {
+          "partNum": "2489",
+          "color": "Reddish Brown",
+          "desc": "Barrel 2 x 2 x 2",
+          "elementId": "4211147",
+          "qty": 1,
+          "drawerId": "J44",
+          "matchCount": 0,
+          "suggested": false
+        }
+      ],
       "keepOpen": true,
-      "savedAt": "2026-12-20T06:27:12.315Z",
+      "savedAt": "2026-12-20T06:47:37.206Z",
       "moved": {
         "batches": 91,
         "pieces": 7418,
@@ -714693,7 +714704,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.15.1",
-      "at": "2026-12-20T06:27:17.600Z"
+      "at": "2026-12-20T06:47:41.236Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -714722,11 +714733,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-20T06:27:12.316Z",
+      "bags": "2026-12-20T06:47:37.206Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-20T06:27:17.600Z",
+    "savedAt": "2026-12-20T06:47:41.236Z",
     "appVersion": "2026.12.15.1"
   }
 }
