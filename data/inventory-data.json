@@ -602369,9 +602369,20 @@
     {
       "id": "bagprog_mvoo1wik_nkx0",
       "label": "Ebay Bulk Boxes",
-      "items": [],
+      "items": [
+        {
+          "partNum": "2453a",
+          "color": "White",
+          "desc": "Brick 1 x 1 x 5 with Blocked Open or Hollow Stud",
+          "elementId": "",
+          "qty": 1,
+          "drawerId": "S6",
+          "matchCount": 0,
+          "suggested": false
+        }
+      ],
       "keepOpen": true,
-      "savedAt": "2026-12-19T16:35:57.981Z",
+      "savedAt": "2026-12-20T06:12:27.983Z",
       "moved": {
         "batches": 90,
         "pieces": 7383,
@@ -714287,7 +714298,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.15.1",
-      "at": "2026-12-19T16:36:02.011Z"
+      "at": "2026-12-20T06:12:32.020Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -714316,11 +714327,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-19T16:35:57.982Z",
+      "bags": "2026-12-20T06:12:27.984Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-19T16:36:02.011Z",
+    "savedAt": "2026-12-20T06:12:32.020Z",
     "appVersion": "2026.12.15.1"
   }
 }
