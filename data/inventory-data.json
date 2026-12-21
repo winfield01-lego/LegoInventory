@@ -604321,9 +604321,20 @@
     {
       "id": "bagprog_mvoo1wik_nkx0",
       "label": "Ebay Bulk Boxes",
-      "items": [],
+      "items": [
+        {
+          "partNum": "6157",
+          "color": "Black",
+          "desc": "Plate Special 2 x 2 with Wheels Holder Wide",
+          "elementId": "615726",
+          "qty": 1,
+          "drawerId": "O13",
+          "matchCount": 0,
+          "suggested": false
+        }
+      ],
       "keepOpen": true,
-      "savedAt": "2026-12-21T06:25:42.347Z",
+      "savedAt": "2026-12-21T06:27:49.921Z",
       "moved": {
         "batches": 94,
         "pieces": 7637,
@@ -716382,7 +716393,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.15.1",
-      "at": "2026-12-21T06:25:46.384Z"
+      "at": "2026-12-21T06:27:53.954Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -716411,11 +716422,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-21T06:25:42.348Z",
+      "bags": "2026-12-21T06:27:49.921Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-21T06:25:46.384Z",
+    "savedAt": "2026-12-21T06:27:53.954Z",
     "appVersion": "2026.12.15.1"
   }
 }
