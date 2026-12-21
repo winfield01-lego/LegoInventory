@@ -604624,9 +604624,30 @@
     {
       "id": "bagprog_mvoo1wik_nkx0",
       "label": "Ebay Bulk Boxes",
-      "items": [],
+      "items": [
+        {
+          "partNum": "14719",
+          "color": "Green",
+          "desc": "Tile 2 x 2 Corner",
+          "elementId": "6374049",
+          "qty": 3,
+          "drawerId": "I33",
+          "matchCount": 0,
+          "suggested": false
+        },
+        {
+          "partNum": "14719",
+          "color": "White",
+          "desc": "Tile 2 x 2 Corner",
+          "elementId": "6058329",
+          "qty": 2,
+          "drawerId": "I33",
+          "matchCount": 0,
+          "suggested": false
+        }
+      ],
       "keepOpen": true,
-      "savedAt": "2026-12-21T06:42:34.892Z",
+      "savedAt": "2026-12-21T15:53:25.479Z",
       "moved": {
         "batches": 95,
         "pieces": 7683,
@@ -716314,7 +716335,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.15.1",
-      "at": "2026-12-21T06:56:42.590Z"
+      "at": "2026-12-21T15:53:29.516Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -716343,11 +716364,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-21T06:56:38.549Z",
+      "bags": "2026-12-21T15:53:25.479Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-21T06:56:42.590Z",
+    "savedAt": "2026-12-21T15:53:29.516Z",
     "appVersion": "2026.12.15.1"
   }
 }
