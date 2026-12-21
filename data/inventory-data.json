@@ -604757,37 +604757,15 @@
     {
       "id": "bagprog_mvkiy8py_sac9",
       "label": "CdA BAM - 10/22/26",
-      "items": [
-        {
-          "partNum": "3573",
-          "color": "Black",
-          "desc": "Brick Curved 1 x 4 x 1 2/3 No Studs",
-          "elementId": "6509390",
-          "qty": 1,
-          "drawerId": "I27",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
-        },
-        {
-          "partNum": "5404",
-          "color": "Black",
-          "desc": "Brick Sloped 18° 2 x 1 x 2/3",
-          "elementId": "6483559",
-          "qty": 1,
-          "drawerId": "I26",
-          "matchCount": 0,
-          "suggested": false,
-          "sel": false
-        }
-      ],
-      "savedAt": "2026-10-29T05:17:17.080Z",
+      "items": [],
+      "savedAt": "2026-12-21T06:55:18.816Z",
       "keepOpen": true,
       "moved": {
         "batches": 59,
         "pieces": 313,
         "last": "2026-10-29T05:17:17.080Z"
-      }
+      },
+      "closedAt": "2026-12-21T06:55:18.816Z"
     },
     {
       "id": "bagprog_mvk75aw3_outd",
@@ -604799,7 +604777,7 @@
           "desc": "Bar, Parallel Angled with 2 Connecting Bars (Train Hinge)",
           "elementId": "6226706",
           "qty": 2,
-          "drawerId": "",
+          "drawerId": "G23",
           "matchCount": 0,
           "suggested": false,
           "sel": false
@@ -604821,7 +604799,7 @@
           "desc": "Brick Sloped 10° 6 x 8",
           "elementId": "4211819",
           "qty": 5,
-          "drawerId": "",
+          "drawerId": "R6",
           "matchCount": 0,
           "suggested": false,
           "sel": false
@@ -604845,7 +604823,7 @@
           "qty": 8,
           "drawerId": "J31",
           "matchCount": 0,
-          "suggested": true,
+          "suggested": "part",
           "sel": false
         },
         {
@@ -604878,7 +604856,7 @@
           "qty": 4,
           "drawerId": "K21",
           "matchCount": 0,
-          "suggested": true,
+          "suggested": false,
           "sel": false
         }
       ],
@@ -716621,7 +716599,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.15.1",
-      "at": "2026-12-21T06:55:09.658Z"
+      "at": "2026-12-21T06:55:26.415Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -716650,11 +716628,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-21T06:55:05.616Z",
+      "bags": "2026-12-21T06:55:22.384Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-21T06:55:09.658Z",
+    "savedAt": "2026-12-21T06:55:26.415Z",
     "appVersion": "2026.12.15.1"
   }
 }
