@@ -465825,7 +465825,7 @@
       "label": "Z2",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-23T23:34:38.176Z"
+      "lastEdited": "2026-12-23T23:41:40.274Z"
     },
     {
       "id": "Z3",
@@ -507383,6 +507383,12 @@
       "partNum": "6942",
       "color": "Trans-Clear",
       "qty": 1
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "38799",
+      "color": "Trans-Red",
+      "qty": 4
     }
   ],
   "mocLocations": {
@@ -715605,6 +715611,13 @@
       "d": "Dish 5 x 5",
       "e": "4100600",
       "u": 1798068879378
+    },
+    "38799|trans red": {
+      "p": "38799",
+      "c": "Trans-Red",
+      "d": "Equipment Cup / Teacup Saucer with Recessed Stud on Top [Plain]",
+      "e": "6534874",
+      "u": 1798069301476
     }
   },
   "partKinds": {
@@ -720704,7 +720717,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-23T23:41:00.549Z"
+      "at": "2026-12-23T23:41:44.307Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -720737,7 +720750,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-23T23:41:00.549Z",
+    "savedAt": "2026-12-23T23:41:44.307Z",
     "appVersion": "2026.12.23.5"
   }
 }
