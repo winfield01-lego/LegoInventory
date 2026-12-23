@@ -465825,7 +465825,7 @@
       "label": "Z2",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-23T23:00:41.473Z"
+      "lastEdited": "2026-12-23T23:00:58.541Z"
     },
     {
       "id": "Z3",
@@ -507329,6 +507329,12 @@
     {
       "drawerId": "Z2",
       "partNum": "15207",
+      "color": "Trans-Light Blue",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "23969",
       "color": "Trans-Light Blue",
       "qty": 1
     }
@@ -715304,6 +715310,13 @@
       "d": "Panel 1 x 4 x 1 with Rounded Corners [Thin Wall]",
       "e": "6447636",
       "u": 1798066842674
+    },
+    "23969|trans light blue": {
+      "p": "23969",
+      "c": "Trans-Light Blue",
+      "d": "Panel 1 x 2 x 1 with Rounded Corners and 2 Sides",
+      "e": "6138481",
+      "u": 1798066859742
     }
   },
   "partKinds": {
@@ -720403,7 +720416,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-23T23:00:45.588Z"
+      "at": "2026-12-23T23:01:02.570Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -720436,7 +720449,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-23T23:00:45.587Z",
+    "savedAt": "2026-12-23T23:01:02.570Z",
     "appVersion": "2026.12.23.5"
   }
 }
