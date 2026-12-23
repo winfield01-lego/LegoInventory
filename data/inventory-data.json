@@ -465818,7 +465818,7 @@
       "label": "Z1",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-23T21:37:12.393Z"
+      "lastEdited": "2026-12-23T21:39:51.143Z"
     },
     {
       "id": "Z2",
@@ -507248,6 +507248,12 @@
       "partNum": "3066",
       "color": "Trans-Yellow",
       "elementId": "306644",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "7261",
+      "color": "Trans-Yellow",
       "qty": 1
     }
   ],
@@ -714974,6 +714980,13 @@
       "d": "Brick 2 x 2 without Inside Ridges",
       "e": "4143334",
       "u": 1798060086515
+    },
+    "7261|trans yellow": {
+      "p": "7261",
+      "c": "Trans-Yellow",
+      "d": "Brick Sloped Inverted 45° 2 x 2 [No Bottom Pin, Bar-sized Stud Holes]",
+      "e": "6533191",
+      "u": 1798061992346
     }
   },
   "partKinds": {
@@ -720073,7 +720086,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-23T21:37:16.435Z"
+      "at": "2026-12-23T21:39:55.193Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -720106,7 +720119,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-23T21:37:16.435Z",
+    "savedAt": "2026-12-23T21:39:55.193Z",
     "appVersion": "2026.12.23.5"
   }
 }
