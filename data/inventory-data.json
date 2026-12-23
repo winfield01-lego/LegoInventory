@@ -465825,7 +465825,7 @@
       "label": "Z2",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-23T23:41:40.274Z"
+      "lastEdited": "2026-12-23T23:55:54.927Z"
     },
     {
       "id": "Z3",
@@ -507389,6 +507389,13 @@
       "partNum": "38799",
       "color": "Trans-Red",
       "qty": 4
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "44375a",
+      "color": "Trans-Neon Green",
+      "elementId": "",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -715822,6 +715829,13 @@
       "d": "Equipment Cup / Teacup Saucer with Recessed Stud on Top [Plain]",
       "e": "6534874",
       "u": 1798069301476
+    },
+    "44375a|trans neon green": {
+      "p": "44375a",
+      "c": "Trans-Neon Green",
+      "d": "Dish 6 x 6 Inverted (Radar) with Hollow Studs",
+      "e": "",
+      "u": 1798070156130
     }
   },
   "partKinds": {
@@ -720921,7 +720935,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-23T23:48:51.099Z"
+      "at": "2026-12-23T23:55:58.960Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -720954,7 +720968,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-23T23:48:51.099Z",
+    "savedAt": "2026-12-23T23:55:58.960Z",
     "appVersion": "2026.12.23.5"
   }
 }
