@@ -465825,7 +465825,7 @@
       "label": "Z2",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-23T23:03:03.508Z"
+      "lastEdited": "2026-12-23T23:25:19.993Z"
     },
     {
       "id": "Z3",
@@ -507370,6 +507370,12 @@
       "drawerId": "Z2",
       "partNum": "6908",
       "color": "Trans-Bright Green",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "4770",
+      "color": "Trans-Red",
       "qty": 1
     }
   ],
@@ -715351,6 +715357,13 @@
       "d": "Panel 1 x 2 x 1 with Rounded Corners and 2 Sides",
       "e": "6138481",
       "u": 1798066859742
+    },
+    "4770|trans red": {
+      "p": "4770",
+      "c": "Trans-Red",
+      "d": "Brick Round 1 x 1 x 2/3 Light Bulb Cover",
+      "e": "4226863",
+      "u": 1798068321198
     }
   },
   "partKinds": {
@@ -720450,7 +720463,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-23T23:03:07.533Z"
+      "at": "2026-12-23T23:25:24.037Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -720483,7 +720496,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-23T23:03:07.533Z",
+    "savedAt": "2026-12-23T23:25:24.037Z",
     "appVersion": "2026.12.23.5"
   }
 }
