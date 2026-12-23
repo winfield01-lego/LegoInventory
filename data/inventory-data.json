@@ -465818,7 +465818,7 @@
       "label": "Z1",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-23T21:07:31.381Z"
+      "lastEdited": "2026-12-23T21:08:05.311Z"
     },
     {
       "id": "Z2",
@@ -507229,6 +507229,12 @@
       "color": "Bright Light Orange",
       "elementId": "4215912",
       "qty": 4
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "6223",
+      "color": "Trans-Green",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -714944,6 +714950,13 @@
       "d": "Brick Sloped 45° 2 x 2",
       "e": "622743",
       "u": 1798060052591
+    },
+    "6223|trans green": {
+      "p": "6223",
+      "c": "Trans-Green",
+      "d": "Brick 2 x 2 without Inside Ridges",
+      "e": "4143334",
+      "u": 1798060086515
     }
   },
   "partKinds": {
@@ -720043,7 +720056,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.2",
-      "at": "2026-12-23T21:07:42.049Z"
+      "at": "2026-12-23T21:08:09.357Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -720076,7 +720089,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-23T21:07:42.049Z",
+    "savedAt": "2026-12-23T21:08:09.356Z",
     "appVersion": "2026.12.23.2"
   }
 }
