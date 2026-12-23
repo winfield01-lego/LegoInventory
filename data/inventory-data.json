@@ -465825,7 +465825,7 @@
       "label": "Z2",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-23T22:58:44.342Z"
+      "lastEdited": "2026-12-23T22:59:47.891Z"
     },
     {
       "id": "Z3",
@@ -507312,6 +507312,12 @@
       "drawerId": "Z2",
       "partNum": "4740",
       "color": "Trans-Bright Green",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "44375b",
+      "color": "Trans-Clear",
       "qty": 1
     }
   ],
@@ -715265,6 +715271,13 @@
       "d": "Dish 2 x 2 Inverted [Radar]",
       "e": "6057005",
       "u": 1798066725544
+    },
+    "44375b|trans clear": {
+      "p": "44375b",
+      "c": "Trans-Clear",
+      "d": "Dish 6 x 6 Inverted (Radar) with Solid Studs",
+      "e": "6117535",
+      "u": 1798066789093
     }
   },
   "partKinds": {
@@ -720364,7 +720377,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-23T22:58:48.368Z"
+      "at": "2026-12-23T22:59:51.914Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -720397,7 +720410,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-23T22:58:48.368Z",
+    "savedAt": "2026-12-23T22:59:51.914Z",
     "appVersion": "2026.12.23.5"
   }
 }
