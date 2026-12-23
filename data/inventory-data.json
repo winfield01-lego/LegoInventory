@@ -605595,7 +605595,9 @@
           "qty": 1,
           "drawerId": "K28",
           "matchCount": 0,
-          "suggested": "part"
+          "suggested": "part",
+          "auto": false,
+          "fullFrom": ""
         },
         {
           "partNum": "5404",
@@ -605615,7 +605617,9 @@
           "qty": 2,
           "drawerId": "I26",
           "matchCount": 0,
-          "suggested": "part"
+          "suggested": "part",
+          "auto": false,
+          "fullFrom": ""
         },
         {
           "partNum": "99781",
@@ -605655,7 +605659,9 @@
           "qty": 2,
           "drawerId": "C7",
           "matchCount": 0,
-          "suggested": "part"
+          "suggested": "part",
+          "auto": false,
+          "fullFrom": ""
         },
         {
           "partNum": "73825",
@@ -605715,7 +605721,9 @@
           "qty": 1,
           "drawerId": "S4",
           "matchCount": 0,
-          "suggested": "part"
+          "suggested": "part",
+          "auto": false,
+          "fullFrom": ""
         },
         {
           "partNum": "3938",
@@ -605755,7 +605763,9 @@
           "qty": 1,
           "drawerId": "L25",
           "matchCount": 0,
-          "suggested": "part"
+          "suggested": "part",
+          "auto": false,
+          "fullFrom": ""
         },
         {
           "partNum": "11477",
@@ -606105,7 +606115,9 @@
           "qty": 1,
           "drawerId": "G5",
           "matchCount": 0,
-          "suggested": "part"
+          "suggested": "part",
+          "auto": false,
+          "fullFrom": ""
         },
         {
           "partNum": "47458",
@@ -606195,7 +606207,9 @@
           "qty": 2,
           "drawerId": "I23",
           "matchCount": 0,
-          "suggested": "part"
+          "suggested": "part",
+          "auto": false,
+          "fullFrom": ""
         },
         {
           "partNum": "14704",
@@ -606226,10 +606240,106 @@
           "drawerId": "N11",
           "matchCount": 0,
           "suggested": false
+        },
+        {
+          "partNum": "15573",
+          "color": "Black",
+          "desc": "Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)",
+          "elementId": "6092585",
+          "qty": 1,
+          "drawerId": "I41",
+          "matchCount": 0,
+          "suggested": false,
+          "auto": true,
+          "fullFrom": ""
+        },
+        {
+          "partNum": "15573",
+          "color": "Blue",
+          "desc": "Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)",
+          "elementId": "6092582",
+          "qty": 1,
+          "drawerId": "I41",
+          "matchCount": 0,
+          "suggested": false,
+          "auto": true,
+          "fullFrom": ""
+        },
+        {
+          "partNum": "15573",
+          "color": "Dark Blue",
+          "desc": "Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)",
+          "elementId": "6092588",
+          "qty": 1,
+          "drawerId": "I41",
+          "matchCount": 0,
+          "suggested": false,
+          "auto": true,
+          "fullFrom": ""
+        },
+        {
+          "partNum": "15573",
+          "color": "Dark Tan",
+          "desc": "Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)",
+          "elementId": "6092591",
+          "qty": 7,
+          "drawerId": "I41",
+          "matchCount": 0,
+          "suggested": false,
+          "auto": true,
+          "fullFrom": ""
+        },
+        {
+          "partNum": "15573",
+          "color": "Green",
+          "desc": "Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)",
+          "elementId": "6092586",
+          "qty": 9,
+          "drawerId": "I41",
+          "matchCount": 0,
+          "suggested": false,
+          "auto": true,
+          "fullFrom": ""
+        },
+        {
+          "partNum": "15573",
+          "color": "Light Bluish Gray",
+          "desc": "Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)",
+          "elementId": "4211451",
+          "qty": 1,
+          "drawerId": "I41",
+          "matchCount": 0,
+          "suggested": false,
+          "auto": true,
+          "fullFrom": ""
+        },
+        {
+          "partNum": "15573",
+          "color": "Tan",
+          "desc": "Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)",
+          "elementId": "6092587",
+          "qty": 2,
+          "drawerId": "I41",
+          "matchCount": 0,
+          "suggested": false,
+          "auto": true,
+          "fullFrom": ""
+        },
+        {
+          "partNum": "15573",
+          "color": "Medium Nougat",
+          "desc": "Plate Special 1 x 2 with 1 Stud with Groove and Inside Stud Holder (Jumper)",
+          "elementId": "6218364",
+          "qty": 1,
+          "drawerId": "I41",
+          "matchCount": 0,
+          "suggested": false,
+          "auto": true,
+          "fullFrom": ""
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-22T19:14:15.671Z",
+      "savedAt": "2026-12-23T19:02:48.478Z",
       "moved": {
         "batches": 97,
         "pieces": 7807,
@@ -717945,7 +718055,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.20.1",
-      "at": "2026-12-22T19:40:08.600Z"
+      "at": "2026-12-23T19:02:52.524Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -717974,11 +718084,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-22T19:14:15.671Z",
+      "bags": "2026-12-23T19:02:48.480Z",
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-22T19:40:08.599Z",
+    "savedAt": "2026-12-23T19:02:52.524Z",
     "appVersion": "2026.12.20.1"
   }
 }
