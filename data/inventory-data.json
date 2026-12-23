@@ -465825,7 +465825,7 @@
       "label": "Z2",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-23T22:58:32.041Z"
+      "lastEdited": "2026-12-23T22:58:44.342Z"
     },
     {
       "id": "Z3",
@@ -507306,6 +507306,12 @@
       "partNum": "43898",
       "color": "Trans-Orange",
       "elementId": "6185735",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "4740",
+      "color": "Trans-Bright Green",
       "qty": 1
     }
   ],
@@ -715252,6 +715258,13 @@
       "d": "Brick 2 x 3",
       "e": "300210",
       "u": 1798062396528
+    },
+    "4740|trans bright green": {
+      "p": "4740",
+      "c": "Trans-Bright Green",
+      "d": "Dish 2 x 2 Inverted [Radar]",
+      "e": "6057005",
+      "u": 1798066725544
     }
   },
   "partKinds": {
@@ -720351,7 +720364,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-23T22:58:37.332Z"
+      "at": "2026-12-23T22:58:48.368Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -720384,7 +720397,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-23T22:58:37.332Z",
+    "savedAt": "2026-12-23T22:58:48.368Z",
     "appVersion": "2026.12.23.5"
   }
 }
