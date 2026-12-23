@@ -465818,7 +465818,7 @@
       "label": "Z1",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-23T21:42:55.042Z"
+      "lastEdited": "2026-12-23T21:44:00.992Z"
     },
     {
       "id": "Z2",
@@ -507273,6 +507273,12 @@
       "drawerId": "Z1",
       "partNum": "3297",
       "color": "Trans-Clear",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "42022",
+      "color": "Trans-Bright Green",
       "qty": 1
     }
   ],
@@ -715020,6 +715026,13 @@
       "d": "Brick Sloped 33° 3 x 4",
       "e": "329740",
       "u": 1798062176244
+    },
+    "42022|trans bright green": {
+      "p": "42022",
+      "c": "Trans-Bright Green",
+      "d": "Brick Curved 6 x 1",
+      "e": "4642442",
+      "u": 1798062242195
     }
   },
   "partKinds": {
@@ -720119,7 +720132,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-23T21:42:59.085Z"
+      "at": "2026-12-23T21:44:05.026Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -720152,7 +720165,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-23T21:42:59.085Z",
+    "savedAt": "2026-12-23T21:44:05.026Z",
     "appVersion": "2026.12.23.5"
   }
 }
