@@ -465818,7 +465818,7 @@
       "label": "Z1",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-23T21:41:09.359Z"
+      "lastEdited": "2026-12-23T21:42:55.042Z"
     },
     {
       "id": "Z2",
@@ -507267,6 +507267,12 @@
       "partNum": "3040b",
       "color": "Trans-Orange",
       "elementId": "4261934",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "3297",
+      "color": "Trans-Clear",
       "qty": 1
     }
   ],
@@ -715007,6 +715013,13 @@
       "d": "Slope Curved 2 x 2 with Lip, No Studs",
       "e": "6134912",
       "u": 1798062020378
+    },
+    "3297|trans clear": {
+      "p": "3297",
+      "c": "Trans-Clear",
+      "d": "Brick Sloped 33° 3 x 4",
+      "e": "329740",
+      "u": 1798062176244
     }
   },
   "partKinds": {
@@ -720106,7 +720119,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-23T21:41:14.640Z"
+      "at": "2026-12-23T21:42:59.085Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -720139,7 +720152,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-23T21:41:14.640Z",
+    "savedAt": "2026-12-23T21:42:59.085Z",
     "appVersion": "2026.12.23.5"
   }
 }
