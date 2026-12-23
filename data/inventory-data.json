@@ -466532,7 +466532,7 @@
       "label": "N9",
       "notes": "Ball Joint, Egg",
       "group": "N",
-      "lastEdited": "2026-12-23T20:07:44.302Z"
+      "lastEdited": "2026-12-23T20:08:12.219Z"
     },
     {
       "id": "N10",
@@ -507217,6 +507217,12 @@
       "partNum": "53585",
       "color": "Red",
       "qty": 3
+    },
+    {
+      "drawerId": "N9",
+      "partNum": "24946",
+      "color": "White",
+      "qty": 6
     }
   ],
   "mocLocations": {
@@ -714666,6 +714672,13 @@
       "d": "Technic Ball Joint with Through Axle Hole",
       "e": "4543094",
       "u": 1798056465504
+    },
+    "24946|white": {
+      "p": "24946",
+      "c": "White",
+      "d": "Food Egg with 1.5mm Hole [Plain]",
+      "e": "6143595",
+      "u": 1798056493420
     }
   },
   "partKinds": {
@@ -719765,7 +719778,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.1",
-      "at": "2026-12-23T20:07:48.332Z"
+      "at": "2026-12-23T20:08:16.254Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -719798,7 +719811,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-23T20:07:48.331Z",
+    "savedAt": "2026-12-23T20:08:16.254Z",
     "appVersion": "2026.12.23.1"
   }
 }
