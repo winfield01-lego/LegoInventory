@@ -465825,7 +465825,7 @@
       "label": "Z2",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-23T23:00:06.641Z"
+      "lastEdited": "2026-12-23T23:00:41.473Z"
     },
     {
       "id": "Z3",
@@ -507324,6 +507324,12 @@
       "drawerId": "Z2",
       "partNum": "50990a",
       "color": "Trans-Clear",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "15207",
+      "color": "Trans-Light Blue",
       "qty": 1
     }
   ],
@@ -715291,6 +715297,13 @@
       "d": "Dish 10 x 10 Inverted (Radar) with Hollow Studs",
       "e": "4249353",
       "u": 1798066807843
+    },
+    "15207|trans light blue": {
+      "p": "15207",
+      "c": "Trans-Light Blue",
+      "d": "Panel 1 x 4 x 1 with Rounded Corners [Thin Wall]",
+      "e": "6447636",
+      "u": 1798066842674
     }
   },
   "partKinds": {
@@ -720390,7 +720403,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-23T23:00:10.675Z"
+      "at": "2026-12-23T23:00:45.588Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -720423,7 +720436,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-23T23:00:10.675Z",
+    "savedAt": "2026-12-23T23:00:45.587Z",
     "appVersion": "2026.12.23.5"
   }
 }
