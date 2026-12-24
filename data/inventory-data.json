@@ -465825,7 +465825,7 @@
       "label": "Z2",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-23T23:55:54.927Z"
+      "lastEdited": "2026-12-24T05:50:33.719Z"
     },
     {
       "id": "Z3",
@@ -507638,6 +507638,25 @@
       "partNum": "30562",
       "color": "Trans-Clear",
       "qty": 8
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "43898",
+      "color": "Trans-Bright Green",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "43898",
+      "color": "Trans-Clear",
+      "elementId": "4186513",
+      "qty": 2
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "43898",
+      "color": "Trans-Light Blue",
+      "qty": 4
     }
   ],
   "mocLocations": {
@@ -633539,9 +633558,12 @@
       "c": "Trans-Clear",
       "d": "Dish 3 x 3 Inverted [Radar]",
       "e": "6507917",
-      "u": 1791916924851,
+      "u": 1798091434921,
       "at": 1791654717569,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4186513.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4186513.jpg",
+      "ea": [
+        "4186513"
+      ]
     },
     "3069b|trans clear": {
       "p": "3069b",
@@ -720298,6 +720320,20 @@
       "d": "Panel 4 x 4 x 6 Quarter Cylinder",
       "e": "4599452",
       "u": 1798091174041
+    },
+    "43898|trans bright green": {
+      "p": "43898",
+      "c": "Trans-Bright Green",
+      "d": "Dish 3 x 3 Inverted [Radar]",
+      "e": "6517938",
+      "u": 1798091434921
+    },
+    "43898|trans light blue": {
+      "p": "43898",
+      "c": "Trans-Light Blue",
+      "d": "Dish 3 x 3 Inverted [Radar]",
+      "e": "4256494",
+      "u": 1798091434921
     }
   },
   "partKinds": {
@@ -725397,7 +725433,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.10",
-      "at": "2026-12-24T05:46:52.505Z"
+      "at": "2026-12-24T05:50:39.041Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -725430,7 +725466,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T05:46:52.505Z",
+    "savedAt": "2026-12-24T05:50:39.041Z",
     "appVersion": "2026.12.23.10"
   }
 }
