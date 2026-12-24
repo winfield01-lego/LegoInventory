@@ -465832,7 +465832,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T06:47:51.635Z"
+      "lastEdited": "2026-12-24T06:48:06.588Z"
     },
     {
       "id": "Z4",
@@ -508202,6 +508202,12 @@
       "partNum": "4770",
       "color": "Trans-Green",
       "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "4213",
+      "color": "Trans-Yellow",
+      "qty": 2
     }
   ],
   "mocLocations": {
@@ -721288,6 +721294,13 @@
       "d": "Brick Round 1 x 1 x 2/3 Light Bulb Cover",
       "e": "477048",
       "u": 1798094744687
+    },
+    "4213|trans yellow": {
+      "p": "4213",
+      "c": "Trans-Yellow",
+      "d": "Hinge Vehicle Roof 4 x 4",
+      "e": "421344",
+      "u": 1798094887790
     }
   },
   "partKinds": {
@@ -726387,7 +726400,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.10",
-      "at": "2026-12-24T06:47:55.666Z"
+      "at": "2026-12-24T06:48:10.631Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -726420,7 +726433,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T06:47:55.666Z",
+    "savedAt": "2026-12-24T06:48:10.631Z",
     "appVersion": "2026.12.23.10"
   }
 }
