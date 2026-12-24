@@ -465825,7 +465825,7 @@
       "label": "Z2",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T06:42:31.818Z"
+      "lastEdited": "2026-12-24T06:43:06.068Z"
     },
     {
       "id": "Z3",
@@ -508178,6 +508178,12 @@
       "partNum": "3960",
       "color": "Trans-Red",
       "qty": 2
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "35394",
+      "color": "Glitter Trans-Light Blue",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -721243,6 +721249,13 @@
       "d": "Dish 4 x 4 Inverted [Radar]",
       "e": "3006541",
       "u": 1798094553020
+    },
+    "35394|glitter trans light blue": {
+      "p": "35394",
+      "c": "Glitter Trans-Light Blue",
+      "d": "Dish 4 x 4 Inverted with Open Stud [Radar]",
+      "e": "6270319",
+      "u": 1798094587270
     }
   },
   "partKinds": {
@@ -726342,7 +726355,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.10",
-      "at": "2026-12-24T06:42:35.853Z"
+      "at": "2026-12-24T06:43:10.102Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -726375,7 +726388,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T06:42:35.853Z",
+    "savedAt": "2026-12-24T06:43:10.102Z",
     "appVersion": "2026.12.23.10"
   }
 }
