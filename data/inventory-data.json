@@ -465818,7 +465818,7 @@
       "label": "Z1",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T06:34:43.353Z"
+      "lastEdited": "2026-12-24T06:35:07.702Z"
     },
     {
       "id": "Z2",
@@ -507955,6 +507955,19 @@
       "color": "Trans-Neon Green",
       "elementId": "458949",
       "qty": 24
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "59900",
+      "color": "Trans-Brown",
+      "elementId": "4567339",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "59900",
+      "color": "Trans-Bright Green",
+      "qty": 2
     }
   ],
   "mocLocations": {
@@ -655933,9 +655946,12 @@
       "c": "Trans-Brown",
       "d": "Cone 1 x 1 [Top Groove]",
       "e": "6514019",
-      "u": 1791916924851,
+      "u": 1798094108904,
       "at": 1791654378386,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4567339.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4567339.jpg",
+      "ea": [
+        "4567339"
+      ]
     },
     "98138|trans brown": {
       "p": "98138",
@@ -720857,6 +720873,13 @@
       "d": "Cone 1 x 1 [No Top Groove]",
       "e": "4252632",
       "u": 1798094084554
+    },
+    "59900|trans bright green": {
+      "p": "59900",
+      "c": "Trans-Bright Green",
+      "d": "Cone 1 x 1 [Top Groove]",
+      "e": "6053084",
+      "u": 1798094108904
     }
   },
   "partKinds": {
@@ -725956,7 +725979,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.10",
-      "at": "2026-12-24T06:34:47.381Z"
+      "at": "2026-12-24T06:35:12.990Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -725989,7 +726012,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T06:34:47.381Z",
+    "savedAt": "2026-12-24T06:35:12.990Z",
     "appVersion": "2026.12.23.10"
   }
 }
