@@ -465818,7 +465818,7 @@
       "label": "Z1",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-23T21:46:35.327Z"
+      "lastEdited": "2026-12-24T05:54:25.570Z"
     },
     {
       "id": "Z2",
@@ -492692,7 +492692,7 @@
       "partNum": "3005",
       "color": "Trans-Light Blue",
       "elementId": "4101685",
-      "qty": 1
+      "qty": 48
     },
     {
       "drawerId": "Z1",
@@ -507761,6 +507761,50 @@
       "color": "Trans-Orange",
       "elementId": "6061560",
       "qty": 2
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "3005",
+      "color": "Trans-Brown",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "3005",
+      "color": "Trans-Clear",
+      "elementId": "300510",
+      "qty": 8
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "3005",
+      "color": "Trans-Dark Blue",
+      "qty": 6
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "3005",
+      "color": "Trans-Dark Pink",
+      "qty": 2
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "3005",
+      "color": "Trans-Orange",
+      "elementId": "4262655",
+      "qty": 12
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "3005",
+      "color": "Trans-Purple",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "3005",
+      "color": "Trans-Red",
+      "qty": 6
     }
   ],
   "mocLocations": {
@@ -650069,9 +650113,12 @@
       "c": "Trans-Clear",
       "d": "Brick 1 x 1",
       "e": "6514207",
-      "u": 1791916924851,
+      "u": 1798091666772,
       "at": 1791654796747,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/6220959.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/6220959.jpg",
+      "ea": [
+        "300510"
+      ]
     },
     "98138pr0197|trans clear": {
       "p": "98138pr0197",
@@ -683957,9 +684004,12 @@
       "c": "Trans-Orange",
       "d": "Brick 1 x 1",
       "e": "6514209",
-      "u": 1791916924851,
+      "u": 1798091666772,
       "at": 1791654806816,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4262655.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4262655.jpg",
+      "ea": [
+        "4262655"
+      ]
     },
     "60583b|white": {
       "p": "60583b",
@@ -720485,6 +720535,41 @@
       "d": "Brick Round 2 x 2 with Axle Hole",
       "e": "4101741",
       "u": 1798091559187
+    },
+    "3005|trans brown": {
+      "p": "3005",
+      "c": "Trans-Brown",
+      "d": "Brick 1 x 1",
+      "e": "6089855",
+      "u": 1798091666772
+    },
+    "3005|trans dark blue": {
+      "p": "3005",
+      "c": "Trans-Dark Blue",
+      "d": "Brick 1 x 1",
+      "e": "300543",
+      "u": 1798091666772
+    },
+    "3005|trans dark pink": {
+      "p": "3005",
+      "c": "Trans-Dark Pink",
+      "d": "Brick 1 x 1",
+      "e": "4129874",
+      "u": 1798091666772
+    },
+    "3005|trans purple": {
+      "p": "3005",
+      "c": "Trans-Purple",
+      "d": "Brick 1 x 1",
+      "e": "4143573",
+      "u": 1798091666772
+    },
+    "3005|trans red": {
+      "p": "3005",
+      "c": "Trans-Red",
+      "d": "Brick 1 x 1",
+      "e": "4101686",
+      "u": 1798091666772
     }
   },
   "partKinds": {
@@ -725584,7 +725669,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.10",
-      "at": "2026-12-24T05:52:43.276Z"
+      "at": "2026-12-24T05:54:30.863Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -725617,7 +725702,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T05:52:43.276Z",
+    "savedAt": "2026-12-24T05:54:30.862Z",
     "appVersion": "2026.12.23.10"
   }
 }
