@@ -465832,7 +465832,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T05:43:20.852Z"
+      "lastEdited": "2026-12-24T05:44:55.535Z"
     },
     {
       "id": "Z4",
@@ -507474,7 +507474,7 @@
       "partNum": "3020",
       "color": "Trans-Red",
       "elementId": "6088569",
-      "qty": 1
+      "qty": 3
     },
     {
       "drawerId": "Z3",
@@ -507626,6 +507626,12 @@
       "partNum": "6259",
       "color": "Trans-Dark Blue",
       "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "3020",
+      "color": "Trans-Dark Blue",
+      "qty": 2
     }
   ],
   "mocLocations": {
@@ -720272,6 +720278,13 @@
       "d": "Cylinder Half 2 x 4 x 4",
       "e": "625943",
       "u": 1798090997120
+    },
+    "3020|trans dark blue": {
+      "p": "3020",
+      "c": "Trans-Dark Blue",
+      "d": "Plate 2 x 4",
+      "e": "6088596",
+      "u": 1798091096737
     }
   },
   "partKinds": {
@@ -725371,7 +725384,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.10",
-      "at": "2026-12-24T05:43:24.882Z"
+      "at": "2026-12-24T05:44:59.558Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -725404,7 +725417,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T05:43:24.882Z",
+    "savedAt": "2026-12-24T05:44:59.558Z",
     "appVersion": "2026.12.23.10"
   }
 }
