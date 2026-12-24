@@ -465825,7 +465825,7 @@
       "label": "Z2",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T06:45:22.392Z"
+      "lastEdited": "2026-12-24T06:45:43.486Z"
     },
     {
       "id": "Z3",
@@ -508189,6 +508189,18 @@
       "drawerId": "Z2",
       "partNum": "6908",
       "color": "Black",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "4770",
+      "color": "Trans-Yellow",
+      "qty": 2
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "4770",
+      "color": "Trans-Green",
       "qty": 1
     }
   ],
@@ -721262,6 +721274,20 @@
       "d": "Dish 4 x 4 Inverted with Open Stud [Radar]",
       "e": "6270319",
       "u": 1798094587270
+    },
+    "4770|trans yellow": {
+      "p": "4770",
+      "c": "Trans-Yellow",
+      "d": "Brick Round 1 x 1 x 2/3 Light Bulb Cover",
+      "e": "477044",
+      "u": 1798094744687
+    },
+    "4770|trans green": {
+      "p": "4770",
+      "c": "Trans-Green",
+      "d": "Brick Round 1 x 1 x 2/3 Light Bulb Cover",
+      "e": "477048",
+      "u": 1798094744687
     }
   },
   "partKinds": {
@@ -726361,7 +726387,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.10",
-      "at": "2026-12-24T06:45:26.422Z"
+      "at": "2026-12-24T06:45:47.519Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -726394,7 +726420,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T06:45:26.422Z",
+    "savedAt": "2026-12-24T06:45:47.519Z",
     "appVersion": "2026.12.23.10"
   }
 }
