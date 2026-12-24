@@ -465832,7 +465832,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T03:48:53.360Z"
+      "lastEdited": "2026-12-24T03:49:28.278Z"
     },
     {
       "id": "Z4",
@@ -507486,6 +507486,12 @@
       "drawerId": "Z3",
       "partNum": "3036",
       "color": "Trans-Dark Blue",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "2419",
+      "color": "Trans-Neon Orange",
       "qty": 1
     }
   ],
@@ -718312,6 +718318,13 @@
       "d": "Plate 6 x 8",
       "e": "303643",
       "u": 1798084134561
+    },
+    "2419|trans neon orange": {
+      "p": "2419",
+      "c": "Trans-Neon Orange",
+      "d": "Wedge Plate 3 x 6 Cut Corners",
+      "e": "4260403",
+      "u": 1798084169480
     }
   },
   "partKinds": {
@@ -723411,7 +723424,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-24T03:48:57.405Z"
+      "at": "2026-12-24T03:49:32.315Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -723444,7 +723457,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T03:48:57.405Z",
+    "savedAt": "2026-12-24T03:49:32.315Z",
     "appVersion": "2026.12.23.5"
   }
 }
