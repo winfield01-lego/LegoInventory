@@ -465825,7 +465825,7 @@
       "label": "Z2",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T06:41:54.487Z"
+      "lastEdited": "2026-12-24T06:42:31.818Z"
     },
     {
       "id": "Z3",
@@ -492994,7 +492994,7 @@
       "partNum": "3960",
       "color": "Trans-Neon Orange",
       "elementId": "4162724",
-      "qty": 1
+      "qty": 7
     },
     {
       "drawerId": "Z2",
@@ -508154,6 +508154,30 @@
       "partNum": "43898",
       "color": "Trans-Red",
       "qty": 8
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "3960",
+      "color": "Trans-Clear",
+      "qty": 2
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "3960",
+      "color": "Trans-Light Blue",
+      "qty": 2
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "3960",
+      "color": "Trans-Neon Green",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "3960",
+      "color": "Trans-Red",
+      "qty": 2
     }
   ],
   "mocLocations": {
@@ -721198,6 +721222,27 @@
       "d": "Light Cover 1 x 1 Round with Internal Bar / Bionicle Barraki Eye",
       "e": "4506480",
       "u": 1798094480938
+    },
+    "3960|trans clear": {
+      "p": "3960",
+      "c": "Trans-Clear",
+      "d": "Dish 4 x 4 Inverted [Radar]",
+      "e": "4125240",
+      "u": 1798094553020
+    },
+    "3960|trans light blue": {
+      "p": "3960",
+      "c": "Trans-Light Blue",
+      "d": "Dish 4 x 4 Inverted [Radar]",
+      "e": "4293877",
+      "u": 1798094553020
+    },
+    "3960|trans red": {
+      "p": "3960",
+      "c": "Trans-Red",
+      "d": "Dish 4 x 4 Inverted [Radar]",
+      "e": "3006541",
+      "u": 1798094553020
     }
   },
   "partKinds": {
@@ -726297,7 +726342,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.10",
-      "at": "2026-12-24T06:41:58.519Z"
+      "at": "2026-12-24T06:42:35.853Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -726330,7 +726375,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T06:41:58.519Z",
+    "savedAt": "2026-12-24T06:42:35.853Z",
     "appVersion": "2026.12.23.10"
   }
 }
