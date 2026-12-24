@@ -465832,7 +465832,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T06:48:06.588Z"
+      "lastEdited": "2026-12-24T06:48:40.719Z"
     },
     {
       "id": "Z4",
@@ -493848,7 +493848,7 @@
       "drawerId": "Z3",
       "partNum": "87552",
       "color": "Trans-Light Blue",
-      "qty": 1
+      "qty": 28
     },
     {
       "drawerId": "Z3",
@@ -508208,6 +508208,25 @@
       "partNum": "4213",
       "color": "Trans-Yellow",
       "qty": 2
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "87552",
+      "color": "Trans-Black",
+      "qty": 14
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "87552",
+      "color": "Trans-Clear",
+      "elementId": "6000740",
+      "qty": 18
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "87552",
+      "color": "Trans-Yellow",
+      "qty": 20
     }
   ],
   "mocLocations": {
@@ -721301,6 +721320,13 @@
       "d": "Hinge Vehicle Roof 4 x 4",
       "e": "421344",
       "u": 1798094887790
+    },
+    "87552|trans yellow": {
+      "p": "87552",
+      "c": "Trans-Yellow",
+      "d": "Panel 1 x 2 x 2 [Side Supports / Hollow Studs]",
+      "e": "6328335",
+      "u": 1798094921921
     }
   },
   "partKinds": {
@@ -726400,7 +726426,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.10",
-      "at": "2026-12-24T06:48:10.631Z"
+      "at": "2026-12-24T06:48:46.025Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -726433,7 +726459,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T06:48:10.631Z",
+    "savedAt": "2026-12-24T06:48:46.024Z",
     "appVersion": "2026.12.23.10"
   }
 }
