@@ -465832,7 +465832,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T05:26:45.649Z"
+      "lastEdited": "2026-12-24T05:39:42.188Z"
     },
     {
       "id": "Z4",
@@ -507499,6 +507499,60 @@
       "partNum": "4213",
       "color": "Trans-Dark Blue",
       "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "3069b",
+      "color": "Trans-Dark Blue",
+      "elementId": "4113854",
+      "qty": 12
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "3069b",
+      "color": "Trans-Clear",
+      "elementId": "3007040",
+      "qty": 26
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "3069b",
+      "color": "Trans-Bright Green",
+      "elementId": "4642405",
+      "qty": 2
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "3069b",
+      "color": "Trans-Brown",
+      "qty": 6
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "3069b",
+      "color": "Trans-Neon Orange",
+      "qty": 4
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "3069b",
+      "color": "Trans-Orange",
+      "elementId": "4262663",
+      "qty": 25
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "3069b",
+      "color": "Trans-Red",
+      "elementId": "4189801",
+      "qty": 49
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "3069b",
+      "color": "Trans-Yellow",
+      "elementId": "3007044",
+      "qty": 18
     }
   ],
   "mocLocations": {
@@ -633409,9 +633463,12 @@
       "c": "Trans-Clear",
       "d": "Tile 1 x 2 with Groove",
       "e": "6514223",
-      "u": 1791916924851,
+      "u": 1798090783390,
       "at": 1791654810716,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4212069.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4212069.jpg",
+      "ea": [
+        "3007040"
+      ]
     },
     "54200|trans dark blue": {
       "p": "54200",
@@ -669302,9 +669359,12 @@
       "c": "Trans-Bright Green",
       "d": "Tile 1 x 2 with Groove",
       "e": "6502368",
-      "u": 1791916924851,
+      "u": 1798090783390,
       "at": 1791654611386,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4642405.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4642405.jpg",
+      "ea": [
+        "4642405"
+      ]
     },
     "25269|trans bright green": {
       "p": "25269",
@@ -720095,6 +720155,20 @@
       "d": "Wedge Plate 3 x 6 Cut Corners",
       "e": "4260403",
       "u": 1798084169480
+    },
+    "3069b|trans brown": {
+      "p": "3069b",
+      "c": "Trans-Brown",
+      "d": "Tile 1 x 2 with Groove",
+      "e": "4173327",
+      "u": 1798090783390
+    },
+    "3069b|trans neon orange": {
+      "p": "3069b",
+      "c": "Trans-Neon Orange",
+      "d": "Tile 1 x 2 with Groove",
+      "e": "4204537",
+      "u": 1798090783390
     }
   },
   "partKinds": {
@@ -725194,7 +725268,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.10",
-      "at": "2026-12-24T05:37:32.690Z"
+      "at": "2026-12-24T05:39:47.474Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -725227,7 +725301,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T05:37:32.690Z",
+    "savedAt": "2026-12-24T05:39:47.474Z",
     "appVersion": "2026.12.23.10"
   }
 }
