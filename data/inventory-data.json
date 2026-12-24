@@ -465818,7 +465818,7 @@
       "label": "Z1",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T05:57:34.067Z"
+      "lastEdited": "2026-12-24T06:28:59.903Z"
     },
     {
       "id": "Z2",
@@ -492699,7 +492699,7 @@
       "partNum": "3066",
       "color": "Trans-Yellow",
       "elementId": "306644",
-      "qty": 1
+      "qty": 12
     },
     {
       "drawerId": "Z1",
@@ -507886,6 +507886,30 @@
       "drawerId": "Z1",
       "partNum": "3039",
       "color": "Trans-Light Blue",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "3066",
+      "color": "Trans-Black",
+      "qty": 2
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "3066",
+      "color": "Trans-Clear",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "3066",
+      "color": "Trans-Dark Blue",
+      "qty": 5
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "3066",
+      "color": "Trans-Green",
       "qty": 1
     }
   ],
@@ -720727,6 +720751,34 @@
       "d": "Brick Sloped 45° 2 x 2",
       "e": "6070495",
       "u": 1798091844188
+    },
+    "3066|trans black": {
+      "p": "3066",
+      "c": "Trans-Black",
+      "d": "Brick 1 x 4 without Bottom Tubes",
+      "e": "6446985",
+      "u": 1798093741106
+    },
+    "3066|trans clear": {
+      "p": "3066",
+      "c": "Trans-Clear",
+      "d": "Brick 1 x 4 without Bottom Tubes",
+      "e": "4101659",
+      "u": 1798093741106
+    },
+    "3066|trans dark blue": {
+      "p": "3066",
+      "c": "Trans-Dark Blue",
+      "d": "Brick 1 x 4 without Bottom Tubes",
+      "e": "306643",
+      "u": 1798093741106
+    },
+    "3066|trans green": {
+      "p": "3066",
+      "c": "Trans-Green",
+      "d": "Brick 1 x 4 without Bottom Tubes",
+      "e": "4101679",
+      "u": 1798093741106
     }
   },
   "partKinds": {
@@ -725826,7 +725878,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.10",
-      "at": "2026-12-24T05:57:38.105Z"
+      "at": "2026-12-24T06:29:03.935Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -725859,7 +725911,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T05:57:38.105Z",
+    "savedAt": "2026-12-24T06:29:03.935Z",
     "appVersion": "2026.12.23.10"
   }
 }
