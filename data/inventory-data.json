@@ -465832,7 +465832,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T03:42:12.112Z"
+      "lastEdited": "2026-12-24T03:43:10.266Z"
     },
     {
       "id": "Z4",
@@ -507435,6 +507435,12 @@
       "drawerId": "Z3",
       "partNum": "60581",
       "color": "Trans-Clear",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "6259",
+      "color": "Trans-Light Blue",
       "qty": 1
     }
   ],
@@ -718230,6 +718236,13 @@
       "d": "Panel 1 x 4 x 3 [Side Supports / Hollow Studs]",
       "e": "4594686",
       "u": 1798083733315
+    },
+    "6259|trans light blue": {
+      "p": "6259",
+      "c": "Trans-Light Blue",
+      "d": "Cylinder Half 2 x 4 x 4",
+      "e": "4513976",
+      "u": 1798083791468
     }
   },
   "partKinds": {
@@ -723329,7 +723342,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-24T03:42:16.155Z"
+      "at": "2026-12-24T03:43:14.310Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -723362,7 +723375,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T03:42:16.155Z",
+    "savedAt": "2026-12-24T03:43:14.310Z",
     "appVersion": "2026.12.23.5"
   }
 }
