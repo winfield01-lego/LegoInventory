@@ -465825,7 +465825,7 @@
       "label": "Z2",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T06:40:15.135Z"
+      "lastEdited": "2026-12-24T06:40:41.319Z"
     },
     {
       "id": "Z3",
@@ -508103,6 +508103,13 @@
       "partNum": "15207",
       "color": "Trans-Brown",
       "qty": 2
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "43337",
+      "color": "Trans-Yellow",
+      "elementId": "4581795",
+      "qty": 6
     }
   ],
   "mocLocations": {
@@ -621957,7 +621964,10 @@
       "c": "Trans-Yellow",
       "d": "Panel 1 x 4 x 1 with Rounded Corners [Thick Wall]",
       "e": "6170958",
-      "u": 1791916924851
+      "u": 1798094442522,
+      "ea": [
+        "4581795"
+      ]
     },
     "3030|light bluish gray": {
       "p": "3030",
@@ -726219,7 +726229,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.10",
-      "at": "2026-12-24T06:40:19.178Z"
+      "at": "2026-12-24T06:40:45.355Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -726252,7 +726262,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T06:40:19.178Z",
+    "savedAt": "2026-12-24T06:40:45.355Z",
     "appVersion": "2026.12.23.10"
   }
 }
