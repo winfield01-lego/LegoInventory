@@ -465832,7 +465832,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T03:41:46.629Z"
+      "lastEdited": "2026-12-24T03:42:12.112Z"
     },
     {
       "id": "Z4",
@@ -507429,6 +507429,12 @@
       "partNum": "87544",
       "color": "Trans-Clear",
       "elementId": "6010737",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "60581",
+      "color": "Trans-Clear",
       "qty": 1
     }
   ],
@@ -718217,6 +718223,13 @@
       "d": "Panel 3 x 3 x 6 Corner Convex with Curved Top",
       "e": "605940",
       "u": 1798083610099
+    },
+    "60581|trans clear": {
+      "p": "60581",
+      "c": "Trans-Clear",
+      "d": "Panel 1 x 4 x 3 [Side Supports / Hollow Studs]",
+      "e": "4594686",
+      "u": 1798083733315
     }
   },
   "partKinds": {
@@ -723316,7 +723329,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-24T03:41:50.650Z"
+      "at": "2026-12-24T03:42:16.155Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -723349,7 +723362,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T03:41:50.650Z",
+    "savedAt": "2026-12-24T03:42:16.155Z",
     "appVersion": "2026.12.23.5"
   }
 }
