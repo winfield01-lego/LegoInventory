@@ -465832,7 +465832,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T03:48:02.411Z"
+      "lastEdited": "2026-12-24T03:48:53.360Z"
     },
     {
       "id": "Z4",
@@ -507480,6 +507480,12 @@
       "partNum": "3020",
       "color": "Trans-Red",
       "elementId": "6088569",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "3036",
+      "color": "Trans-Dark Blue",
       "qty": 1
     }
   ],
@@ -718299,6 +718305,13 @@
       "d": "Tile 1 x 4 with Groove",
       "e": "4590990",
       "u": 1798083965431
+    },
+    "3036|trans dark blue": {
+      "p": "3036",
+      "c": "Trans-Dark Blue",
+      "d": "Plate 6 x 8",
+      "e": "303643",
+      "u": 1798084134561
     }
   },
   "partKinds": {
@@ -723398,7 +723411,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-24T03:48:06.453Z"
+      "at": "2026-12-24T03:48:57.405Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -723431,7 +723444,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T03:48:06.453Z",
+    "savedAt": "2026-12-24T03:48:57.405Z",
     "appVersion": "2026.12.23.5"
   }
 }
