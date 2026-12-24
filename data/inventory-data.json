@@ -465832,7 +465832,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T03:39:27.113Z"
+      "lastEdited": "2026-12-24T03:40:08.896Z"
     },
     {
       "id": "Z4",
@@ -507409,6 +507409,12 @@
       "partNum": "30562",
       "color": "Trans-Light Blue",
       "elementId": "4283912",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "6059",
+      "color": "Trans-Clear",
       "qty": 1
     }
   ],
@@ -718184,6 +718190,13 @@
       "d": "Dish 6 x 6 Inverted (Radar) with Hollow Studs",
       "e": "",
       "u": 1798070156130
+    },
+    "6059|trans clear": {
+      "p": "6059",
+      "c": "Trans-Clear",
+      "d": "Panel 3 x 3 x 6 Corner Convex with Curved Top",
+      "e": "605940",
+      "u": 1798083610099
     }
   },
   "partKinds": {
@@ -723283,7 +723296,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-24T03:39:31.151Z"
+      "at": "2026-12-24T03:40:12.923Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -723316,7 +723329,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T03:39:31.151Z",
+    "savedAt": "2026-12-24T03:40:12.923Z",
     "appVersion": "2026.12.23.5"
   }
 }
