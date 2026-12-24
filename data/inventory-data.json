@@ -465832,7 +465832,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T06:48:40.719Z"
+      "lastEdited": "2026-12-24T06:49:04.002Z"
     },
     {
       "id": "Z4",
@@ -508227,6 +508227,20 @@
       "partNum": "87552",
       "color": "Trans-Yellow",
       "qty": 20
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "4864a",
+      "color": "Trans-Dark Blue",
+      "elementId": "",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "4864a",
+      "color": "Trans-Red",
+      "elementId": "",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -721327,6 +721341,20 @@
       "d": "Panel 1 x 2 x 2 [Side Supports / Hollow Studs]",
       "e": "6328335",
       "u": 1798094921921
+    },
+    "4864a|trans dark blue": {
+      "p": "4864a",
+      "c": "Trans-Dark Blue",
+      "d": "Panel 1 x 2 x 2 [Solid Studs]",
+      "e": "",
+      "u": 1798094945204
+    },
+    "4864a|trans red": {
+      "p": "4864a",
+      "c": "Trans-Red",
+      "d": "Panel 1 x 2 x 2 [Solid Studs]",
+      "e": "",
+      "u": 1798094945204
     }
   },
   "partKinds": {
@@ -726426,7 +726454,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.10",
-      "at": "2026-12-24T06:48:46.025Z"
+      "at": "2026-12-24T06:49:08.043Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -726459,7 +726487,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T06:48:46.024Z",
+    "savedAt": "2026-12-24T06:49:08.043Z",
     "appVersion": "2026.12.23.10"
   }
 }
