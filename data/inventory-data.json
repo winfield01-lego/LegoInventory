@@ -465825,7 +465825,7 @@
       "label": "Z2",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T06:40:41.319Z"
+      "lastEdited": "2026-12-24T06:41:19.736Z"
     },
     {
       "id": "Z3",
@@ -493059,7 +493059,7 @@
       "partNum": "58176",
       "color": "Trans-Red",
       "elementId": "4497943",
-      "qty": 1
+      "qty": 7
     },
     {
       "drawerId": "Z2",
@@ -508110,6 +508110,44 @@
       "color": "Trans-Yellow",
       "elementId": "4581795",
       "qty": 6
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "58176",
+      "color": "Trans-Orange",
+      "elementId": "4524365",
+      "qty": 14
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "58176",
+      "color": "Trans-Yellow",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "58176",
+      "color": "Trans-Bright Green",
+      "qty": 4
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "58176",
+      "color": "Trans-Dark Blue",
+      "qty": 3
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "58176",
+      "color": "Trans-Light Blue",
+      "elementId": "6081343",
+      "qty": 3
+    },
+    {
+      "drawerId": "Z2",
+      "partNum": "58176",
+      "color": "Trans-Medium Blue",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -670015,9 +670053,12 @@
       "c": "Trans-Light Blue",
       "d": "Light Cover 1 x 1 Round with Internal Bar / Bionicle Barraki Eye",
       "e": "6507870",
-      "u": 1791916924851,
+      "u": 1798094480938,
       "at": 1791654611386,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/6081343.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/6081343.jpg",
+      "ea": [
+        "6081343"
+      ]
     },
     "8012|trans light blue": {
       "p": "8012",
@@ -721130,6 +721171,27 @@
       "d": "Panel 1 x 4 x 1 with Rounded Corners [Thin Wall]",
       "e": "6248102",
       "u": 1798094416336
+    },
+    "58176|trans yellow": {
+      "p": "58176",
+      "c": "Trans-Yellow",
+      "d": "Light Cover 1 x 1 Round with Internal Bar / Bionicle Barraki Eye",
+      "e": "4539499",
+      "u": 1798094480938
+    },
+    "58176|trans bright green": {
+      "p": "58176",
+      "c": "Trans-Bright Green",
+      "d": "Light Cover 1 x 1 Round with Internal Bar / Bionicle Barraki Eye",
+      "e": "4570481",
+      "u": 1798094480938
+    },
+    "58176|trans medium blue": {
+      "p": "58176",
+      "c": "Trans-Medium Blue",
+      "d": "Light Cover 1 x 1 Round with Internal Bar / Bionicle Barraki Eye",
+      "e": "4506480",
+      "u": 1798094480938
     }
   },
   "partKinds": {
@@ -726229,7 +726291,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.10",
-      "at": "2026-12-24T06:40:45.355Z"
+      "at": "2026-12-24T06:41:25.013Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -726262,7 +726324,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T06:40:45.355Z",
+    "savedAt": "2026-12-24T06:41:25.013Z",
     "appVersion": "2026.12.23.10"
   }
 }
