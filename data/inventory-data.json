@@ -465818,7 +465818,7 @@
       "label": "Z1",
       "notes": "",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T05:56:21.707Z"
+      "lastEdited": "2026-12-24T05:56:52.619Z"
     },
     {
       "id": "Z2",
@@ -492718,7 +492718,7 @@
       "partNum": "3040b",
       "color": "Trans-Orange",
       "elementId": "4261934",
-      "qty": 1
+      "qty": 8
     },
     {
       "drawerId": "Z1",
@@ -507855,6 +507855,24 @@
       "partNum": "3065",
       "color": "Trans-Neon Orange",
       "elementId": "4125251",
+      "qty": 3
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "3040b",
+      "color": "Trans-Dark Blue",
+      "qty": 3
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "3040b",
+      "color": "Trans-Neon Green",
+      "qty": 2
+    },
+    {
+      "drawerId": "Z1",
+      "partNum": "3040b",
+      "color": "Trans-Red",
       "qty": 3
     }
   ],
@@ -720665,6 +720683,27 @@
       "d": "Brick 1 x 2 without Bottom Tube",
       "e": "306549",
       "u": 1798091769909
+    },
+    "3040b|trans dark blue": {
+      "p": "3040b",
+      "c": "Trans-Dark Blue",
+      "d": "Brick Sloped 45° 2 x 1 with Bottom Pin",
+      "e": "4109710",
+      "u": 1798091813821
+    },
+    "3040b|trans neon green": {
+      "p": "3040b",
+      "c": "Trans-Neon Green",
+      "d": "Brick Sloped 45° 2 x 1 with Bottom Pin",
+      "e": "4140733",
+      "u": 1798091813821
+    },
+    "3040b|trans red": {
+      "p": "3040b",
+      "c": "Trans-Red",
+      "d": "Brick Sloped 45° 2 x 1 with Bottom Pin",
+      "e": "627041",
+      "u": 1798091813821
     }
   },
   "partKinds": {
@@ -725764,7 +725803,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.10",
-      "at": "2026-12-24T05:56:25.747Z"
+      "at": "2026-12-24T05:56:56.651Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -725797,7 +725836,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T05:56:25.747Z",
+    "savedAt": "2026-12-24T05:56:56.651Z",
     "appVersion": "2026.12.23.10"
   }
 }
