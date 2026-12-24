@@ -465832,7 +465832,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T03:47:11.812Z"
+      "lastEdited": "2026-12-24T03:48:02.411Z"
     },
     {
       "id": "Z4",
@@ -507473,6 +507473,13 @@
       "partNum": "3069b",
       "color": "Trans-Light Blue",
       "elementId": "4585132",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "3020",
+      "color": "Trans-Red",
+      "elementId": "6088569",
       "qty": 1
     }
   ],
@@ -629150,7 +629157,10 @@
       "c": "Trans-Red",
       "d": "Plate 2 x 4",
       "e": "6587192",
-      "u": 1791916924851
+      "u": 1798084083614,
+      "ea": [
+        "6088569"
+      ]
     },
     "77844|black": {
       "p": "77844",
@@ -723388,7 +723398,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.23.5",
-      "at": "2026-12-24T03:47:17.102Z"
+      "at": "2026-12-24T03:48:06.453Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -723421,7 +723431,7 @@
       "shopping": "2026-11-16T03:35:35.640Z",
       "pull": "2026-12-18T05:03:20.018Z"
     },
-    "savedAt": "2026-12-24T03:47:17.102Z",
+    "savedAt": "2026-12-24T03:48:06.453Z",
     "appVersion": "2026.12.23.5"
   }
 }
