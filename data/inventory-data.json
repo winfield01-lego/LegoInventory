@@ -124652,7 +124652,7 @@
       "",
       "USS Enterprise - TOS 60th Anniversary",
       "",
-      0,
+      6,
       0,
       ""
     ]
@@ -464876,7 +464876,7 @@
       "label": "I8",
       "notes": "",
       "group": "I",
-      "lastEdited": "2026-12-24T18:21:40.989Z"
+      "lastEdited": "2026-12-25T01:06:57.732Z"
     },
     {
       "id": "I9",
@@ -479312,7 +479312,7 @@
       "drawerId": "I8",
       "partNum": "1745",
       "color": "Dark Bluish Gray",
-      "qty": 10
+      "qty": 4
     },
     {
       "drawerId": "I8",
@@ -508658,7 +508658,7 @@
     },
     {
       "name": "USS Enterprise - TOS 60th Anniversary",
-      "lastEdited": "2026-12-25T01:06:33.866Z",
+      "lastEdited": "2026-12-25T01:06:57.737Z",
       "tier": "l_alllmoooost-theeereeee"
     },
     {
@@ -597745,6 +597745,49 @@
     }
   ],
   "pullLog": [
+    {
+      "id": "pull_my2aiurl_i1d9",
+      "timestamp": "2026-12-25T01:06:57.730Z",
+      "kind": "moc",
+      "key": "USS Enterprise - TOS 60th Anniversary",
+      "name": "USS Enterprise - TOS 60th Anniversary",
+      "lines": [
+        {
+          "partNum": "1745",
+          "color": "Dark Bluish Gray",
+          "desc": "Plate Special Round 1 x 2 Half Circle with Stud (Jumper)",
+          "elementId": "6601830",
+          "qty": 6,
+          "drawerId": "I8",
+          "drawerLabel": "I8",
+          "done": false
+        }
+      ],
+      "stillNeeded": [
+        {
+          "partNum": "1871",
+          "color": "Light Bluish Gray",
+          "desc": "Brick Round Curved 1 x 1 x 1 1/3 Quarter Dome",
+          "elementId": "6395504",
+          "qty": 1
+        },
+        {
+          "partNum": "25269",
+          "color": "Metallic Silver",
+          "desc": "Tile Round 1 x 1 Quarter",
+          "elementId": "6294879",
+          "qty": 1
+        },
+        {
+          "partNum": "5654",
+          "color": "Light Bluish Gray",
+          "desc": "Brick Sloped 1 x 4 with 1 x 2 Cutout",
+          "elementId": "6558989",
+          "qty": 2
+        }
+      ],
+      "undone": false
+    },
     {
       "id": "pull_mxsi983q_wfq6",
       "timestamp": "2026-12-18T04:45:43.622Z",
@@ -725799,7 +725842,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-25T01:06:37.896Z"
+      "at": "2026-12-25T01:07:01.776Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -725830,9 +725873,9 @@
     "stamps": {
       "bags": "2026-12-24T18:21:41.135Z",
       "shopping": "2026-11-16T03:35:35.640Z",
-      "pull": "2026-12-18T05:03:20.018Z"
+      "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-25T01:06:37.896Z",
+    "savedAt": "2026-12-25T01:07:01.776Z",
     "appVersion": "2026.12.24.3"
   }
 }
