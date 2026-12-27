@@ -465822,7 +465822,7 @@
       "label": "K34",
       "notes": "Technic",
       "group": "K",
-      "lastEdited": "2026-12-27T23:35:15.682Z"
+      "lastEdited": "2026-12-27T23:37:43.947Z"
     },
     {
       "id": "K35",
@@ -508437,6 +508437,12 @@
     {
       "drawerId": "K34",
       "partNum": "64179",
+      "color": "Light Bluish Gray",
+      "qty": 1
+    },
+    {
+      "drawerId": "K34",
+      "partNum": "64178",
       "color": "Light Bluish Gray",
       "qty": 1
     }
@@ -721775,6 +721781,13 @@
       "d": "Brick Curved, Internal Double, 3 x 3 with 1/3 Inverted Cutout, Corner",
       "e": "6338499",
       "u": 1798414181767
+    },
+    "64178|light bluish gray": {
+      "p": "64178",
+      "c": "Light Bluish Gray",
+      "d": "Technic Beam 5 x 11 with 3 x 5 Opening Frame Thick",
+      "e": "4540797",
+      "u": 1798414665149
     }
   },
   "partKinds": {
@@ -727034,7 +727047,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-27T23:35:19.725Z"
+      "at": "2026-12-27T23:37:47.979Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -727067,7 +727080,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-27T23:35:19.725Z",
+    "savedAt": "2026-12-27T23:37:47.979Z",
     "appVersion": "2026.12.24.3"
   }
 }
