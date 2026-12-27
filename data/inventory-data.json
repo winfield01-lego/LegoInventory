@@ -465823,7 +465823,7 @@
       "label": "K34",
       "notes": "Technic Beam and Brick Frames",
       "group": "K",
-      "lastEdited": "2026-12-27T23:53:34.700Z"
+      "lastEdited": "2026-12-27T23:53:52.330Z"
     },
     {
       "id": "K35",
@@ -492699,7 +492699,7 @@
       "partNum": "32532",
       "color": "Light Bluish Gray",
       "elementId": "4211848",
-      "qty": 1
+      "qty": 3
     },
     {
       "drawerId": "K34",
@@ -508534,6 +508534,18 @@
       "color": "Black",
       "elementId": "3253126",
       "qty": 13
+    },
+    {
+      "drawerId": "K34",
+      "partNum": "32532",
+      "color": "Black",
+      "qty": 1
+    },
+    {
+      "drawerId": "K34",
+      "partNum": "32532",
+      "color": "Blue",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -721917,6 +721929,13 @@
       "d": "Technic Beam Frame 5 x 7 with 3 x 5 Opening Thick",
       "e": "6016154",
       "u": 1798415567533
+    },
+    "32532|blue": {
+      "p": "32532",
+      "c": "Blue",
+      "d": "Technic Brick 6 x 8 with 4 x 6 Opening",
+      "e": "3253223",
+      "u": 1798415633530
     }
   },
   "partKinds": {
@@ -727176,7 +727195,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-27T23:53:39.979Z"
+      "at": "2026-12-27T23:53:57.631Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -727209,7 +727228,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-27T23:53:39.979Z",
+    "savedAt": "2026-12-27T23:53:57.631Z",
     "appVersion": "2026.12.24.3"
   }
 }
