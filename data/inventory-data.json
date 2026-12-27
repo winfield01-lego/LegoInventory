@@ -465823,7 +465823,7 @@
       "label": "K34",
       "notes": "Technic Beam and Brick Frames",
       "group": "K",
-      "lastEdited": "2026-12-27T23:42:16.013Z"
+      "lastEdited": "2026-12-27T23:52:46.330Z"
     },
     {
       "id": "K35",
@@ -492705,7 +492705,7 @@
       "drawerId": "K34",
       "partNum": "64179",
       "color": "Light Bluish Gray",
-      "qty": 1
+      "qty": 4
     },
     {
       "drawerId": "K34",
@@ -508514,6 +508514,12 @@
       "color": "Sand Green",
       "elementId": "4153377",
       "qty": 14
+    },
+    {
+      "drawerId": "K34",
+      "partNum": "64179",
+      "color": "Black",
+      "qty": 6
     }
   ],
   "mocLocations": {
@@ -721884,6 +721890,13 @@
       "d": "Technic Beam 1 x 9 Bent (6 - 4) Thick",
       "e": "4112282",
       "u": 1798415324647
+    },
+    "64179|black": {
+      "p": "64179",
+      "c": "Black",
+      "d": "Technic Beam Frame 5 x 7 with 3 x 5 Opening Thick",
+      "e": "6016154",
+      "u": 1798415567533
     }
   },
   "partKinds": {
@@ -727143,7 +727156,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-27T23:49:26.918Z"
+      "at": "2026-12-27T23:52:50.371Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -727176,7 +727189,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-27T23:49:26.918Z",
+    "savedAt": "2026-12-27T23:52:50.371Z",
     "appVersion": "2026.12.24.3"
   }
 }
