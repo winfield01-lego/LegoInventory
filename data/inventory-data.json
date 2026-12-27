@@ -466662,7 +466662,7 @@
       "label": "N24",
       "notes": "",
       "group": "N",
-      "lastEdited": "2026-12-27T23:27:51.799Z"
+      "lastEdited": "2026-12-27T23:28:25.402Z"
     },
     {
       "id": "N25",
@@ -508400,6 +508400,12 @@
       "drawerId": "I4",
       "partNum": "3395",
       "color": "Reddish Brown",
+      "qty": 1
+    },
+    {
+      "drawerId": "N24",
+      "partNum": "4190",
+      "color": "Dark Bluish Gray",
       "qty": 1
     }
   ],
@@ -721720,6 +721726,13 @@
       "d": "Tile Special 2 x 4 Inverted",
       "e": "6433946",
       "u": 1798413696373
+    },
+    "4190|dark bluish gray": {
+      "p": "4190",
+      "c": "Dark Bluish Gray",
+      "d": "Plate Special 2 x 2 with Double Inverted Curve, 1 Stud",
+      "e": "6447212",
+      "u": 1798414106603
     }
   },
   "partKinds": {
@@ -726979,7 +726992,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-27T23:27:55.830Z"
+      "at": "2026-12-27T23:28:29.420Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -727012,7 +727025,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-27T23:27:55.830Z",
+    "savedAt": "2026-12-27T23:28:29.420Z",
     "appVersion": "2026.12.24.3"
   }
 }
