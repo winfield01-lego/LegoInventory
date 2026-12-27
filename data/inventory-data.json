@@ -466662,7 +466662,7 @@
       "label": "N24",
       "notes": "Platge Special Curved Up - 2 x 2 and 3 x 3",
       "group": "N",
-      "lastEdited": "2026-12-27T23:28:40.520Z",
+      "lastEdited": "2026-12-27T23:29:40.565Z",
       "full": true
     },
     {
@@ -508408,6 +508408,12 @@
       "partNum": "4190",
       "color": "Dark Bluish Gray",
       "qty": 1
+    },
+    {
+      "drawerId": "N24",
+      "partNum": "73682",
+      "color": "Black",
+      "qty": 4
     }
   ],
   "mocLocations": {
@@ -721734,6 +721740,13 @@
       "d": "Plate Special 2 x 2 with Double Inverted Curve, 1 Stud",
       "e": "6447212",
       "u": 1798414106603
+    },
+    "73682|black": {
+      "p": "73682",
+      "c": "Black",
+      "d": "Brick Curved, Internal Double, 3 x 3 with 1/3 Inverted Cutout, Corner",
+      "e": "6338499",
+      "u": 1798414181767
     }
   },
   "partKinds": {
@@ -726993,7 +727006,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-27T23:28:44.562Z"
+      "at": "2026-12-27T23:29:44.599Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -727026,7 +727039,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-27T23:28:44.562Z",
+    "savedAt": "2026-12-27T23:29:44.599Z",
     "appVersion": "2026.12.24.3"
   }
 }
