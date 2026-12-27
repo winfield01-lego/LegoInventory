@@ -464851,7 +464851,7 @@
       "label": "I4",
       "notes": "",
       "group": "I",
-      "lastEdited": "2026-12-13T04:34:27.246Z"
+      "lastEdited": "2026-12-27T23:21:35.171Z"
     },
     {
       "id": "I5",
@@ -508388,6 +508388,24 @@
       "drawerId": "J26",
       "partNum": "23443",
       "color": "Metallic Silver",
+      "qty": 1
+    },
+    {
+      "drawerId": "I4",
+      "partNum": "3395",
+      "color": "White",
+      "qty": 1
+    },
+    {
+      "drawerId": "I4",
+      "partNum": "3395",
+      "color": "Yellow",
+      "qty": 1
+    },
+    {
+      "drawerId": "I4",
+      "partNum": "3395",
+      "color": "Reddish Brown",
       "qty": 1
     }
   ],
@@ -614003,7 +614021,9 @@
           "drawerId": "",
           "matchCount": 0,
           "suggested": false,
-          "sel": false
+          "sel": false,
+          "auto": false,
+          "fullFrom": ""
         }
       ],
       "keepOpen": true,
@@ -614091,7 +614111,9 @@
           "drawerId": "",
           "matchCount": 0,
           "suggested": false,
-          "sel": false
+          "sel": false,
+          "auto": false,
+          "fullFrom": ""
         }
       ],
       "savedAt": "2026-12-21T06:55:53.546Z",
@@ -721683,6 +721705,27 @@
       "d": "Bar Holder with Hole and Bar Handle",
       "e": "6501699",
       "u": 1798337012068
+    },
+    "3395|white": {
+      "p": "3395",
+      "c": "White",
+      "d": "Tile Special 2 x 4 Inverted",
+      "e": "6440438",
+      "u": 1798413696373
+    },
+    "3395|yellow": {
+      "p": "3395",
+      "c": "Yellow",
+      "d": "Tile Special 2 x 4 Inverted",
+      "e": "6433943",
+      "u": 1798413696373
+    },
+    "3395|reddish brown": {
+      "p": "3395",
+      "c": "Reddish Brown",
+      "d": "Tile Special 2 x 4 Inverted",
+      "e": "6433946",
+      "u": 1798413696373
     }
   },
   "partKinds": {
@@ -726942,7 +726985,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-27T23:19:55.673Z"
+      "at": "2026-12-27T23:21:39.216Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -726975,7 +727018,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-27T23:19:55.673Z",
+    "savedAt": "2026-12-27T23:21:39.216Z",
     "appVersion": "2026.12.24.3"
   }
 }
