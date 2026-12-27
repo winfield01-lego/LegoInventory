@@ -464154,7 +464154,7 @@
       "label": "F36",
       "notes": "Technic Beams - Bent",
       "group": "F",
-      "lastEdited": "2026-12-27T23:47:52.362Z"
+      "lastEdited": "2026-12-27T23:48:12.566Z"
     },
     {
       "id": "F37",
@@ -508488,6 +508488,12 @@
       "drawerId": "K36",
       "partNum": "3895",
       "color": "Black",
+      "qty": 1
+    },
+    {
+      "drawerId": "F36",
+      "partNum": "32348",
+      "color": "Dark Bluish Gray",
       "qty": 1
     }
   ],
@@ -721835,6 +721841,13 @@
       "d": "Technic Beam 5 x 11 with 3 x 5 Opening Frame Thick",
       "e": "4540797",
       "u": 1798414665149
+    },
+    "32348|dark bluish gray": {
+      "p": "32348",
+      "c": "Dark Bluish Gray",
+      "d": "Technic Beam 1 x 7 Bent (4 - 4) Thick",
+      "e": "32348199",
+      "u": 1798415293769
     }
   },
   "partKinds": {
@@ -727094,7 +727107,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-27T23:47:56.387Z"
+      "at": "2026-12-27T23:48:16.599Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -727127,7 +727140,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-27T23:47:56.387Z",
+    "savedAt": "2026-12-27T23:48:16.599Z",
     "appVersion": "2026.12.24.3"
   }
 }
