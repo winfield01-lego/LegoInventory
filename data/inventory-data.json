@@ -465863,7 +465863,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-28T04:27:23.314Z"
+      "lastEdited": "2026-12-28T04:28:35.029Z"
     },
     {
       "id": "Z4",
@@ -509528,6 +509528,19 @@
       "partNum": "4034",
       "color": "Trans-Clear",
       "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "4183",
+      "color": "Trans-Brown",
+      "elementId": "4195802",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "4183",
+      "color": "Trans-Clear",
+      "qty": 9
     }
   ],
   "mocLocations": {
@@ -620338,7 +620351,10 @@
       "c": "Trans-Brown",
       "d": "Glass for Train Door Lip On Top and Bottom",
       "e": "6040301",
-      "u": 1791916924851
+      "u": 1798432116231,
+      "ea": [
+        "4195802"
+      ]
     },
     "60601|trans yellow": {
       "p": "60601",
@@ -723234,6 +723250,13 @@
       "d": "Glass for Train Window 1 x 4 x 3",
       "e": "403440",
       "u": 1798432044517
+    },
+    "4183|trans clear": {
+      "p": "4183",
+      "c": "Trans-Clear",
+      "d": "Glass for Train Door Lip On Top and Bottom",
+      "e": "418340",
+      "u": 1798432116231
     }
   },
   "partKinds": {
@@ -728493,7 +728516,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-28T04:27:27.346Z"
+      "at": "2026-12-28T04:28:39.053Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -728526,7 +728549,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-28T04:27:27.346Z",
+    "savedAt": "2026-12-28T04:28:39.053Z",
     "appVersion": "2026.12.24.3"
   }
 }
