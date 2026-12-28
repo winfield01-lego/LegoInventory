@@ -466003,7 +466003,7 @@
       "label": "L17",
       "notes": "Turntable 4 x 4",
       "group": "L",
-      "lastEdited": "2026-12-28T04:00:49.350Z"
+      "lastEdited": "2026-12-28T04:01:36.040Z"
     },
     {
       "id": "L18",
@@ -509425,6 +509425,25 @@
       "partNum": "4598",
       "color": "White",
       "qty": 3
+    },
+    {
+      "drawerId": "L17",
+      "partNum": "61485",
+      "color": "Black",
+      "qty": 14
+    },
+    {
+      "drawerId": "L17",
+      "partNum": "61485",
+      "color": "Light Bluish Gray",
+      "elementId": "4523670",
+      "qty": 5
+    },
+    {
+      "drawerId": "L17",
+      "partNum": "61485",
+      "color": "White",
+      "qty": 2
     }
   ],
   "mocLocations": {
@@ -635656,9 +635675,12 @@
       "c": "Light Bluish Gray",
       "d": "Turntable 4 x 4 Square Base, Locking",
       "e": "6045718",
-      "u": 1791916924851,
+      "u": 1798430497242,
       "at": 1791660084431,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4523670.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4523670.jpg",
+      "ea": [
+        "4523670"
+      ]
     },
     "3004|lime": {
       "p": "3004",
@@ -728330,7 +728352,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-28T04:00:53.398Z"
+      "at": "2026-12-28T04:01:41.344Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -728363,7 +728385,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-28T04:00:53.398Z",
+    "savedAt": "2026-12-28T04:01:41.344Z",
     "appVersion": "2026.12.24.3"
   }
 }
