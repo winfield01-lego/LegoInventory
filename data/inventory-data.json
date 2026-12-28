@@ -465863,7 +465863,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-28T04:32:45.663Z"
+      "lastEdited": "2026-12-28T04:33:41.711Z"
     },
     {
       "id": "Z4",
@@ -509578,6 +509578,19 @@
       "color": "Trans-Light Blue",
       "elementId": "4112158",
       "qty": 6
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "51266",
+      "color": "Trans-Black",
+      "qty": 2
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "51266",
+      "color": "Trans-Clear",
+      "elementId": "6278710",
+      "qty": 2
     }
   ],
   "mocLocations": {
@@ -685446,9 +685459,12 @@
       "c": "Trans-Clear",
       "d": "Glass For Frame 1 x 3 x 3",
       "e": "6581839",
-      "u": 1791916924851,
+      "u": 1798432422913,
       "at": 1791654796747,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/6278710.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/6278710.jpg",
+      "ea": [
+        "6278710"
+      ]
     },
     "62930|trans clear": {
       "p": "62930",
@@ -723335,6 +723351,13 @@
       "d": "Glass for Window 1 x 4 x 6",
       "e": "6391147",
       "u": 1798432366865
+    },
+    "51266|trans black": {
+      "p": "51266",
+      "c": "Trans-Black",
+      "d": "Glass For Frame 1 x 3 x 3",
+      "e": "6489992",
+      "u": 1798432422913
     }
   },
   "partKinds": {
@@ -728594,7 +728617,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-28T04:32:50.962Z"
+      "at": "2026-12-28T04:33:47.007Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -728627,7 +728650,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-28T04:32:50.962Z",
+    "savedAt": "2026-12-28T04:33:47.007Z",
     "appVersion": "2026.12.24.3"
   }
 }
