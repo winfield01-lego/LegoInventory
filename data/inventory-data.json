@@ -465842,7 +465842,7 @@
       "label": "K36",
       "notes": "Technic Beams 1 x 5 to 1 x",
       "group": "K",
-      "lastEdited": "2026-12-28T05:01:21.379Z"
+      "lastEdited": "2026-12-28T05:04:24.459Z"
     },
     {
       "id": "Z1",
@@ -509665,6 +509665,64 @@
       "color": "Yellow",
       "elementId": "4128590",
       "qty": 4
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "32524",
+      "color": "Black",
+      "elementId": "3252426",
+      "qty": 32
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "32524",
+      "color": "Blue",
+      "qty": 1
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "32524",
+      "color": "Dark Blue",
+      "qty": 3
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "32524",
+      "color": "Dark Bluish Gray",
+      "elementId": "4210752",
+      "qty": 13
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "32524",
+      "color": "Lime",
+      "qty": 2
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "32524",
+      "color": "Light Gray",
+      "qty": 7
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "32524",
+      "color": "Orange",
+      "qty": 1
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "32524",
+      "color": "Red",
+      "elementId": "4162098",
+      "qty": 2
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "32524",
+      "color": "White",
+      "elementId": "4142969",
+      "qty": 12
     }
   ],
   "mocLocations": {
@@ -630499,9 +630557,12 @@
       "c": "Black",
       "d": "Technic Beam 1 x 7 Thick",
       "e": "4495935",
-      "u": 1791916924851,
+      "u": 1798434265661,
       "at": 1791660732205,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4155458.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4155458.jpg",
+      "ea": [
+        "3252426"
+      ]
     },
     "32526|black": {
       "p": "32526",
@@ -655943,9 +656004,12 @@
       "c": "Dark Bluish Gray",
       "d": "Technic Beam 1 x 7 Thick",
       "e": "4495931",
-      "u": 1791916924851,
+      "u": 1798434265661,
       "at": 1791654653764,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4210752.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4210752.jpg",
+      "ea": [
+        "4210752"
+      ]
     },
     "2730|dark bluish gray": {
       "p": "2730",
@@ -665363,9 +665427,12 @@
       "c": "Red",
       "d": "Technic Beam 1 x 7 Thick",
       "e": "4495933",
-      "u": 1791916924851,
+      "u": 1798434265661,
       "at": 1791654523244,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4162098.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4162098.jpg",
+      "ea": [
+        "4162098"
+      ]
     },
     "15672|sand blue": {
       "p": "15672",
@@ -679392,9 +679459,12 @@
       "c": "White",
       "d": "Technic Beam 1 x 7 Thick",
       "e": "6564912",
-      "u": 1791916924851,
+      "u": 1798434265661,
       "at": 1791654717569,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4142969.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4142969.jpg",
+      "ea": [
+        "4142969"
+      ]
     },
     "32065|white": {
       "p": "32065",
@@ -723464,6 +723534,41 @@
       "d": "Technic Beam 1 x 5 Thick",
       "e": "4128589",
       "u": 1798434082601
+    },
+    "32524|blue": {
+      "p": "32524",
+      "c": "Blue",
+      "d": "Technic Beam 1 x 7 Thick",
+      "e": "4144285",
+      "u": 1798434265661
+    },
+    "32524|dark blue": {
+      "p": "32524",
+      "c": "Dark Blue",
+      "d": "Technic Beam 1 x 7 Thick",
+      "e": "6217673",
+      "u": 1798434265661
+    },
+    "32524|lime": {
+      "p": "32524",
+      "c": "Lime",
+      "d": "Technic Beam 1 x 7 Thick",
+      "e": "4263117",
+      "u": 1798434265661
+    },
+    "32524|light gray": {
+      "p": "32524",
+      "c": "Light Gray",
+      "d": "Technic Beam 1 x 7 Thick",
+      "e": "4143020",
+      "u": 1798434265661
+    },
+    "32524|orange": {
+      "p": "32524",
+      "c": "Orange",
+      "d": "Technic Beam 1 x 7 Thick",
+      "e": "4163181",
+      "u": 1798434265661
     }
   },
   "partKinds": {
@@ -728723,7 +728828,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-28T05:01:26.674Z"
+      "at": "2026-12-28T05:04:29.763Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -728756,7 +728861,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-28T05:01:26.674Z",
+    "savedAt": "2026-12-28T05:04:29.763Z",
     "appVersion": "2026.12.24.3"
   }
 }
