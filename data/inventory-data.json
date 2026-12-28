@@ -465863,7 +465863,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-28T04:21:54.714Z"
+      "lastEdited": "2026-12-28T04:24:10.198Z"
     },
     {
       "id": "Z4",
@@ -509471,6 +509471,37 @@
       "color": "Trans-Light Blue",
       "elementId": "4519613",
       "qty": 36
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "60601",
+      "color": "Trans-Green",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "60601",
+      "color": "Trans-Brown",
+      "elementId": "4552036",
+      "qty": 5
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "60601",
+      "color": "Tan",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "60601",
+      "color": "Opal Trans-Brown",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "60601",
+      "color": "White",
+      "qty": 4
     }
   ],
   "mocLocations": {
@@ -681264,9 +681295,12 @@
       "c": "Trans-Brown",
       "d": "Glass for Window 1 x 2 x 2 Flat",
       "e": "6514138",
-      "u": 1791916924851,
+      "u": 1798431851400,
       "at": 1791654806816,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4552036.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4552036.jpg",
+      "ea": [
+        "4552036"
+      ]
     },
     "2437|trans brown": {
       "p": "2437",
@@ -723133,6 +723167,34 @@
       "d": "Glass for Window 1 x 2 x 3 Flat Front",
       "e": "6200662",
       "u": 1798431458100
+    },
+    "60601|trans green": {
+      "p": "60601",
+      "c": "Trans-Green",
+      "d": "Glass for Window 1 x 2 x 2 Flat",
+      "e": "6210803",
+      "u": 1798431851400
+    },
+    "60601|tan": {
+      "p": "60601",
+      "c": "Tan",
+      "d": "Glass for Window 1 x 2 x 2 Flat",
+      "e": "6197548",
+      "u": 1798431851400
+    },
+    "60601|opal trans brown": {
+      "p": "60601",
+      "c": "Opal Trans-Brown",
+      "d": "Glass for Window 1 x 2 x 2 Flat",
+      "e": "6295088",
+      "u": 1798431851400
+    },
+    "60601|white": {
+      "p": "60601",
+      "c": "White",
+      "d": "Glass for Window 1 x 2 x 2 Flat",
+      "e": "6129749",
+      "u": 1798431851400
     }
   },
   "partKinds": {
@@ -728392,7 +728454,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-28T04:22:00.013Z"
+      "at": "2026-12-28T04:24:15.493Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -728425,7 +728487,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-28T04:22:00.013Z",
+    "savedAt": "2026-12-28T04:24:15.493Z",
     "appVersion": "2026.12.24.3"
   }
 }
