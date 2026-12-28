@@ -465183,7 +465183,7 @@
       "label": "J7",
       "notes": "Windscreen - Hexagonal with Handle",
       "group": "j",
-      "lastEdited": "2026-12-28T03:58:17.027Z"
+      "lastEdited": "2026-12-28T03:58:30.290Z"
     },
     {
       "id": "J8",
@@ -509377,6 +509377,12 @@
       "drawerId": "J7",
       "partNum": "27262",
       "color": "Dark Green",
+      "qty": 2
+    },
+    {
+      "drawerId": "J7",
+      "partNum": "27262",
+      "color": "Red",
       "qty": 2
     }
   ],
@@ -723001,6 +723007,13 @@
       "d": "Windscreen 6 x 4 x 1 Hexagonal with Handle",
       "e": "6465521",
       "u": 1798430298229
+    },
+    "27262|red": {
+      "p": "27262",
+      "c": "Red",
+      "d": "Windscreen 6 x 4 x 1 Hexagonal with Handle",
+      "e": "6341909",
+      "u": 1798430311492
     }
   },
   "partKinds": {
@@ -728260,7 +728273,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-28T03:58:21.055Z"
+      "at": "2026-12-28T03:58:34.321Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -728293,7 +728306,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-28T03:58:21.055Z",
+    "savedAt": "2026-12-28T03:58:34.321Z",
     "appVersion": "2026.12.24.3"
   }
 }
