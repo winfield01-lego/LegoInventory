@@ -466146,7 +466146,7 @@
       "label": "L38",
       "notes": "Bars - 3, 4, 5L",
       "group": "L",
-      "lastEdited": "2026-12-28T00:44:35.989Z"
+      "lastEdited": "2026-12-28T00:45:24.356Z"
     },
     {
       "id": "L39",
@@ -508901,6 +508901,12 @@
       "color": "Light Bluish Gray",
       "elementId": "4520320",
       "qty": 57
+    },
+    {
+      "drawerId": "L38",
+      "partNum": "4095",
+      "color": "White",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -722381,6 +722387,13 @@
       "d": "Technic Brick 1 x 16 [15 Pin Holes]",
       "e": "370321",
       "u": 1798418495242
+    },
+    "4095|white": {
+      "p": "4095",
+      "c": "White",
+      "d": "Bar 6L with Stop Ring",
+      "e": "409501",
+      "u": 1798418725558
     }
   },
   "partKinds": {
@@ -727640,7 +727653,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-28T00:44:41.286Z"
+      "at": "2026-12-28T00:45:28.389Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -727673,7 +727686,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-28T00:44:41.286Z",
+    "savedAt": "2026-12-28T00:45:28.389Z",
     "appVersion": "2026.12.24.3"
   }
 }
