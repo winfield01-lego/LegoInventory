@@ -465863,7 +465863,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-28T04:25:39.130Z"
+      "lastEdited": "2026-12-28T04:26:32.613Z"
     },
     {
       "id": "Z4",
@@ -509509,6 +509509,19 @@
       "color": "Trans-Clear",
       "elementId": "4521209",
       "qty": 41
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "4862",
+      "color": "Trans-Light Blue",
+      "qty": 18
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "4862",
+      "color": "Trans-Brown",
+      "elementId": "4174435",
+      "qty": 2
     }
   ],
   "mocLocations": {
@@ -630801,7 +630814,10 @@
       "c": "Trans-Brown",
       "d": "Glass for Window 1 x 2 x 2 Plane",
       "e": "4188565",
-      "u": 1791916924851
+      "u": 1798431993815,
+      "ea": [
+        "4174435"
+      ]
     },
     "3938|dark bluish gray": {
       "p": "3938",
@@ -728464,7 +728480,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-28T04:25:43.167Z"
+      "at": "2026-12-28T04:26:36.656Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -728497,7 +728513,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-28T04:25:43.167Z",
+    "savedAt": "2026-12-28T04:26:36.656Z",
     "appVersion": "2026.12.24.3"
   }
 }
