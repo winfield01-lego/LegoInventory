@@ -465863,7 +465863,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-28T04:35:28.812Z"
+      "lastEdited": "2026-12-28T04:39:06.245Z"
     },
     {
       "id": "Z4",
@@ -509603,6 +509603,13 @@
       "drawerId": "Z3",
       "partNum": "3855",
       "color": "Trans-Red",
+      "elementId": "",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "3855a",
+      "color": "Trans-Yellow",
       "elementId": "",
       "qty": 1
     }
@@ -723375,6 +723382,13 @@
       "d": "Glass For Frame 1 x 3 x 3",
       "e": "6489992",
       "u": 1798432422913
+    },
+    "3855a|trans yellow": {
+      "p": "3855a",
+      "c": "Trans-Yellow",
+      "d": "Glass for Window 1 x 4 x 3 [Old Style - Circular Indent]",
+      "e": "",
+      "u": 1798432747447
     }
   },
   "partKinds": {
@@ -728634,7 +728648,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-28T04:35:34.086Z"
+      "at": "2026-12-28T04:39:10.287Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -728667,7 +728681,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-28T04:35:34.086Z",
+    "savedAt": "2026-12-28T04:39:10.287Z",
     "appVersion": "2026.12.24.3"
   }
 }
