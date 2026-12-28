@@ -465863,7 +465863,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-28T04:29:18.181Z"
+      "lastEdited": "2026-12-28T04:29:43.596Z"
     },
     {
       "id": "Z4",
@@ -509552,6 +509552,12 @@
     {
       "drawerId": "Z3",
       "partNum": "17457",
+      "color": "Trans-Light Blue",
+      "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "4183",
       "color": "Trans-Light Blue",
       "qty": 1
     }
@@ -723273,6 +723279,13 @@
       "d": "Glass for Train Door Lip On Top and Bottom",
       "e": "418340",
       "u": 1798432116231
+    },
+    "4183|trans light blue": {
+      "p": "4183",
+      "c": "Trans-Light Blue",
+      "d": "Glass for Train Door Lip On Top and Bottom",
+      "e": "418342",
+      "u": 1798432184798
     }
   },
   "partKinds": {
@@ -728532,7 +728545,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-28T04:29:22.225Z"
+      "at": "2026-12-28T04:29:47.636Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -728565,7 +728578,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-28T04:29:22.225Z",
+    "savedAt": "2026-12-28T04:29:47.636Z",
     "appVersion": "2026.12.24.3"
   }
 }
