@@ -465863,7 +465863,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-28T04:31:27.045Z"
+      "lastEdited": "2026-12-28T04:32:45.663Z"
     },
     {
       "id": "Z4",
@@ -509559,6 +509559,25 @@
       "partNum": "35157",
       "color": "Trans-Brown",
       "qty": 1
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "57895",
+      "color": "Trans-Clear",
+      "qty": 4
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "57895",
+      "color": "Trans-Neon Green",
+      "qty": 2
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "57895",
+      "color": "Trans-Light Blue",
+      "elementId": "4112158",
+      "qty": 6
     }
   ],
   "mocLocations": {
@@ -680267,9 +680286,12 @@
       "c": "Trans-Light Blue",
       "d": "Glass for Window 1 x 4 x 6",
       "e": "6581491",
-      "u": 1791916924851,
+      "u": 1798432366865,
       "at": 1791654806816,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4500813.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4500813.jpg",
+      "ea": [
+        "4112158"
+      ]
     },
     "65886|trans light blue": {
       "p": "65886",
@@ -723299,6 +723321,20 @@
       "d": "Glass for Train Door Lip On All Sides",
       "e": "6244882",
       "u": 1798432276890
+    },
+    "57895|trans clear": {
+      "p": "57895",
+      "c": "Trans-Clear",
+      "d": "Glass for Window 1 x 4 x 6",
+      "e": "4508261",
+      "u": 1798432366865
+    },
+    "57895|trans neon green": {
+      "p": "57895",
+      "c": "Trans-Neon Green",
+      "d": "Glass for Window 1 x 4 x 6",
+      "e": "6391147",
+      "u": 1798432366865
     }
   },
   "partKinds": {
@@ -728558,7 +728594,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-28T04:31:33.041Z"
+      "at": "2026-12-28T04:32:50.962Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -728591,7 +728627,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-28T04:31:33.041Z",
+    "savedAt": "2026-12-28T04:32:50.962Z",
     "appVersion": "2026.12.24.3"
   }
 }
