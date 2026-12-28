@@ -465842,7 +465842,7 @@
       "label": "K36",
       "notes": "Technic Beams 1 x 5 to 1 x",
       "group": "K",
-      "lastEdited": "2026-12-28T05:04:24.459Z"
+      "lastEdited": "2026-12-28T05:07:28.324Z"
     },
     {
       "id": "Z1",
@@ -509723,6 +509723,52 @@
       "color": "White",
       "elementId": "4142969",
       "qty": 12
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "40490",
+      "color": "Black",
+      "qty": 34
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "40490",
+      "color": "Blue",
+      "qty": 2
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "40490",
+      "color": "Dark Bluish Gray",
+      "elementId": "4210757",
+      "qty": 5
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "40490",
+      "color": "Light Bluish Gray",
+      "elementId": "4211866",
+      "qty": 6
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "40490",
+      "color": "Red",
+      "qty": 1
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "40490",
+      "color": "White",
+      "elementId": "4156341",
+      "qty": 27
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "40490",
+      "color": "Yellow",
+      "elementId": "4187136",
+      "qty": 3
     }
   ],
   "mocLocations": {
@@ -657352,9 +657398,12 @@
       "c": "Light Bluish Gray",
       "d": "Technic Beam 1 x 9 Thick",
       "e": "6102449",
-      "u": 1791916924851,
+      "u": 1798434449526,
       "at": 1791654611386,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4211866.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4211866.jpg",
+      "ea": [
+        "4211866"
+      ]
     },
     "2853|light bluish gray": {
       "p": "2853",
@@ -664574,9 +664623,12 @@
       "c": "Dark Bluish Gray",
       "d": "Technic Beam 1 x 9 Thick",
       "e": "4645730",
-      "u": 1791916924851,
+      "u": 1798434449526,
       "at": 1791654759952,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4210757.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4210757.jpg",
+      "ea": [
+        "4210757"
+      ]
     },
     "39793|dark bluish gray": {
       "p": "39793",
@@ -675076,9 +675128,12 @@
       "c": "White",
       "d": "Technic Beam 1 x 9 Thick",
       "e": "6001831",
-      "u": 1791916924851,
+      "u": 1798434449526,
       "at": 1791654653764,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4156341.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4156341.jpg",
+      "ea": [
+        "4156341"
+      ]
     },
     "3894|white": {
       "p": "3894",
@@ -680873,9 +680928,12 @@
       "c": "Yellow",
       "d": "Technic Beam 1 x 9 Thick",
       "e": "6115616",
-      "u": 1791916924851,
+      "u": 1798434449526,
       "at": 1791654751757,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4187136.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4187136.jpg",
+      "ea": [
+        "4187136"
+      ]
     },
     "53451|black": {
       "p": "53451",
@@ -723569,6 +723627,20 @@
       "d": "Technic Beam 1 x 7 Thick",
       "e": "4163181",
       "u": 1798434265661
+    },
+    "40490|blue": {
+      "p": "40490",
+      "c": "Blue",
+      "d": "Technic Beam 1 x 9 Thick",
+      "e": "4049023",
+      "u": 1798434449526
+    },
+    "40490|red": {
+      "p": "40490",
+      "c": "Red",
+      "d": "Technic Beam 1 x 9 Thick",
+      "e": "4192225",
+      "u": 1798434449526
     }
   },
   "partKinds": {
@@ -728828,7 +728900,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-28T05:04:29.763Z"
+      "at": "2026-12-28T05:07:33.615Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -728861,7 +728933,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-28T05:04:29.763Z",
+    "savedAt": "2026-12-28T05:07:33.614Z",
     "appVersion": "2026.12.24.3"
   }
 }
