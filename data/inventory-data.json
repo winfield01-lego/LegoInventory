@@ -465863,7 +465863,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-24T18:21:40.997Z"
+      "lastEdited": "2026-12-28T04:17:12.167Z"
     },
     {
       "id": "Z4",
@@ -509444,6 +509444,13 @@
       "partNum": "61485",
       "color": "White",
       "qty": 2
+    },
+    {
+      "drawerId": "Z3",
+      "partNum": "60602",
+      "color": "Trans-Clear",
+      "elementId": "4536998",
+      "qty": 20
     }
   ],
   "mocLocations": {
@@ -681261,9 +681268,12 @@
       "c": "Trans-Clear",
       "d": "Glass for Window 1 x 2 x 3 Flat Front",
       "e": "6581359",
-      "u": 1791916924851,
+      "u": 1798431433369,
       "at": 1791654796747,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/4536998.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/4536998.jpg",
+      "ea": [
+        "4536998"
+      ]
     },
     "28621|trans clear": {
       "p": "28621",
@@ -728352,7 +728362,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-28T04:01:47.606Z"
+      "at": "2026-12-28T04:17:17.462Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -728385,7 +728395,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-28T04:01:47.606Z",
+    "savedAt": "2026-12-28T04:17:17.462Z",
     "appVersion": "2026.12.24.3"
   }
 }
