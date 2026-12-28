@@ -465842,7 +465842,7 @@
       "label": "K36",
       "notes": "Technic Beams 1 x 5 to 1 x",
       "group": "K",
-      "lastEdited": "2026-12-28T05:09:35.238Z"
+      "lastEdited": "2026-12-28T05:09:50.455Z"
     },
     {
       "id": "Z1",
@@ -509803,6 +509803,12 @@
       "color": "White",
       "elementId": "4157450",
       "qty": 7
+    },
+    {
+      "drawerId": "K36",
+      "partNum": "71710",
+      "color": "Black",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -723694,6 +723700,13 @@
       "d": "Technic Beam 1 x 11 Thick",
       "e": "3252523",
       "u": 1798434576439
+    },
+    "71710|black": {
+      "p": "71710",
+      "c": "Black",
+      "d": "Technic Beam 1 x 15 Thick with Alternating Holes",
+      "e": "6321716",
+      "u": 1798434591657
     }
   },
   "partKinds": {
@@ -728953,7 +728966,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-28T05:09:40.510Z"
+      "at": "2026-12-28T05:09:54.485Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -728986,7 +728999,7 @@
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-28T05:09:40.510Z",
+    "savedAt": "2026-12-28T05:09:54.485Z",
     "appVersion": "2026.12.24.3"
   }
 }
