@@ -463930,7 +463930,7 @@
       "label": "F5",
       "notes": "Technic Worm Gears and Rack",
       "group": "F",
-      "lastEdited": "2026-12-13T03:43:14.133Z"
+      "lastEdited": "2026-12-29T05:33:17.332Z"
     },
     {
       "id": "F6",
@@ -464014,7 +464014,7 @@
       "label": "F17",
       "notes": "1 x 3 and 1 x 4 Rounded",
       "group": "F",
-      "lastEdited": "2026-12-29T04:05:39.175Z"
+      "lastEdited": "2026-12-29T05:33:17.332Z"
     },
     {
       "id": "F18",
@@ -464583,7 +464583,7 @@
       "label": "H10",
       "notes": "4 x 1 Curved - Inverted",
       "group": "H",
-      "lastEdited": "2026-12-13T06:35:08.874Z"
+      "lastEdited": "2026-12-29T05:33:17.333Z"
     },
     {
       "id": "H9",
@@ -465555,7 +465555,7 @@
       "label": "Y1",
       "notes": "2x plates 2-16",
       "group": "Y Rolling Drawer",
-      "lastEdited": "2026-12-29T04:05:39.173Z"
+      "lastEdited": "2026-12-29T05:33:17.332Z"
     },
     {
       "id": "Y2",
@@ -465569,7 +465569,7 @@
       "label": "Y3",
       "notes": "1x plates 2-12",
       "group": "Y Rolling Drawer",
-      "lastEdited": "2026-12-29T04:05:39.175Z"
+      "lastEdited": "2026-12-29T05:33:17.331Z"
     },
     {
       "id": "Y4",
@@ -466122,7 +466122,7 @@
       "label": "L34",
       "notes": "1 x 4 Plate 2 studs on End",
       "group": "L",
-      "lastEdited": "2026-12-29T04:05:39.176Z"
+      "lastEdited": "2026-12-29T05:33:17.332Z"
     },
     {
       "id": "L35",
@@ -466172,7 +466172,7 @@
       "label": "L41",
       "notes": "4x1x2/3 Curved, Double",
       "group": "L",
-      "lastEdited": "2026-12-14T03:16:11.769Z"
+      "lastEdited": "2026-12-29T05:33:17.333Z"
     },
     {
       "id": "L42",
@@ -471773,7 +471773,7 @@
       "partNum": "3743",
       "color": "Light Bluish Gray",
       "elementId": "4211450",
-      "qty": 14
+      "qty": 15
     },
     {
       "drawerId": "F5",
@@ -476918,7 +476918,7 @@
       "drawerId": "H10",
       "partNum": "13547",
       "color": "Light Bluish Gray",
-      "qty": 5
+      "qty": 6
     },
     {
       "drawerId": "H10",
@@ -487037,7 +487037,7 @@
       "drawerId": "Y1",
       "partNum": "2431",
       "color": "Red",
-      "qty": 20
+      "qty": 21
     },
     {
       "drawerId": "Y1",
@@ -489520,7 +489520,7 @@
       "partNum": "3710",
       "color": "Dark Blue",
       "elementId": "4177739",
-      "qty": 32
+      "qty": 33
     },
     {
       "drawerId": "Y3",
@@ -489559,7 +489559,7 @@
       "drawerId": "Y3",
       "partNum": "3710",
       "color": "Medium Nougat",
-      "qty": 5
+      "qty": 6
     },
     {
       "drawerId": "Y3",
@@ -497055,7 +497055,7 @@
       "drawerId": "L34",
       "partNum": "92593",
       "color": "White",
-      "qty": 1
+      "qty": 2
     },
     {
       "drawerId": "L35",
@@ -497550,7 +497550,7 @@
       "drawerId": "L41",
       "partNum": "93273",
       "color": "Black",
-      "qty": 7
+      "qty": 8
     },
     {
       "drawerId": "L41",
@@ -509918,6 +509918,19 @@
       "partNum": "32124",
       "color": "Dark Bluish Gray",
       "qty": 1
+    },
+    {
+      "drawerId": "F17",
+      "partNum": "77845",
+      "color": "White",
+      "elementId": "6501816",
+      "qty": 1
+    },
+    {
+      "drawerId": "L34",
+      "partNum": "41740",
+      "color": "Medium Nougat",
+      "qty": 2
     }
   ],
   "mocLocations": {
@@ -510335,6 +510348,97 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_my89srhg_8q9il",
+      "label": "Ebay Bulk Boxes (batch 101)",
+      "bagId": "bagprog_mvoo1wik_nkx0",
+      "bagLabel": "Ebay Bulk Boxes",
+      "batch": 101,
+      "timestamp": "2026-12-29T05:33:17.476Z",
+      "items": [
+        {
+          "partNum": "3710",
+          "color": "Dark Blue",
+          "desc": "Plate 1 x 4",
+          "elementId": "4177739",
+          "qty": 1,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "3710",
+          "color": "Medium Nougat",
+          "desc": "Plate 1 x 4",
+          "elementId": "6167700",
+          "qty": 1,
+          "drawerId": "Y3",
+          "drawerLabel": "Y3"
+        },
+        {
+          "partNum": "77845",
+          "color": "White",
+          "desc": "Plate Special 1 x 4 Rounded with 2 Open Studs",
+          "elementId": "6501816",
+          "qty": 1,
+          "drawerId": "F17",
+          "drawerLabel": "F17"
+        },
+        {
+          "partNum": "92593",
+          "color": "White",
+          "desc": "Plate Special 1 x 4 with 2 Studs, 3 Bottom Tubes",
+          "elementId": "4597131",
+          "qty": 1,
+          "drawerId": "L34",
+          "drawerLabel": "L34"
+        },
+        {
+          "partNum": "41740",
+          "color": "Medium Nougat",
+          "desc": "Plate Special 1 x 4 with 2 Studs with Groove [New Underside]",
+          "elementId": "6257605",
+          "qty": 2,
+          "drawerId": "L34",
+          "drawerLabel": "L34"
+        },
+        {
+          "partNum": "3743",
+          "color": "Light Bluish Gray",
+          "desc": "Technic Gear Rack 1 x 4",
+          "elementId": "4211450",
+          "qty": 1,
+          "drawerId": "F5",
+          "drawerLabel": "F5"
+        },
+        {
+          "partNum": "2431",
+          "color": "Red",
+          "desc": "Tile 1 x 4 with Groove",
+          "elementId": "243121",
+          "qty": 1,
+          "drawerId": "Y1",
+          "drawerLabel": "Y1"
+        },
+        {
+          "partNum": "93273",
+          "color": "Black",
+          "desc": "Brick Curved 4 x 1 Double, No Studs",
+          "elementId": "4613153",
+          "qty": 1,
+          "drawerId": "L41",
+          "drawerLabel": "L41"
+        },
+        {
+          "partNum": "13547",
+          "color": "Light Bluish Gray",
+          "desc": "Brick Curved Inverted 4 x 1",
+          "elementId": "6132872",
+          "qty": 1,
+          "drawerId": "H10",
+          "drawerLabel": "H10"
+        }
+      ]
+    },
     {
       "id": "bag_my89lntm_h6hyb",
       "label": "Wenatchee BAM 12/22/2026 and 12/24/2026 (batch 3)",
@@ -615321,122 +615425,13 @@
     {
       "id": "bagprog_mvoo1wik_nkx0",
       "label": "Ebay Bulk Boxes",
-      "items": [
-        {
-          "partNum": "3710",
-          "color": "Dark Blue",
-          "desc": "Plate 1 x 4",
-          "elementId": "4177739",
-          "qty": 1,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": ""
-        },
-        {
-          "partNum": "3710",
-          "color": "Medium Nougat",
-          "desc": "Plate 1 x 4",
-          "elementId": "6167700",
-          "qty": 1,
-          "drawerId": "Y3",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": ""
-        },
-        {
-          "partNum": "77845",
-          "color": "White",
-          "desc": "Plate Special 1 x 4 Rounded with 2 Open Studs",
-          "elementId": "6501816",
-          "qty": 1,
-          "drawerId": "F17",
-          "matchCount": 0,
-          "suggested": "part",
-          "auto": false,
-          "fullFrom": ""
-        },
-        {
-          "partNum": "92593",
-          "color": "White",
-          "desc": "Plate Special 1 x 4 with 2 Studs, 3 Bottom Tubes",
-          "elementId": "4597131",
-          "qty": 1,
-          "drawerId": "L34",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": ""
-        },
-        {
-          "partNum": "41740",
-          "color": "Medium Nougat",
-          "desc": "Plate Special 1 x 4 with 2 Studs with Groove [New Underside]",
-          "elementId": "6257605",
-          "qty": 2,
-          "drawerId": "L34",
-          "matchCount": 0,
-          "suggested": "part",
-          "auto": false,
-          "fullFrom": ""
-        },
-        {
-          "partNum": "3743",
-          "color": "Light Bluish Gray",
-          "desc": "Technic Gear Rack 1 x 4",
-          "elementId": "4211450",
-          "qty": 1,
-          "drawerId": "F5",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": ""
-        },
-        {
-          "partNum": "2431",
-          "color": "Red",
-          "desc": "Tile 1 x 4 with Groove",
-          "elementId": "243121",
-          "qty": 1,
-          "drawerId": "Y1",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": ""
-        },
-        {
-          "partNum": "93273",
-          "color": "Black",
-          "desc": "Brick Curved 4 x 1 Double, No Studs",
-          "elementId": "4613153",
-          "qty": 1,
-          "drawerId": "L41",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": ""
-        },
-        {
-          "partNum": "13547",
-          "color": "Light Bluish Gray",
-          "desc": "Brick Curved Inverted 4 x 1",
-          "elementId": "6132872",
-          "qty": 1,
-          "drawerId": "H10",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": ""
-        }
-      ],
+      "items": [],
       "keepOpen": true,
-      "savedAt": "2026-12-29T05:32:11.586Z",
+      "savedAt": "2026-12-29T05:33:17.476Z",
       "moved": {
-        "batches": 100,
-        "pieces": 8219,
-        "last": "2026-12-27T02:03:30.867Z"
+        "batches": 101,
+        "pieces": 8229,
+        "last": "2026-12-29T05:33:17.476Z"
       }
     },
     {
@@ -671965,9 +671960,12 @@
       "c": "White",
       "d": "Plate Special 1 x 4 Rounded with 2 Open Studs",
       "e": "6548295",
-      "u": 1791916924851,
+      "u": 1798522398677,
       "at": 1791654611386,
-      "i": "https://cdn.rebrickable.com/media/parts/elements/6501816.jpg"
+      "i": "https://cdn.rebrickable.com/media/parts/elements/6501816.jpg",
+      "ea": [
+        "6501816"
+      ]
     },
     "32034|white": {
       "p": "32034",
@@ -723721,6 +723719,13 @@
       "d": "Wedge Plate 4 x 4 Cut Corner",
       "e": "6167182",
       "u": 1798517140526
+    },
+    "41740|medium nougat": {
+      "p": "41740",
+      "c": "Medium Nougat",
+      "d": "Plate Special 1 x 4 with 2 Studs with Groove [New Underside]",
+      "e": "6257605",
+      "u": 1798522398677
     }
   },
   "partKinds": {
@@ -728980,7 +728985,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-29T05:32:15.618Z"
+      "at": "2026-12-29T05:33:22.772Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -729009,11 +729014,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-29T05:32:11.586Z",
+      "bags": "2026-12-29T05:33:17.476Z",
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-29T05:32:15.618Z",
+    "savedAt": "2026-12-29T05:33:22.772Z",
     "appVersion": "2026.12.24.3"
   }
 }
