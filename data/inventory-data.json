@@ -615321,9 +615321,34 @@
     {
       "id": "bagprog_mvoo1wik_nkx0",
       "label": "Ebay Bulk Boxes",
-      "items": [],
+      "items": [
+        {
+          "partNum": "3710",
+          "color": "Dark Blue",
+          "desc": "Plate 1 x 4",
+          "elementId": "4177739",
+          "qty": 1,
+          "drawerId": "Y3",
+          "matchCount": 0,
+          "suggested": false,
+          "auto": true,
+          "fullFrom": ""
+        },
+        {
+          "partNum": "3710",
+          "color": "Medium Nougat",
+          "desc": "Plate 1 x 4",
+          "elementId": "6167700",
+          "qty": 1,
+          "drawerId": "Y3",
+          "matchCount": 0,
+          "suggested": false,
+          "auto": true,
+          "fullFrom": ""
+        }
+      ],
       "keepOpen": true,
-      "savedAt": "2026-12-27T02:03:30.867Z",
+      "savedAt": "2026-12-29T05:30:44.688Z",
       "moved": {
         "batches": 100,
         "pieces": 8219,
@@ -728871,7 +728896,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-29T05:27:50.176Z"
+      "at": "2026-12-29T05:30:48.722Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -728900,11 +728925,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-29T05:27:46.138Z",
+      "bags": "2026-12-29T05:30:44.688Z",
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-29T05:27:50.176Z",
+    "savedAt": "2026-12-29T05:30:48.721Z",
     "appVersion": "2026.12.24.3"
   }
 }
