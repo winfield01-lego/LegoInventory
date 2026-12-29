@@ -465576,7 +465576,7 @@
       "label": "Y4",
       "notes": "1x Bricks 1, 2, 3, and 4",
       "group": "Y Rolling Drawer",
-      "lastEdited": "2026-12-29T04:05:39.168Z"
+      "lastEdited": "2026-12-29T05:27:45.989Z"
     },
     {
       "id": "Y5",
@@ -465863,7 +465863,7 @@
       "label": "Z3",
       "notes": "Translucent Plates",
       "group": "Z Rolling Drawer",
-      "lastEdited": "2026-12-29T04:05:39.173Z"
+      "lastEdited": "2026-12-29T05:27:45.989Z"
     },
     {
       "id": "Z4",
@@ -489852,7 +489852,7 @@
       "drawerId": "Y4",
       "partNum": "3005",
       "color": "Dark Green",
-      "qty": 1,
+      "qty": 5,
       "elementId": "4271434"
     },
     {
@@ -495074,7 +495074,7 @@
       "partNum": "60602",
       "color": "Trans-Clear",
       "elementId": "4536998",
-      "qty": 33
+      "qty": 34
     },
     {
       "drawerId": "Z3",
@@ -509470,7 +509470,7 @@
       "partNum": "60601",
       "color": "Trans-Light Blue",
       "elementId": "4519613",
-      "qty": 36
+      "qty": 38
     },
     {
       "drawerId": "Z3",
@@ -509508,26 +509508,26 @@
       "partNum": "60601",
       "color": "Trans-Clear",
       "elementId": "4521209",
-      "qty": 41
+      "qty": 44
     },
     {
       "drawerId": "Z3",
       "partNum": "4862",
       "color": "Trans-Light Blue",
-      "qty": 18
+      "qty": 19
     },
     {
       "drawerId": "Z3",
       "partNum": "4862",
       "color": "Trans-Brown",
       "elementId": "4174435",
-      "qty": 2
+      "qty": 3
     },
     {
       "drawerId": "Z3",
       "partNum": "4034",
       "color": "Trans-Clear",
-      "qty": 1
+      "qty": 2
     },
     {
       "drawerId": "Z3",
@@ -509540,7 +509540,7 @@
       "drawerId": "Z3",
       "partNum": "17457",
       "color": "Trans-Light Blue",
-      "qty": 1
+      "qty": 2
     },
     {
       "drawerId": "Z3",
@@ -510335,6 +510335,88 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_my89lntm_h6hyb",
+      "label": "Wenatchee BAM 12/22/2026 and 12/24/2026 (batch 3)",
+      "bagId": "bagprog_my0opt4j_eqd7",
+      "bagLabel": "Wenatchee BAM 12/22/2026 and 12/24/2026",
+      "batch": 3,
+      "timestamp": "2026-12-29T05:27:46.138Z",
+      "items": [
+        {
+          "partNum": "3005",
+          "color": "Dark Green",
+          "desc": "Brick 1 x 1",
+          "elementId": "4271434",
+          "qty": 4,
+          "drawerId": "Y4",
+          "drawerLabel": "Y4"
+        },
+        {
+          "partNum": "17457",
+          "color": "Trans-Light Blue",
+          "desc": "Glass for Train Front 2 x 6 x 2",
+          "elementId": "6080721",
+          "qty": 1,
+          "drawerId": "Z3",
+          "drawerLabel": "Z3"
+        },
+        {
+          "partNum": "4034",
+          "color": "Trans-Clear",
+          "desc": "Glass for Train Window 1 x 4 x 3",
+          "elementId": "403440",
+          "qty": 1,
+          "drawerId": "Z3",
+          "drawerLabel": "Z3"
+        },
+        {
+          "partNum": "60601",
+          "color": "Trans-Clear",
+          "desc": "Glass for Window 1 x 2 x 2 Flat",
+          "elementId": "4521209",
+          "qty": 3,
+          "drawerId": "Z3",
+          "drawerLabel": "Z3"
+        },
+        {
+          "partNum": "60601",
+          "color": "Trans-Light Blue",
+          "desc": "Glass for Window 1 x 2 x 2 Flat",
+          "elementId": "4519613",
+          "qty": 2,
+          "drawerId": "Z3",
+          "drawerLabel": "Z3"
+        },
+        {
+          "partNum": "4862",
+          "color": "Trans-Brown",
+          "desc": "Glass for Window 1 x 2 x 2 Plane",
+          "elementId": "4174435",
+          "qty": 1,
+          "drawerId": "Z3",
+          "drawerLabel": "Z3"
+        },
+        {
+          "partNum": "4862",
+          "color": "Trans-Light Blue",
+          "desc": "Glass for Window 1 x 2 x 2 Plane",
+          "elementId": "486242",
+          "qty": 1,
+          "drawerId": "Z3",
+          "drawerLabel": "Z3"
+        },
+        {
+          "partNum": "60602",
+          "color": "Trans-Clear",
+          "desc": "Glass for Window 1 x 2 x 3 Flat Front",
+          "elementId": "4536998",
+          "qty": 1,
+          "drawerId": "Z3",
+          "drawerLabel": "Z3"
+        }
+      ]
+    },
     {
       "id": "bag_my86o29p_trlag",
       "label": "Wenatchee BAM 12/22/2026 and 12/24/2026 (batch 2)",
@@ -615135,118 +615217,14 @@
           "auto": false,
           "fullFrom": "",
           "sel": false
-        },
-        {
-          "partNum": "3005",
-          "color": "Dark Green",
-          "desc": "Brick 1 x 1",
-          "elementId": "4271434",
-          "qty": 4,
-          "drawerId": "Y4",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": "",
-          "sel": true
-        },
-        {
-          "partNum": "17457",
-          "color": "Trans-Light Blue",
-          "desc": "Glass for Train Front 2 x 6 x 2",
-          "elementId": "6080721",
-          "qty": 1,
-          "drawerId": "Z3",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": "",
-          "sel": true
-        },
-        {
-          "partNum": "4034",
-          "color": "Trans-Clear",
-          "desc": "Glass for Train Window 1 x 4 x 3",
-          "elementId": "403440",
-          "qty": 1,
-          "drawerId": "Z3",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": "",
-          "sel": true
-        },
-        {
-          "partNum": "60601",
-          "color": "Trans-Clear",
-          "desc": "Glass for Window 1 x 2 x 2 Flat",
-          "elementId": "4521209",
-          "qty": 3,
-          "drawerId": "Z3",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": "",
-          "sel": true
-        },
-        {
-          "partNum": "60601",
-          "color": "Trans-Light Blue",
-          "desc": "Glass for Window 1 x 2 x 2 Flat",
-          "elementId": "4519613",
-          "qty": 2,
-          "drawerId": "Z3",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": "",
-          "sel": true
-        },
-        {
-          "partNum": "4862",
-          "color": "Trans-Brown",
-          "desc": "Glass for Window 1 x 2 x 2 Plane",
-          "elementId": "4174435",
-          "qty": 1,
-          "drawerId": "Z3",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": "",
-          "sel": true
-        },
-        {
-          "partNum": "4862",
-          "color": "Trans-Light Blue",
-          "desc": "Glass for Window 1 x 2 x 2 Plane",
-          "elementId": "486242",
-          "qty": 1,
-          "drawerId": "Z3",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": "",
-          "sel": true
-        },
-        {
-          "partNum": "60602",
-          "color": "Trans-Clear",
-          "desc": "Glass for Window 1 x 2 x 3 Flat Front",
-          "elementId": "4536998",
-          "qty": 1,
-          "drawerId": "Z3",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": "",
-          "sel": true
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-29T05:27:26.435Z",
+      "savedAt": "2026-12-29T05:27:46.138Z",
       "moved": {
-        "batches": 2,
-        "pieces": 877,
-        "last": "2026-12-29T04:05:39.325Z"
+        "batches": 3,
+        "pieces": 891,
+        "last": "2026-12-29T05:27:46.138Z"
       }
     },
     {
@@ -728893,7 +728871,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-29T05:27:30.460Z"
+      "at": "2026-12-29T05:27:50.176Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -728922,11 +728900,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-29T05:27:26.435Z",
+      "bags": "2026-12-29T05:27:46.138Z",
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-29T05:27:30.460Z",
+    "savedAt": "2026-12-29T05:27:50.176Z",
     "appVersion": "2026.12.24.3"
   }
 }
