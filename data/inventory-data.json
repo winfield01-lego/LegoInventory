@@ -465352,7 +465352,7 @@
       "label": "J32",
       "notes": "2 x 2 Brick - Pin 1 side",
       "group": "j",
-      "lastEdited": "2026-11-10T06:57:36.491Z"
+      "lastEdited": "2026-12-29T06:31:05.135Z"
     },
     {
       "id": "J33",
@@ -509967,6 +509967,12 @@
       "partNum": "3854",
       "color": "Red",
       "qty": 1
+    },
+    {
+      "drawerId": "J32",
+      "partNum": "4730",
+      "color": "Black",
+      "qty": 5
     }
   ],
   "mocLocations": {
@@ -510384,6 +510390,25 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_my8bv39h_c430s",
+      "label": "Wenatchee BAM 12/22/2026 and 12/24/2026 (batch 4)",
+      "bagId": "bagprog_my0opt4j_eqd7",
+      "bagLabel": "Wenatchee BAM 12/22/2026 and 12/24/2026",
+      "batch": 4,
+      "timestamp": "2026-12-29T06:31:05.286Z",
+      "items": [
+        {
+          "partNum": "4730",
+          "color": "Black",
+          "desc": "Brick Special 2 x 2 with Pin and No Axle Hole",
+          "elementId": "473026",
+          "qty": 5,
+          "drawerId": "J32",
+          "drawerLabel": "J32"
+        }
+      ]
+    },
     {
       "id": "bag_my8bbkma_kc7kz",
       "label": "Ebay Bulk Boxes (batch 102)",
@@ -615795,19 +615820,6 @@
           "sel": false
         },
         {
-          "partNum": "4730",
-          "color": "Black",
-          "desc": "Brick Special 2 x 2 with Pin and No Axle Hole",
-          "elementId": "473026",
-          "qty": 5,
-          "drawerId": "",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": false,
-          "fullFrom": "",
-          "sel": false
-        },
-        {
           "partNum": "6801",
           "color": "Light Bluish Gray",
           "desc": "Brick Curved 1 x 6",
@@ -615874,11 +615886,11 @@
         }
       ],
       "keepOpen": true,
-      "savedAt": "2026-12-29T06:30:54.169Z",
+      "savedAt": "2026-12-29T06:31:05.285Z",
       "moved": {
-        "batches": 3,
-        "pieces": 891,
-        "last": "2026-12-29T05:27:46.138Z"
+        "batches": 4,
+        "pieces": 896,
+        "last": "2026-12-29T06:31:05.285Z"
       }
     },
     {
@@ -729577,7 +729589,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-29T06:30:58.208Z"
+      "at": "2026-12-29T06:31:10.570Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -729606,11 +729618,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-29T06:30:54.169Z",
+      "bags": "2026-12-29T06:31:05.286Z",
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-29T06:30:58.208Z",
+    "savedAt": "2026-12-29T06:31:10.570Z",
     "appVersion": "2026.12.24.3"
   }
 }
