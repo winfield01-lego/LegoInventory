@@ -463691,7 +463691,7 @@
       "label": "B10",
       "notes": "1x2x1 2/3 Studs 1 Side",
       "group": "B",
-      "lastEdited": "2026-12-29T04:05:39.170Z"
+      "lastEdited": "2026-12-30T02:41:46.491Z"
     },
     {
       "id": "C1",
@@ -464700,7 +464700,7 @@
       "label": "H26",
       "notes": "1x2 jumper, 1 side",
       "group": "H",
-      "lastEdited": "2026-12-24T18:21:40.988Z"
+      "lastEdited": "2026-12-30T02:41:46.491Z"
     },
     {
       "id": "H27",
@@ -469008,7 +469008,7 @@
       "drawerId": "B10",
       "partNum": "22885",
       "color": "Black",
-      "qty": 12
+      "qty": 15
     },
     {
       "drawerId": "B10",
@@ -469020,13 +469020,13 @@
       "drawerId": "B10",
       "partNum": "22885",
       "color": "Yellow",
-      "qty": 6
+      "qty": 7
     },
     {
       "drawerId": "B10",
       "partNum": "22885",
       "color": "White",
-      "qty": 29
+      "qty": 30
     },
     {
       "drawerId": "B10",
@@ -469038,13 +469038,13 @@
       "drawerId": "B10",
       "partNum": "22885",
       "color": "Red",
-      "qty": 33
+      "qty": 34
     },
     {
       "drawerId": "B10",
       "partNum": "22885",
       "color": "Tan",
-      "qty": 44
+      "qty": 46
     },
     {
       "drawerId": "B10",
@@ -477707,7 +477707,7 @@
       "drawerId": "H26",
       "partNum": "86876",
       "color": "White",
-      "qty": 15
+      "qty": 16
     },
     {
       "drawerId": "H26",
@@ -477737,7 +477737,7 @@
       "drawerId": "H26",
       "partNum": "86876",
       "color": "Medium Nougat",
-      "qty": 2
+      "qty": 3
     },
     {
       "drawerId": "H26",
@@ -510046,6 +510046,12 @@
       "color": "Yellow",
       "elementId": "4213571",
       "qty": 1
+    },
+    {
+      "drawerId": "B10",
+      "partNum": "22885",
+      "color": "Green",
+      "qty": 1
     }
   ],
   "mocLocations": {
@@ -510463,6 +510469,88 @@
   "mocDescriptions": {},
   "mocInstructions": {},
   "bagInventoryLog": [
+    {
+      "id": "bag_my9j41ox_skydm",
+      "label": "Brick Buy Brick Spokane - 12/26/2026 (batch 2)",
+      "bagId": "bagprog_my8e5nkv_f5uh",
+      "bagLabel": "Brick Buy Brick Spokane - 12/26/2026",
+      "batch": 2,
+      "timestamp": "2026-12-30T02:41:46.641Z",
+      "items": [
+        {
+          "partNum": "86876",
+          "color": "Medium Nougat",
+          "desc": "Brick Special 1 x 2 with 1 Center Stud on 1 Side, Bottom Stud Holder",
+          "elementId": "6401015",
+          "qty": 1,
+          "drawerId": "H26",
+          "drawerLabel": "H26"
+        },
+        {
+          "partNum": "86876",
+          "color": "White",
+          "desc": "Brick Special 1 x 2 with 1 Center Stud on 1 Side, Bottom Stud Holder",
+          "elementId": "6383982",
+          "qty": 1,
+          "drawerId": "H26",
+          "drawerLabel": "H26"
+        },
+        {
+          "partNum": "22885",
+          "color": "Black",
+          "desc": "Brick Special 1 x 2 x 1 2/3 with 4 Studs on 1 Side",
+          "elementId": "6275806",
+          "qty": 3,
+          "drawerId": "B10",
+          "drawerLabel": "B10"
+        },
+        {
+          "partNum": "22885",
+          "color": "White",
+          "desc": "Brick Special 1 x 2 x 1 2/3 with 4 Studs on 1 Side",
+          "elementId": "6218823",
+          "qty": 1,
+          "drawerId": "B10",
+          "drawerLabel": "B10"
+        },
+        {
+          "partNum": "22885",
+          "color": "Yellow",
+          "desc": "Brick Special 1 x 2 x 1 2/3 with 4 Studs on 1 Side",
+          "elementId": "6313592",
+          "qty": 1,
+          "drawerId": "B10",
+          "drawerLabel": "B10"
+        },
+        {
+          "partNum": "22885",
+          "color": "Tan",
+          "desc": "Brick Special 1 x 2 x 1 2/3 with 4 Studs on 1 Side",
+          "elementId": "6214334",
+          "qty": 2,
+          "drawerId": "B10",
+          "drawerLabel": "B10"
+        },
+        {
+          "partNum": "22885",
+          "color": "Red",
+          "desc": "Brick Special 1 x 2 x 1 2/3 with 4 Studs on 1 Side",
+          "elementId": "6135130",
+          "qty": 1,
+          "drawerId": "B10",
+          "drawerLabel": "B10"
+        },
+        {
+          "partNum": "22885",
+          "color": "Green",
+          "desc": "Brick Special 1 x 2 x 1 2/3 with 4 Studs on 1 Side",
+          "elementId": "6399780",
+          "qty": 1,
+          "drawerId": "B10",
+          "drawerLabel": "B10"
+        }
+      ]
+    },
     {
       "id": "bag_my8vndmr_jvgiy",
       "label": "Brick Buy Brick Spokane - 12/26/2026 (batch 1)",
@@ -616813,110 +616901,13 @@
     {
       "id": "bagprog_my8e5nkv_f5uh",
       "label": "Brick Buy Brick Spokane - 12/26/2026",
-      "items": [
-        {
-          "partNum": "86876",
-          "color": "Medium Nougat",
-          "desc": "Brick Special 1 x 2 with 1 Center Stud on 1 Side, Bottom Stud Holder",
-          "elementId": "6401015",
-          "qty": 1,
-          "drawerId": "H26",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": ""
-        },
-        {
-          "partNum": "86876",
-          "color": "White",
-          "desc": "Brick Special 1 x 2 with 1 Center Stud on 1 Side, Bottom Stud Holder",
-          "elementId": "6383982",
-          "qty": 1,
-          "drawerId": "H26",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": ""
-        },
-        {
-          "partNum": "22885",
-          "color": "Black",
-          "desc": "Brick Special 1 x 2 x 1 2/3 with 4 Studs on 1 Side",
-          "elementId": "6275806",
-          "qty": 3,
-          "drawerId": "B10",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": ""
-        },
-        {
-          "partNum": "22885",
-          "color": "White",
-          "desc": "Brick Special 1 x 2 x 1 2/3 with 4 Studs on 1 Side",
-          "elementId": "6218823",
-          "qty": 1,
-          "drawerId": "B10",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": ""
-        },
-        {
-          "partNum": "22885",
-          "color": "Yellow",
-          "desc": "Brick Special 1 x 2 x 1 2/3 with 4 Studs on 1 Side",
-          "elementId": "6313592",
-          "qty": 1,
-          "drawerId": "B10",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": ""
-        },
-        {
-          "partNum": "22885",
-          "color": "Tan",
-          "desc": "Brick Special 1 x 2 x 1 2/3 with 4 Studs on 1 Side",
-          "elementId": "6214334",
-          "qty": 2,
-          "drawerId": "B10",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": ""
-        },
-        {
-          "partNum": "22885",
-          "color": "Red",
-          "desc": "Brick Special 1 x 2 x 1 2/3 with 4 Studs on 1 Side",
-          "elementId": "6135130",
-          "qty": 1,
-          "drawerId": "B10",
-          "matchCount": 0,
-          "suggested": false,
-          "auto": true,
-          "fullFrom": ""
-        },
-        {
-          "partNum": "22885",
-          "color": "Green",
-          "desc": "Brick Special 1 x 2 x 1 2/3 with 4 Studs on 1 Side",
-          "elementId": "6399780",
-          "qty": 1,
-          "drawerId": "B10",
-          "matchCount": 0,
-          "suggested": "part",
-          "auto": false,
-          "fullFrom": ""
-        }
-      ],
+      "items": [],
       "keepOpen": true,
-      "savedAt": "2026-12-30T02:41:20.513Z",
+      "savedAt": "2026-12-30T02:41:46.641Z",
       "moved": {
-        "batches": 1,
-        "pieces": 84,
-        "last": "2026-12-29T15:44:57.795Z"
+        "batches": 2,
+        "pieces": 95,
+        "last": "2026-12-30T02:41:46.641Z"
       }
     },
     {
@@ -730751,7 +730742,7 @@
     "dmv72ojmfkh7pai": {
       "name": "Mac · Safari",
       "v": "2026.12.24.3",
-      "at": "2026-12-30T02:41:24.550Z"
+      "at": "2026-12-30T02:41:50.680Z"
     },
     "dmxoc1neqjeefq0": {
       "name": "iPhone · Safari",
@@ -730780,11 +730771,11 @@
       "build:Airplane 3 pack": "2026-11-20T02:24:44.740Z"
     },
     "stamps": {
-      "bags": "2026-12-30T02:41:20.513Z",
+      "bags": "2026-12-30T02:41:46.641Z",
       "shopping": "2026-12-27T02:44:16.401Z",
       "pull": "2026-12-25T01:06:57.730Z"
     },
-    "savedAt": "2026-12-30T02:41:24.550Z",
+    "savedAt": "2026-12-30T02:41:50.680Z",
     "appVersion": "2026.12.24.3"
   }
 }
